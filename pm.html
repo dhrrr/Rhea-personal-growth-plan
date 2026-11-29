@@ -125,13 +125,13 @@
 
 <!-- DAY-TABS（由新到旧排列，最新在最左；定时任务每天在最前插入新 Tab，并删除 7 天前的旧 Tab） -->
 <div class="day-tabs" id="day-tabs">
-<button class="day-tab active" data-day="2026-11-28">11/28 周六</button>
+<button class="day-tab active" data-day="2026-11-29">11/29 周日</button>
+<button class="day-tab" data-day="2026-11-28">11/28 周六</button>
 <button class="day-tab" data-day="2026-11-27">11/27 周五</button>
 <button class="day-tab" data-day="2026-11-26">11/26 周四</button>
 <button class="day-tab" data-day="2026-11-25">11/25 周三</button>
 <button class="day-tab" data-day="2026-11-24">11/24 周二</button>
 <button class="day-tab" data-day="2026-11-23">11/23 周一</button>
-<button class="day-tab" data-day="2026-11-22">11/22 周日</button>
 </div>
 
 <!-- /DAY-TABS -->
@@ -139,7 +139,131 @@
 <div class="container">
 
 <!-- DAY-SECTIONS（与 Tab 一一对应，最新的在最上面） -->
-<section class="day-section active" id="day-2026-11-28">
+<section class="day-section active" id="day-2026-11-29">
+
+  <div class="cat">🏢 ERP 厂商动态</div>
+
+  <div class="card">
+    <h2>SAP 确认开发环境被入侵：员工令牌被盗，GitHub 上的源码被复制并篡改<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 11 月 26 日发现异常（11 月 27-28 日 SAP 及多家媒体确认）</li>
+      <li><strong>人物/机构：</strong>SAP；德国《明镜》周刊（Der Spiegel）；德新社（DPA）；SecurityWeek、BleepingComputer、The Record；德国职工委员会</li>
+      <li><strong>事件：</strong>SAP 在内部开发（GitHub）环境发现可疑活动，立即启动应急处置并加固环境。据《明镜》援引内部人士，攻击者窃取了 SAP 员工的身份验证令牌，用其在 GitHub 上复制并修改 SAP 源代码，且可能借助 AI 工具实施；SAP 回应称目前没有证据显示客户业务数据被未授权访问，也没有任何被篡改的软件流向客户，但未披露受影响代码范围与攻击手法</li>
+      <li><strong>数据：</strong>SAP 口径：客户业务数据未泄露、未交付被篡改软件；受影响代码仓库数量与攻击持续时长均未披露</li>
+      <li><strong>关键名词：</strong>身份令牌（token）窃取、软件供应链攻击、源码完整性、AI 辅助攻击、SBOM、制品签名</li>
+    </ul>
+    <div class="point">💡 看点：ERP 采购的尽调问题要换了——不再只问"有没有 ISO 27001"，而是问"补丁和镜像怎么验签、SBOM 能不能交付、私有化部署的介质从哪来、被篡改的代码怎么告知客户"。产品侧对应三件实事：发版流程加制品签名、升级包可溯源、建立安全公告（advisory）机制与客户通知链路。今年客户的安全团队一定会把这三条加进供应商准入清单</div>
+  </div>
+
+  <div class="card">
+    <h2>MISUMI 完成 NEWTON 全球上线：6 年重构核心系统，下一步让 AI 读 BOM 自动选型下单</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 9 月完成全球部署（11 月 4 日官方发布，11 月 28 日国际媒体报道）</li>
+      <li><strong>人物/机构：</strong>MISUMI 集团（代表董事社长 清水晃）；NEWTON 项目组</li>
+      <li><strong>事件：</strong>MISUMI 用约 6 年把老旧核心系统整体替换为 NEWTON，覆盖全球的销售、订单、供应与物流，目标是让各国客户获得同一套服务体验。新系统采用多云与微服务架构，并统一了核心数据的 API 层，使 AI 可以在全公司范围调用业务数据；公司同时明确下一步方向是"全自动采购"——客户只需上传 BOM，AI 完成零件选型、报价与下单，其 meviy 即时报价能力被视为前置验证</li>
+      <li><strong>数据：</strong>开发周期约 6 年；2021 年度起分批全球推广，2026 年 9 月完成全部站点；官方称目标是缩短采购前置期、改善客户体验</li>
+      <li><strong>关键名词：</strong>核心系统重构、多云 + 微服务、API 优先、BOM 自动选型、meviy 即时报价</li>
+    </ul>
+    <div class="point">💡 看点：最值得抄的不是技术栈，而是顺序——先把核心数据做成可读写的 API，再谈智能体。国内不少项目反过来：先上 AI 助手，接口还停在页面级。判断一个客户能否做"BOM 自动下单"，看三件事就够：物料主数据是否唯一、价格与库存有没有实时接口、选型与报价规则是否可配置。缺一条，智能体就只能"建议"，落不到"下单"</div>
+  </div>
+
+  <div class="cat">🏭 供应链科技</div>
+
+  <div class="card">
+    <h2>法国 TMS 厂商 Shiptify 给运输系统加 AI，并用 MCP 把运输数据开放给企业自有大模型</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 11 月 24 日发布（11 月 25-28 日行业媒体跟进）</li>
+      <li><strong>人物/机构：</strong>Shiptify（法国南特 TMS 厂商）；Model Context Protocol（MCP）</li>
+      <li><strong>事件：</strong>Shiptify 在 TMS 中上线三项 AI 能力——运输订单自动预填、运费发票稽核、承运商绩效分析；更关键的是通过 MCP 开放运输数据与操作接口，客户可以直接用自己已在用的大模型（企业版 ChatGPT、Claude 等）查询甚至驱动 TMS，而不必等厂商内置助手。同一时期 WES 侧也出现类似趋势：Numina 的 RDS 平台接入 Rapyuta 的货到人机器人，明确以"与既有 ERP/WMS 交换料箱、可用量、工位产能"为对接前提</li>
+      <li><strong>数据：</strong>3 项 AI 功能；1 套 MCP 接口；对接对象为企业自有的通用大模型</li>
+      <li><strong>关键名词：</strong>MCP（模型上下文协议）、TMS、运费稽核（freight audit）、WES、货到人（GTP）</li>
+    </ul>
+    <div class="point">💡 看点：MCP 正在变成"ERP/TMS 对外暴露能力的标准插头"，这让产品经理要做一个取舍：继续做封闭的内置 Copilot，还是把领域能力封装成 MCP 工具、允许客户用自己的模型编排。建议分层——读操作先开放、写操作走审批与审计，先把"查数、比价、追单"这类高频只读场景 MCP 化。这样既不承担客户模型选型的合规责任，又能吃到"客户已有 AI 入口"的流量</div>
+  </div>
+
+  <div class="card">
+    <h2>罗克韦尔收购奥地利 AMR 厂商 AGILOX：AMR 业务规模翻倍，叉车式机器人并入 OTTO 平台</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 11 月 18 日签署最终协议（11 月 23 日起行业媒体报道）</li>
+      <li><strong>人物/机构：</strong>Rockwell Automation（NYSE: ROK）；AGILOX（奥地利）；OTTO Motors（罗克韦尔旗下 AMR 平台）</li>
+      <li><strong>事件：</strong>罗克韦尔宣布收购 AGILOX，后者以自研 AI 与集群（swarm）网络技术驱动高端自主移动机器人，主打叉车式 AMR。交易完成后，AGILOX 的叉车式产品将与 OTTO 的平板式 AMR 组成"平板 + 叉车"的完整物料搬运矩阵，补齐从线边配送到托盘搬运的场景。交易金额未披露，预计 2027 财年第二季度完成，仍需监管批准</li>
+      <li><strong>数据：</strong>罗克韦尔称收购将使其 AMR 业务规模扩大一倍以上；金额未披露；交割窗口为 2027 财年 Q2</li>
+      <li><strong>关键名词：</strong>AMR、集群调度（swarm）、叉车式机器人、OTTO、物料搬运自动化</li>
+    </ul>
+    <div class="point">💡 看点：注意"集群调度"这个词——多车协同靠上层统一分配任务与交通管制，不是每台车各自找活。这意味着 WMS/WES 必须提供"任务池 + 优先级 + 路径互斥"的标准接口。国内做仓储产品的，如果还把 AGV/AMR 对接做成一家一套私有协议，客户换车、扩车就被锁死；按 VDA 5050 或自建统一任务模型沉淀下来，才是可复用的资产</div>
+  </div>
+
+  <div class="cat">🛒 采购与供应管理</div>
+
+  <div class="card">
+    <h2>电解铜一周跌 9.86% 后 LME 单日反弹 3.19%，原料价格进入"双向剧烈波动"</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 11 月 26-28 日（国内现货 11 月 26 日；LME 11 月 27 日收盘）</li>
+      <li><strong>人物/机构：</strong>上海有色网（SMM）；伦敦金属交易所（LME）；COMEX；国内铜加工与线缆企业</li>
+      <li><strong>事件：</strong>国内 1# 电解铜现货价 11 月 26 日报 95,100 元/吨，较上期下跌 10,400 元/吨，周跌幅 9.86%，周均价 97,480 元/吨。紧接着 LME 三个月期铜 11 月 27 日大涨 379 美元（+3.19%），盘中一度涨 6.45%，创 2 月以来最大单日涨幅，主要来自空头回补与风险偏好回升；COMEX 铜当周收涨 0.58% 至 5.517 美元/磅。一周内"深跌 + 急反弹"，让按周调价的采购合同直接失准</li>
+      <li><strong>数据：</strong>国内现货 95,100 元/吨（周 -9.86%）；周均价 97,480 元/吨（环比 -9.35%）；LME 单日 +379 美元/+3.19%（盘中最高 +6.45%）；COMEX 5.517 美元/磅（周 +0.58%）</li>
+      <li><strong>关键名词：</strong>现货价 vs 期货价、空头回补、价格联动条款、套期保值、BOM 成本重算</li>
+    </ul>
+    <div class="point">💡 看点：这种波动下"季度调价"必然失真，采购系统该升级成三件标配：合同里写明价格指数来源与取值频率；设置触发阈值与调价窗口（含生效滞后天数）；价格变动自动传导到 BOM 成本与销售报价。否则销售用上周的成本报价、采购按上周的价格签单，毛利在两头同时漏</div>
+  </div>
+
+  <div class="cat">🚢 港口与全球物流</div>
+
+  <div class="card">
+    <h2>苏伊士回归反而堵了欧洲港：11 月过境 1,194 艘、收入 5.93 亿美元，马士基对英国发预警<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 11 月 24-28 日（苏伊士运河管理局 11 月 24 日数据；马士基 11 月 24 日客户预警；英国货代 Davies Turner 11 月 27 日警示）</li>
+      <li><strong>人物/机构：</strong>苏伊士运河管理局（SCA，主席 Ossama Rabiee）；马士基（Maersk）；Lloyd's List Intelligence；Davies Turner（英国货代）</li>
+      <li><strong>事件：</strong>集运公司加速回归苏伊士航线，运河过境量同比大增；但亚洲港口拥堵造成船舶"扎堆"（vessel bunching），原本被绕行吸收的运力一次性释放，欧洲主要港口堆场与泊位吃紧，英国方向货物延误。马士基对英国与爱尔兰网络发布预警，点出进口量高位、船期延误、恶劣天气、铁路中断四个压力源，并限制部分空箱返还点；Davies Turner 称亚欧线班期可靠性下降、欧洲港口拥堵加剧</li>
+      <li><strong>数据：</strong>11 月 1 日以来过境 1,194 艘（去年同期 886 艘，+34.8%）、净吨 7,200 万吨（去年 3,700 万吨）、收入 5.93 亿美元（去年 2.95 亿美元）；11 月 16-22 日单周通过 984,782 TEU，仅比危机前低 24%；11-12 月亚欧航线约 60% 运力走苏伊士</li>
+      <li><strong>关键名词：</strong>船舶扎堆、空箱返还限制、船期可靠性、运力回归、绕行成本</li>
+    </ul>
+    <div class="point">💡 看点：运力回归不等于时效改善，这是今年最反直觉的一条。系统的要求是"船期要当动态数据处理，而不是静态主数据"：ETA 按航次滚动刷新、异常自动触发改港改配、空箱返还限制要进入提还箱任务。客户在做 2027 年长约时，建议把"继续绕行"和"完全回归"两种情景的到岸时效各算一遍，再定安全库存与承诺交期</div>
+  </div>
+
+  <div class="cat">🛍️ 零售与电商供应链</div>
+
+  <div class="card">
+    <h2>美国黑五线上消费 131 亿美元创纪录：AI 引流同比翻倍，转化率高出 68%<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 11 月 27 日（黑色星期五），Adobe Analytics 于 11 月 28 日公布</li>
+      <li><strong>人物/机构：</strong>Adobe Analytics；美国线上零售商与电商平台</li>
+      <li><strong>事件：</strong>Adobe 数据显示黑五当天美国线上消费 131 亿美元，创历史新高并超出其此前预测；截至美东时间 18:30 已达 97 亿美元（同比 +12.8%）。最值得关注的是流量结构：来自 AI 助手的推荐流量同比翻倍，且转化率比非 AI 流量高 68%，AI 正在成为新的"货架入口"。Adobe 预计网络星期一线上消费 151 亿美元，将成为美国首个单日突破 150 亿美元的线上消费日</li>
+      <li><strong>数据：</strong>黑五 131 亿美元（同比 +11.1%）；18:30 时点 97 亿（+12.8%）；周六预计 61 亿、周日 64 亿；网一预计 151 亿（+6.2%）；AI 来源流量同比翻倍、转化率高 68%</li>
+      <li><strong>关键名词：</strong>AI 推荐流量、转化率、峰值履约、促销库存分配、Cyber Monday</li>
+    </ul>
+    <div class="point">💡 看点："AI 流量转化率高 68%"对供应链的意义不在营销，而在预测。入口从"搜索 + 广告"变成"AI 对话推荐"，需求更容易在短时间内被集中引爆，也更难提前预测。库存与履约系统需要打通"渠道级实时销量"和"小时级补货触发"，促销备货从"按历史同期"改成"按实时转化率滚动修正"，否则爆单与滞销会同时出现在同一个 SKU 上</div>
+  </div>
+
+  <div class="cat">📊 行业报告与数据</div>
+
+  <div class="card">
+    <h2>1-10 月社会物流总额 312.4 万亿元增 4.8%，工业品物流增 5.3% 领跑</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 11 月 28 日 中国物流与采购联合会发布（人民日报 11 月 28 日报道）</li>
+      <li><strong>人物/机构：</strong>中国物流与采购联合会（CFLP）</li>
+      <li><strong>事件：</strong>1-10 月全国社会物流总额 312.4 万亿元，同比增长 4.8%，物流运行延续稳中有进、质效提升的态势；工业品物流需求基本盘稳固，1-10 月工业品物流总额同比 +5.3%，增量向装备制造、高技术制造等领域集中。此前公布的 10 月中国物流业景气指数为 51.2%，较上月回落 0.3 个百分点，仍连续 6 个月处在扩张区间</li>
+      <li><strong>数据：</strong>社会物流总额 312.4 万亿元（+4.8%）；工业品物流 +5.3%；10 月物流业景气指数 51.2%（-0.3pct，连续 6 个月扩张）</li>
+      <li><strong>关键名词：</strong>社会物流总额、工业品物流、物流业景气指数、装备制造、需求结构</li>
+    </ul>
+    <div class="point">💡 看点：总量增速 4.8%，但结构在换挡——增量集中在装备制造与高技术制造。这类客户的特征是"多品种、小批量、高价值、交付窗口硬"，对 ERP 的要求和传统大批量制造完全不同：项目式 BOM、序列号与批次追溯、齐套检查、按单排产与插单重排。做行业方案时，把"装备制造"当独立行业包打磨，比在通用制造模板上打补丁有效得多</div>
+  </div>
+
+  <div class="card">
+    <h2>2027 半导体展望：DRAM 供不应求延续，ASP 每 Gb 涨 18%、NAND 涨 31%</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 11 月（Sourceability 发布 2027 年半导体市场展望，引用 Gartner 预测；Gartner 11 月 9 日另发布 2027 年 CSCO 预测报告）</li>
+      <li><strong>人物/机构：</strong>Sourceability；Gartner</li>
+      <li><strong>事件：</strong>展望认为 2027 年存储供需缺口仍未闭合：Gartner 预计 2027 年 DRAM 供给较需求短缺 3.6%，DRAM 每 Gb 平均售价同比上涨 18%，NAND 闪存上涨 31%。同期 Gartner《Top CSCO Predicts 2027》把主题定为"AI 价值与风险治理"，强调在 AI 编排的工作流之上建立人的问责机制——即 AI 可以编排流程，但责任必须落到具体角色</li>
+      <li><strong>数据：</strong>2027 年 DRAM 供给缺口 3.6%；DRAM ASP per Gb +18%；NAND +31%（均为预测值）</li>
+      <li><strong>关键名词：</strong>供需缺口、ASP per Gb、AI 编排工作流、问责机制（accountability）、长协锁量</li>
+    </ul>
+    <div class="point">💡 看点："缺口从 5% 以上收窄到 3.6%"很容易被读成缓和，但对采购是坏消息——缺口收窄靠的是涨价抑制需求，不是产能释放。2027 年存储件的策略应该是"先锁量、再锁价"：先把多年期供货量与分配额度签下来，价格用公式挂钩，最后才谈折扣。这件事要现在进年度预算，等 Q1 缺料再谈，供应商只会给"配额 + 高价"</div>
+  </div>
+
+</section>
+
+<section class="day-section" id="day-2026-11-28">
 
   <div class="cat">🏢 ERP 厂商动态</div>
 
@@ -791,138 +915,6 @@
       <li><strong>关键名词：</strong>eBay Fulfillment、海外仓、仓配一体、跨境履约</li>
     </ul>
     <div class="point">💡 看点：平台官方履约项目向第三方仓网开放成为趋势，跨境卖家的 OMS 将同时对接"平台仓 + 自营海外仓 + 第三方仓"多套履约 API。库存与时效的统一视图、按平台规则自动分仓，会是跨境系统下一个竞争点</div>
-  </div>
-
-</section>
-
-<section class="day-section" id="day-2026-11-22">
-
-  <div class="cat">🏢 ERP 厂商动态</div>
-
-  <div class="card">
-    <h2>SAP CFO：AI 提效后人员规模将逐步下降，部分职能 18 个月提效约 20%<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 21 日（SAP 首席财务官在投资人沟通中的表态，MarketBeat 等转载）</li>
-      <li><strong>人物/机构：</strong>SAP SE 首席财务官；SAP 管理层</li>
-      <li><strong>事件：</strong>SAP CFO 表示，随着 AI 在研发与管理职能中提升效率，公司整体人员规模将随时间逐步下降，部分职能在 18 个月内生产率提升可达约 20%；同时 SAP 计划启用新的营收指标口径，以更清晰地反映云与 AI 业务的增长质量。这意味着 AI 对 ERP 厂商的冲击已从"产品功能"传导到自身的组织与成本结构</li>
-      <li><strong>数据：</strong>部分职能 18 个月提效约 20%；人员规模"随时间下降"；将启用新营收指标</li>
-      <li><strong>关键名词：</strong>AI 提效、headcount 下降、新营收指标、云订阅增长质量</li>
-    </ul>
-    <div class="point">💡 看点：顶级 ERP 厂商自己都在用 AI 压缩人力，说明"AI 是否真能省钱"已不是假设。对产品经理的启示是：内部把 AI 能力折算成可核对的效率指标（单据处理时长、异常处理人力），对外则要能回答客户"上线后我哪个岗位能少几个人"——这比演示智能体更重要</div>
-  </div>
-
-  <div class="card">
-    <h2>日立上线「TWX-21 调达 AI 服务」：用 AI Agent 让采购业务自主运转</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月（日立公布，IoTNEWS 等报道）</li>
-      <li><strong>人物/机构：</strong>株式会社日立制作所；HMAX Industry 产品线；TWX-21 云供应链服务平台</li>
-      <li><strong>事件：</strong>日立推出「TWX-21 调达 AI 服务」，利用 AI Agent 将采购等供应链管理业务自主化、高级化，并纳入 HMAX Industry 产品体系；服务面向使用其 TWX-21 云供应链服务的制造与流通企业，把询价、订单跟进等重复性采购事务交给 Agent 执行</li>
-      <li><strong>数据：</strong>TWX-21 为日立面向企业客户的云供应链服务，长期服务日本大型制造与流通企业（具体客户数未在本轮披露）</li>
-      <li><strong>关键名词：</strong>TWX-21、调达 AI、AI Agent、HMAX Industry、采购自主化</li>
-    </ul>
-    <div class="point">💡 看点：日本厂商走的是"既有 EDI/供应链网络 + Agent 增强"路线，而不是重建一套 AI 原生产品。国内 ERP 在做 AI 采购时同样有这条路——把已有供应商协同网络上的单据流先数字化，再让 Agent 接管对账、催交、询价，落地阻力远小于推翻重来</div>
-  </div>
-
-  <div class="card">
-    <h2>用友网络中标中国烟草总公司北京市公司采购项目，央国企业财一体化继续放量</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 21 日 08:00（用友网络中标公告，新浪财经个股资讯披露）</li>
-      <li><strong>人物/机构：</strong>用友网络科技股份有限公司（600588.SH）；中国烟草总公司北京市公司</li>
-      <li><strong>事件：</strong>用友网络披露中标中国烟草总公司北京市公司采购项目。近期用友在央国企方向持续拿单，同期公告还涉及中国联通财务公司金融服务平台迭代（境外银企）、南京中电熊猫信息产业集团用友 BIP 业财一体化试点及推广等项目，主线集中在集团财务管控与业财一体化信创升级</li>
-      <li><strong>数据：</strong>本轮中标公告未完整披露金额；可确认标的为烟草行业省级/市级公司采购项目</li>
-      <li><strong>关键名词：</strong>用友 BIP、业财一体化、境外银企、信创升级、集团财务管控</li>
-    </ul>
-    <div class="point">💡 看点：烟草、军工、能源这类央国企的采购已高度集中在"集团财务 + 采购平台 + 信创底座"的组合里。做 To B 供应链产品时，要提前设计多组织、多法人、境外银企直连、内控审批留痕这些"央国企刚需"，否则每次投标都要做一次定制开发</div>
-  </div>
-
-  <div class="cat">🛒 采购与寻源数字化</div>
-
-  <div class="card">
-    <h2>Coupa 调研：72% 采购负责人愿让 AI Agent 改单据，实际做到的不足 1%<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 17 日（Coupa 新闻稿；Incisiv 于 10 月执行调研）</li>
-      <li><strong>人物/机构：</strong>Coupa（agentic spend management 平台）；Incisiv；606 位采购、财务、供应链与 IT 高管（北美、EMEA、APJ）</li>
-      <li><strong>事件：</strong>《State of Agentic Procurement Report》显示，72% 受访者愿意让 AI Agent 创建或更新交易单据（请购、订单、发票等），但实际由 Agent 完成的比例不足 1%；Agent 目前只承担约 4% 的工作量，受访者预计一年内增长到约三倍；数据质量与系统集成被列为最大障碍（约 29% 受访者点名）</li>
-      <li><strong>数据：</strong>606 人；72% 意愿 vs &lt;1% 实际；约 4% 工作量由 Agent 承担、一年内约 3 倍；29% 归因数据质量/集成</li>
-      <li><strong>关键名词：</strong>agentic procurement、交易级 Agent、数据质量、系统集成、AI 治理</li>
-    </ul>
-    <div class="point">💡 看点：意愿 72%、落地 1%，说明瓶颈不在模型能力，而在主数据、权限与审批链路。产品机会是"Agent 就绪层"——统一供应商主数据与物料编码、把审批规则变成可执行策略、给每次 Agent 操作留完整审计轨迹；谁先把这层铺好，谁的 Agent 才敢真的写单据</div>
-  </div>
-
-  <div class="card">
-    <h2>LightSource 预览"供应商侧 AI Agent"：自动按买方模板填好 RFQ 报价，供应商确认即可提交</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 20 日（产品预览公布）</li>
-      <li><strong>人物/机构：</strong>LightSource（AI 采购平台）</li>
-      <li><strong>事件：</strong>LightSource 预览供应商侧 AI Agent：Agent 读取买方下发的 RFQ 报价模板，自动组织报价并填写，供应商只需复核后提交，把传统"供应商人工填表、来回澄清"的流程压缩为"Agent 起草 + 人工确认"</li>
-      <li><strong>数据：</strong>本次为预览阶段，未披露客户数量与定价</li>
-      <li><strong>关键名词：</strong>RFQ、supplier agent、报价模板、结构化报价、人审闭环</li>
-    </ul>
-    <div class="point">💡 看点：AI 采购的第一波红利可能不在买方省钱，而在降低供应商的"报价摩擦"。中小供应商报价慢、报价件残缺，是询价效率低的主因。把报价模板标准化 + Agent 代填，等于给采购方凭空增加了有效比价数量——这类体验在 SRM 里往往比多一个比价算法更能提效</div>
-  </div>
-
-  <div class="card">
-    <h2>Everful 完成 4850 万美元 A 轮：AI 自动核验供应商、直连亚洲工厂，冲击传统贸易商</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 20 日（融资消息公布）</li>
-      <li><strong>人物/机构：</strong>Everful（AI B2B sourcing 平台）；A 轮投资方（本轮公布）</li>
-      <li><strong>事件：</strong>Everful 完成 4850 万美元 A 轮，资金用于推广其"工厂直采"平台：用 AI 自动完成供应商资质核验、产能与合规筛查，把西方零售商与亚洲工厂直接对接，跳过传统贸易公司环节</li>
-      <li><strong>数据：</strong>A 轮 4850 万美元</li>
-      <li><strong>关键名词：</strong>AI sourcing、供应商核验、工厂直采、贸易中间商、跨境寻源</li>
-    </ul>
-    <div class="point">💡 看点：资本在赌"寻源中间层被 AI 吃掉"。对 ERP 供应链产品的启示是：供应商准入与尽调的数据（资质、产能、验厂、合规）本身就是资产，把它结构化成可查询、可评分、可审计的供应商档案，才有机会承接 AI 寻源的结果，而不是只做一张供应商主数据表</div>
-  </div>
-
-  <div class="cat">🚢 港口与全球物流</div>
-
-  <div class="card">
-    <h2>洛杉矶/长滩港罢工最后一刻叫停：PMA 与 ILWU Local 26 达成临时协议<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 21 日 18:59（CGTN 快讯、FreightWaves 同日报道；原合同期限为 11 月 21 日 00:01）</li>
-      <li><strong>人物/机构：</strong>太平洋海事协会（PMA）；国际码头与仓库工会（ILWU）Local 26；洛杉矶港、长滩港</li>
-      <li><strong>事件：</strong>PMA 宣布与代表约 250 名港口安保人员的 ILWU Local 26 就新合同达成临时协议，原定 11 月 21 日凌晨开始的罢工被避免。该批安保人员值守 6 个集装箱码头，此前 PMA 称相关码头承担长滩港约 85%、洛杉矶港约 33% 的货量；临时协议仍需工会成员表决通过</li>
-      <li><strong>数据：</strong>约 250 名安保人员；6 个集装箱码头；长滩港约 85%、洛杉矶港约 33% 货量；协议待成员表决</li>
-      <li><strong>关键名词：</strong>临时协议（tentative agreement）、纠察线、集装箱码头、劳资风险</li>
-    </ul>
-    <div class="point">💡 看点：风险解除不等于风险消失——临时协议要过会员投票，且 2027 年仍有多个码头合同到期节点。把"合同到期日 + 谈判节点"做成物流风险日历，接入供应商与订单履约看板，比事后追延误更有价值；这也是一次很好的情景演练：假设罢工 3 天，哪些订单需要改港或转空运</div>
-  </div>
-
-  <div class="card">
-    <h2>UPS 收购 Smartways Logistics，补齐澳新医药与临床试验冷链网络</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月（本周签署协议，西班牙物流媒体 informacionlogistica 等 11 月 20-21 日报道）</li>
-      <li><strong>人物/机构：</strong>UPS；Smartways Logistics（澳新医药物流运营商）</li>
-      <li><strong>事件：</strong>UPS 签署协议收购 Smartways Logistics，标的主营医药与医疗器械、临床试验物料等关键医疗货件的物流，业务覆盖澳大利亚与新西兰。交易将并入 UPS Healthcare 体系，补齐其在澳新地区的医药冷链与专业操作能力</li>
-      <li><strong>数据：</strong>标的市场为澳大利亚、新西兰；交易金额未披露</li>
-      <li><strong>关键名词：</strong>医药冷链、临床试验物流、UPS Healthcare、区域网络并购</li>
-    </ul>
-    <div class="point">💡 看点：物流巨头正通过并购补齐垂直行业能力，而不是靠普货网络硬覆盖。做供应链产品时，医药/冷链必须独立建模：温区、批次效期、时效承诺、温度偏差记录与放行规则，都无法复用普货的库存与运输模型——这类行业模板是最难被通用平台替代的护城河</div>
-  </div>
-
-  <div class="cat">🌐 跨境与贸易政策</div>
-
-  <div class="card">
-    <h2>中国—东盟自贸区 3.0 版 12 月 1 日生效，海关总署第 287 号令 12 月 31 日施行<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 16 日（马尼拉中国—东盟领导人会议宣布 12 月 1 日生效）；2026 年 11 月 20 日（海关总署第 287 号令公布，12 月 31 日施行）</li>
-      <li><strong>人物/机构：</strong>中国商务部；东盟各国；海关总署</li>
-      <li><strong>事件：</strong>中国—东盟自贸区 3.0 版升级议定书将于 12 月 1 日正式生效，新增供应链合作章节，双方承诺推动关键货物与服务自由流动，通过多式联运、港口可持续建设与效率提升缓解物流瓶颈，并加强"智慧海关"合作、简化通关程序。同期海关总署第 287 号令修改《保税区检验检疫监督管理办法》《进出境运输工具监管办法》《进口货物直接退运管理办法》三部规章，对接《生态环境法典》</li>
-      <li><strong>数据：</strong>CAFTA 3.0 生效日 2026-12-01；287 号令施行日 2026-12-31；涉及 3 部规章</li>
-      <li><strong>关键名词：</strong>CAFTA 3.0、供应链合作章节、智慧海关、原产地累积规则、保税区检验检疫</li>
-    </ul>
-    <div class="point">💡 看点：两件事都是"有明确生效日"的硬节点。原产地规则升级后，区域累积让同一票货可能有多种原产地方案，关务系统要能并行测算并给出最优解；保税区检验检疫条款调整则是 12 月 31 日前的合规改造窗口，涉及保税电商、保税维修等业务的产品需要立刻排期</div>
-  </div>
-
-  <div class="card">
-    <h2>宁波跨境电商特殊区域年度出口货值首破百亿：101.02 亿元，同比 +94.87%</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 21 日（人民网浙江频道、浙江日报报道；数据截至 11 月 19 日）</li>
-      <li><strong>人物/机构：</strong>宁波海关；宁波梅山保税港区等特殊监管区域</li>
-      <li><strong>事件：</strong>截至 11 月 19 日，2026 年宁波跨境电商特殊区域出口货值达 101.02 亿元，同比增长 94.87%，为该业务开展以来首次年度突破百亿元，用时 6 年多。跨境电商特殊区域出口指企业依托海关特殊监管区域或保税物流中心（B 型），以保税电商监管方式离境</li>
-      <li><strong>数据：</strong>101.02 亿元；同比 +94.87%；首破百亿；2020 年 1 月 3 日全国首单起算，用时 6 年多</li>
-      <li><strong>关键名词：</strong>跨境电商特殊区域出口、保税物流中心（B 型）、保税电商、1210 监管方式</li>
-    </ul>
-    <div class="point">💡 看点：保税备货出口在放量，意味着 ERP/OMS 要能处理"境内关外"的库存账、退货入区、以及 1210 与 9610 两种监管方式下的单证差异。卖家系统里"保税仓 + 海外仓"的组合库存视图、以及在途与在区货值的分账，会成为跨境场景的刚需能力</div>
   </div>
 
 </section>
