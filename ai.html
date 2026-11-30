@@ -125,13 +125,13 @@
 
 <!-- DAY-TABS（由新到旧排列，最新在最左；定时任务每天在最前插入新 Tab，并删除 7 天前的旧 Tab） -->
 <div class="day-tabs" id="day-tabs">
-  <button class="day-tab active" data-day="2026-11-29">11/29 周日</button>
+  <button class="day-tab active" data-day="2026-11-30">11/30 周一</button>
+  <button class="day-tab" data-day="2026-11-29">11/29 周日</button>
   <button class="day-tab" data-day="2026-11-28">11/28 周六</button>
   <button class="day-tab" data-day="2026-11-27">11/27 周五</button>
   <button class="day-tab" data-day="2026-11-26">11/26 周四</button>
   <button class="day-tab" data-day="2026-11-25">11/25 周三</button>
   <button class="day-tab" data-day="2026-11-24">11/24 周二</button>
-  <button class="day-tab" data-day="2026-11-23">11/23 周一</button>
 </div>
 <!-- /DAY-TABS -->
 
@@ -139,7 +139,107 @@
 
 <!-- DAY-SECTIONS（与 Tab 一一对应，最新的在最上面） -->
 
-<section class="day-section active" id="day-2026-11-29">
+<section class="day-section active" id="day-2026-11-30">
+
+  <div class="cat">🚀 模型 &amp; 产品</div>
+
+  <div class="card">
+    <h2>Google 最强模型 Gemini 4 Carbon 全面开放：入门价 12 月 1 日起翻倍<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>11月30日全量开放（此前约两周仅向 Fairwind Program 的网络安全防御者开放；入门价 12 月 1 日起上调）</li>
+      <li><strong>人物/机构：</strong>Google DeepMind；开发者经 Gemini API（AI Studio、Android Studio）调用，Google AI Ultra 订阅者在 Gemini 应用、搜索 AI Mode、Antigravity 中可用</li>
+      <li><strong>事件：</strong>最强模型 Gemini 4 Carbon 正式全面开放（GA），面向开发者、企业、科学家与普通用户；定位为多步编码调试、开放式科学研究、漏洞研究等"测试模型极限"的任务，日常软件工程与知识工作仍推荐 Argon；Antigravity 同步上线 /swarm 预览——一条提示调度一组协作 Agent，Carbon 承担架构、协调、审计等深推理角色，快模型在隔离工作区并行实现，再由对抗校验器检查每处改动</li>
+      <li><strong>数据：</strong>入门价输入 2 美元/百万 token、输出 10 美元/百万，仅维持至 11 月 30 日，12 月 1 日起翻倍至 4/20 美元（约为 Claude Fable 5.2 列表价的 1/4）；官方称在 CursorBench 4.0、Perplexity WANDR、Zapier AutomationBench 三榜登顶，单任务成本较次优外部模型低 2 倍以上；安全测试：Gray Swan IPI 基准提示注入成功率 0%、自适应红队下单次攻破率 0.8%（Argon 为 3.1%）、Agent 诚实性基准通过率 92%（Argon 70%）</li>
+      <li><strong>关键名词：</strong>Gemini 4 Carbon、Fairwind Program、/swarm 多智能体编排、提示注入（prompt injection）、对抗校验器</li>
+    </ul>
+    <div class="point">💡 看点：前沿模型开放正在变成"定价权游戏"——3 天倒计时的入门价是在制造基准测试窗口，榜单全是厂商自报，听一半留一半；但 0% 提示注入成功率这类安全指标值得敏感场景盯一眼。对做 Agent 的团队，"强模型当指挥、快模型干活、校验器把关"的分工架构可以直接借鉴。</div>
+  </div>
+
+  <div class="card">
+    <h2>Cursor 云端 Agent 开放多人协作：Slack、Jira、GitHub 都能"驾驶"同一个 Agent</h2>
+    <ul>
+      <li><strong>时间：</strong>11月27–28日分两批上线</li>
+      <li><strong>人物/机构：</strong>Cursor（Anysphere）</li>
+      <li><strong>事件：</strong>云端 Agent 支持多人协作：团队成员可从 Slack、Microsoft Teams、Jira、Linear、GitHub 共同操控同一个运行中的 Agent 会话——一人在 Slack 里发起任务，另一人在关联的 Linear 工单补充约束，第三人在 PR 上留评审意见，全部落在同一会话；共享 Agent 以团队所有的服务账号（service account）运行，个人密钥不接触 Agent 机器，每条消息保留发送者本人的 MCP 连接、审批、计费与 commit 署名；仓库访问按人逐一校验，跟进权限是团队设置而非发起人私有</li>
+      <li><strong>数据：</strong>协作渠道 5 个（Slack/Teams/Jira/Linear/GitHub）；管理端新增 Cloud Agents API 限速——仓库列表端点每分钟 5 次、每小时 30 次；新增 trusted-issuer 服务端签名令牌，无需保存刷新令牌</li>
+      <li><strong>关键名词：</strong>云端 Agent、多人协作、服务账号、trusted-issuer tokens、MCP</li>
+    </ul>
+    <div class="point">💡 看点：协作单元正从"编辑器"迁到"Agent 本身"，而且治理轨道（服务账号、审计、限速）与功能同步上线、不是出事后再补——企业 Agent 从个人工具变成组织资产的信号。选型时把"支持团队服务账号 + 审计日志"写成硬性指标，比压价格更重要。</div>
+  </div>
+
+
+  <div class="cat">🧠 芯片 &amp; 算力</div>
+
+  <div class="card">
+    <h2>NVIDIA GTC 开幕：Vera Rubin 平台七芯片全面量产，Groq LPU 并入体系<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>11月30日（GTC 华盛顿特区大会开幕日，11月30日–12月3日；AWS re:Invent 同日开幕，11月30日–12月4日）</li>
+      <li><strong>人物/机构：</strong>NVIDIA（CEO 黄仁勋）；Anthropic CEO Dario Amodei、OpenAI CEO Sam Altman 发声背书；AWS、Google Cloud、Microsoft Azure、OCI 及 CoreWeave 等 Cloud Partners 将部署</li>
+      <li><strong>事件：</strong>发布 Vera Rubin 平台：七颗新芯片进入全面量产——Vera CPU、Rubin GPU、NVLink 6 交换机、ConnectX-9 SuperNIC、BlueField-4 DPU、Spectrum-6 以太网交换机，以及新集成的 NVIDIA Groq 3 LPU 推理加速器，组合成五种整机架（NVL72 GPU 机架、Vera CPU 机架、Groq 3 LPX 推理机架、BlueField-4 STX 存储机架、Spectrum-6 SPX 以太网机架）；同步发布 DSX 数据中心平台（DSX Max-Q 动态供电、DSX Flex 电网柔性运行）与 Vera Rubin DSX AI 工厂参考设计</li>
+      <li><strong>数据：</strong>NVL72 机架集成 72 颗 Rubin GPU + 36 颗 Vera CPU，训练大型 MoE 模型所需 GPU 数量约为 Blackwell 平台的 1/4，推理每瓦吞吐最高 10 倍、单 token 成本约 1/10；Groq 3 LPX 机架 256 颗 LPU、片上 SRAM 128GB、scale-up 带宽 640TB/s，每兆瓦推理吞吐最高 35 倍，2026 下半年上市；BlueField-4 STX 存储 + DOCA Memos 可令推理吞吐最高再升 5 倍；DSX Max-Q 可在固定电力数据中心多部署 30% 算力，DSX Flex 号称解锁 100GW 电网闲置电力</li>
+      <li><strong>关键名词：</strong>Vera Rubin、NVL72、Groq 3 LPU、POD 级系统、KV 缓存存储、DSX</li>
+    </ul>
+    <div class="point">💡 看点：算力的计量单位正从"单卡"变成"机架/POD"——七芯片协同设计、存储层专门伺候 KV 缓存，推理成本曲线会继续下探；Groq LPU 以"平台原生"身份并入 NVIDIA 体系值得持续追踪。对要租算力、报项目的团队：报价口径请按机架谈，合同里写清机型与上架时间（各云 2026 下半年起陆续铺开）。</div>
+  </div>
+
+  <div class="card">
+    <h2>台积电推出 AI Design Kit：把晶圆厂知识打包给 AI Agent，A14 首发支持</h2>
+    <ul>
+      <li><strong>时间：</strong>11月下旬（2026 欧洲 OIP 生态研讨会·慕尼黑披露，Tom's Hardware 等报道）</li>
+      <li><strong>人物/机构：</strong>台积电（TSMC）；Cadence、Synopsys、Siemens 等 EDA 厂商；台积电生态与联盟负责人 Aveek Sarkar</li>
+      <li><strong>事件：</strong>推出 AI Design Kit——把特定工艺的技术信息、实现指南与设计方法论打包成 AI Agent 可直接消费的知识层，与传统 PDK 互补，不替代 Cadence/Synopsys/Siemens 的 EDA 软件；A14 为首个支持节点；现场演示中，Cadence InnoStack 与 Synopsys ImplementationAgent 仅凭一条自然语言提示即产出合格的 A14 自动布局布线参考流程——过去需要工程师数周的脚本工作；台积电还提议由客户端编排 Agent 统一调度诊断、电源网络、时序收敛、设计规则检查、拥塞优化等专业子 Agent 昼夜迭代</li>
+      <li><strong>数据：</strong>相对 N5，设计规则数量 N3P 增 2.3 倍、N2P 增 3.1 倍、A14 增 3.6 倍，可用标准单元相应增 2.8/5/4.6 倍；官方称数字设计效率提升 3–5 倍、模拟/射频设计最高 6 倍；有客户希望把 18 个月的芯片研发周期压进 12 个月以内；A14 PDK 0.9 版 11 月底开放客户设计，2027 下半年风险量产，2028 年底量产</li>
+      <li><strong>关键名词：</strong>AI Design Kit、PDK、A14、自动布局布线（P&amp;R）、编排 Agent</li>
+    </ul>
+    <div class="point">💡 看点：晶圆厂知识正在变成"机器可读层"——谁先打包谁加深客户锁定，EDA 厂商的位置反而被强化。对半导体供应链：A14 的 2028 年底量产节点是下游设备、材料、封测排产的时间锚；AI 吃掉"物理实现"环节后，芯片设计人力会向架构与验证倾斜。</div>
+  </div>
+
+
+  <div class="cat">🏭 产业 &amp; 应用</div>
+
+  <div class="card">
+    <h2>微软研究院量化 Agent 过度编辑：多改 2.33 倍行数，但 61% 在补测试</h2>
+    <ul>
+      <li><strong>时间：</strong>11月25日（arXiv 预印本 2611.34875）</li>
+      <li><strong>人物/机构：</strong>Microsoft Research</li>
+      <li><strong>事件：</strong>提出 Delta Residue Attribution 方法，回答"Agent 比人改得多，多出来的是不是垃圾"：回放 Agent 轨迹，把最终补丁逐块追溯到产生它的步骤，撤销该块并重跑任务测试判定必要性；共分析 7,660 条 GitHub Copilot CLI 解决轨迹（覆盖 18 个前沿模型：SWE-bench Verified 6,728 条、DeepSWE 932 条），并用同一标尺度量人类开发者的补丁</li>
+      <li><strong>数据：</strong>Agent 补丁改动行数中位数是人类的 2.33 倍，但多出的编辑中 61% 在补测试、13% 在补文档；按"代码必要性"打分，Agent 平均 0.887 略高于人类 0.864，18 个模型中 11 个留下的冗余代码比人类还少；但约 11% 的代码单元仍属多余，其中 89% 会改变程序行为而非无害残留；用可见测试自动剪枝的召回率 67%、精确率 46%，让 Agent 自审补丁的召回率仅 36%</li>
+      <li><strong>关键名词：</strong>Delta Residue Attribution、代码必要性（code necessity）、SWE-bench Verified、过度编辑（over-editing）</li>
+    </ul>
+    <div class="point">💡 看点："Agent 改得多"不等于"改得差"——多出的行大多在补测试写文档，真正的风险藏在 11% 冗余里那 89% 的行为变更。榜单 resolve rate 与补丁整洁度不相关，选型评测要把"代码必要性"加进去；日常 code review 优先看非测试改动。</div>
+  </div>
+
+
+  <div class="cat">🔐 安全 &amp; 合规</div>
+
+  <div class="card">
+    <h2>SAP 确认遭网络攻击：黑客入侵 GitHub 复制并篡改源码，全球百强 99 家或受牵连<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>11月27日（上周五）向媒体确认，周末持续发酵</li>
+      <li><strong>人物/机构：</strong>SAP（全球最大 100 家企业中的 99 家运行其软件）；攻击者身份未公开；DER SPIEGEL、BleepingComputer、dpa 等披露细节</li>
+      <li><strong>事件：</strong>SAP 确认遭遇网络安全事件：黑客利用窃取的员工凭证入侵其 GitHub 开发环境，复制并篡改源代码；SAP 称调查迄今未发现客户业务数据遭未授权访问，但被篡改代码是否流入交付软件尚不明朗；内部已紧急启动"花岗岩计划"（Project Granite）——更换代码签名密钥、限制 GitHub 访问，并拒绝披露受波及系统详情；DER SPIEGEL 援引内部人士称攻击者窃取的是员工认证 token（SAP 未证实该细节）</li>
+      <li><strong>数据：</strong>全球 100 强企业中 99 家使用 SAP 软件；这是 SAP 今年内第二起 GitHub 相关安全事件；客户数据泄露暂无证据</li>
+      <li><strong>关键名词：</strong>软件供应链攻击、源码完整性、凭证窃取、代码签名密钥、花岗岩计划</li>
+    </ul>
+    <div class="point">💡 看点：ERP 行业最该紧张的一条——攻击目标是"源码仓库"而不是数据库，代码被改就可能埋后门，比数据泄露更难排查。做 ERP/供应链系统的团队值得照着自查三件事：GitHub 组织的 token 生命周期与最小权限、代码签名密钥的轮换预案、交付产物与源码仓库的完整性校验。SAP 都会被打，自家更要当回事。</div>
+  </div>
+
+  <div class="card">
+    <h2>AWS 上线企业托管授权：Agent 用公司 IdP 登录，不再囤长期凭证</h2>
+    <ul>
+      <li><strong>时间：</strong>11月24–25日（AWS Security Blog 官宣）</li>
+      <li><strong>人物/机构：</strong>亚马逊云科技（AWS）；Okta 等企业身份提供商（IdP）</li>
+      <li><strong>事件：</strong>AWS Sign-In 支持"企业托管授权"（Enterprise-Managed Authorization）：组织可用现有 IdP（如 Okta）授权 AI Agent 访问 AWS MCP Server，无需再为 Agent 单独签发 AWS 长期凭证；Agent 需要访问时，由 IdP 按策略签发短时、签名的 ID-JAG 断言，AWS Sign-In 校验后兑换绑定 IAM 角色的 OAuth 访问令牌；在 IdP 里禁用应用即立即切断所有后续令牌签发，IAM 权限继续约束 Agent 实际能做什么，CloudTrail 同时记录令牌签发与 Agent API 调用，可从策略变更回溯到 API 调用全链路</li>
+      <li><strong>数据：</strong>Agent 配置中 0 个长期凭证；断言短时有效；基于 OIDC/OAuth 标准（Identity Assertion JWT Authorization Grant）</li>
+      <li><strong>关键名词：</strong>ID-JAG、企业 IdP、AWS MCP Server、非人类身份治理、CloudTrail 审计</li>
+    </ul>
+    <div class="point">💡 看点：无聊但决定"企业 Agent 能否规模化"的基础设施——非人类身份治理一直是 Agent 舰队的最大瓶颈，第一方把"IdP 决策"和"云权限"桥接后，凭证泛滥的主要借口没了。跑在 AWS 上的 Agent 项目应立即盘点：自家 Agent 现在用什么凭证？该标准基于 OIDC，其他云很快会跟进。</div>
+  </div>
+
+</section>
+
+
+<section class="day-section" id="day-2026-11-29">
 
   <div class="cat">🚀 模型 &amp; 产品</div>
 
@@ -934,116 +1034,6 @@
       <li><strong>数据：</strong>官方暂未披露具体技术细节与价格</li>
       <li><strong>关键名词：</strong>数据控制、企业级 AI 安全、数据治理</li>
     </ul>
-  </div>
-
-</section>
-
-<section class="day-section" id="day-2026-11-23">
-
-  <div class="cat">🛡️ 安全 &amp; 伦理</div>
-
-  <div class="card">
-    <h2>OpenAI 首席科学家首次公开预训练核心指标，呼吁全行业商定"研发上限"<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>当地时间 11 月 22 日（周日）发布长文，11 月 23 日早间国内科技媒体密集跟进</li>
-      <li><strong>人物/机构：</strong>OpenAI 首席科学家 Jakub Pachocki（雅库布·帕霍茨基）；全球头部 AI 实验室</li>
-      <li><strong>事件：</strong>发布长文《Perplexity and Intelligence》，首次公开一组从未披露的内部预训练指标（困惑度），并提议建立行业标准、设定首个"研发上限"——以一项可在各家实验室统一追踪的关键指标来衡量，在人类理解、监测 AI 行为的能力达到明确里程碑之前不得突破；他同时警告，先进 AI 最早可能在 2027 年进入加速自我发展阶段，全行业需联手给研发"踩刹车"</li>
-      <li><strong>数据：</strong>首次公开预训练困惑度等核心指标；提出"首个研发上限"机制；预测 2027 年为潜在加速临界点</li>
-      <li><strong>关键名词：</strong>Perplexity（困惑度）、预训练指标、研发上限、行业统一标准、AI 安全里程碑</li>
-    </ul>
-    <div class="point">💡 看点：头部实验室第一次主动谈"集体限速"，算力军备竞赛的逻辑可能从"比谁跑得快"转向"比谁先证明自己可控"。若真的落地，数据中心与高端芯片的需求增速预期会先于技术本身被改写；对企业选型者，模型能力上限反而可能变成可规划的常量。</div>
-  </div>
-
-  <div class="cat">💰 融资 &amp; 并购</div>
-
-  <div class="card">
-    <h2>马斯克警告：AI 行业明年可能面临严重资金短缺<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>美东 11 月 22 日在社交媒体回复算力缺口预警帖，11 月 23 日早间"全球科技早参"等国内媒体转载</li>
-      <li><strong>人物/机构：</strong>马斯克（特斯拉 CEO）；AI 算力产业链投资方与供应商</li>
-      <li><strong>事件：</strong>马斯克表示，让如此大规模的算力设备通电、冷却并实现稳定运行"极其困难"；若全行业从支付算力成本到设备稳定创收的周期累计推迟数月，仅营运资金一项就可能需要额外投入数千亿美元，并反问"这些资金将从何而来"；原帖列举的支撑数据包括 GPU 现货价格持续上涨、算力资源难以锁定、HBM 与 DRAM 供应紧张等</li>
-      <li><strong>数据：</strong>营运资金缺口数千亿美元量级；GPU 现货涨价、HBM/DRAM 紧缺被列为佐证</li>
-      <li><strong>关键名词：</strong>营运资金、算力创收周期、HBM/DRAM 供给、AI 基建投资回报</li>
-    </ul>
-    <div class="point">💡 看点：AI 基建的"钱从哪来"开始被巨头公开质疑——对上游供应链企业，这提示 2027 年订单量虽大，但账期与回款风险可能同步放大；供电、冷却等配套设施反而是确定性更高的环节。也有观点认为部署落地慢一拍，对行业未必是坏事。</div>
-  </div>
-
-  <div class="cat">🚀 模型 &amp; 产品</div>
-
-  <div class="card">
-    <h2>黎曼猜想证明通过 Lean 形式化验证：Anthropic 90 后数学家与 Claude 合作攻克 167 年难题<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 20 日公布证明（恰逢黎曼诞辰 200 周年学术研讨会在深圳开幕），11 月 22 日 Lean FRO 与 Mathlib Initiative 发布联合声明，11 月 23 日持续发酵</li>
-      <li><strong>人物/机构：</strong>Anthropic 数学家 Levent Alpöge（莱文特·阿尔珀格）；开源形式化证明社区 Lean FRO 与 Mathlib Initiative；Claude 大模型；菲尔兹奖得主梅纳德、丘成桐等数学家公开回应</li>
-      <li><strong>事件：</strong>Alpöge 公布借助 Claude 发现的黎曼猜想证明方法，并通过扩展该方法一并解决广义黎曼猜想；Lean 与 Mathlib 联合声明确认证明通过形式化验证，对其正确性"完全有信心"；证明代码库已公开</li>
-      <li><strong>数据：</strong>黎曼猜想提出已 167 年；验证由开源形式化证明社区完成；Alpöge 为 90 后数学家</li>
-      <li><strong>关键名词：</strong>黎曼猜想、广义黎曼猜想、Lean 形式化验证、Mathlib、AI for Mathematics</li>
-    </ul>
-    <div class="point">💡 看点：数学界等了 167 年的"机器裁判"到位了——"证明是否成立"从此可以交给形式化验证机械判定，这是 AI for Science 迄今最硬的成果之一。对研发型企业的启示："AI 辅助 + 机器验证"的组合已能啃最硬的智力问题，研发流程里值得预留 AI 验证环节。</div>
-  </div>
-
-  <div class="card">
-    <h2>上海"记忆张量"联合英伟达发布 MemT 1.0 Pro：长历史记忆评测世界第一</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 23 日发布</li>
-      <li><strong>人物/机构：</strong>上海记忆张量（MemTensor）；英伟达</li>
-      <li><strong>事件：</strong>发布 MemT 1.0 Pro 版大模型，在两项长历史记忆评测及综合平均得分上排名世界第一；其前代 MemT 1.0 为全球首个"记忆原生"大模型，主打解决 AI"长记性"问题</li>
-      <li><strong>数据：</strong>两项长历史记忆评测 + 综合平均得分世界第一（官方未公布具体分数）</li>
-      <li><strong>关键名词：</strong>记忆原生（Memory-native）、长历史记忆、MemT 1.0 Pro、长上下文</li>
-    </ul>
-    <div class="point">💡 看点：模型竞争从"更长上下文"转向"更久记忆"——对 ERP 场景，能记住历史业务语境的模型比单纯堆上下文窗口更省 token，也更贴合跨月跨年的单据与账期场景。</div>
-  </div>
-
-  <div class="card">
-    <h2>印度 Sarvam AI 更新 105B 开源模型：推理成本降约三分之二、单 GPU 可部署</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 22 日通过 Token Factory 平台发布新 checkpoint（Sarvam-105B-1711）</li>
-      <li><strong>人物/机构：</strong>印度 Sarvam AI（班加罗尔）</li>
-      <li><strong>事件：</strong>发布 105B 开源权重模型的新 checkpoint，混合推理成本较此前下降近三分之二，指令跟随、工具使用与印度语言能力提升，支持单 GPU 部署</li>
-      <li><strong>数据：</strong>1050 亿参数；混合推理成本降约 2/3；单 GPU 可部署</li>
-      <li><strong>关键名词：</strong>开放权重、Token Factory、单 GPU 部署、混合推理成本</li>
-    </ul>
-    <div class="point">💡 看点：非中美阵营的开源力量选择"降本"而非"堆参数"——单 GPU 跑 105B 的低成本路线，对新兴市场政府与中小企业订单很有吸引力，开源模型的价格战正在继续向下压。</div>
-  </div>
-
-  <div class="card">
-    <h2>Google 桌面首页改版：经典"搜索"按钮让位 Gemini 快捷入口</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 19 日官宣，近两日起全球推送（11 月 21–23 日国内媒体持续报道）</li>
-      <li><strong>人物/机构：</strong>Google；搜索产品副总裁 Robby Stein</li>
-      <li><strong>事件：</strong>桌面版搜索首页经典的"Google 搜索"按钮被三个 Gemini 快捷按钮（创建图像、询问文件、头脑风暴）取代，并新增可折叠侧边栏，聚合最近的 AI 聊天记录与任务；输入关键词回车仍返回传统搜索结果，"手气不错"按钮保留</li>
-      <li><strong>数据：</strong>3 个 AI 快捷按钮 + 1 个 AI 侧边栏；全球桌面端逐步推送</li>
-      <li><strong>关键名词：</strong>AI Mode、Gemini 快捷按钮、搜索首页改版、流量入口 AI 化</li>
-    </ul>
-    <div class="point">💡 看点：全球最大流量入口把"搜索"按钮换成 AI 入口，是搜索产品形态的根本性转向——对依赖官网 SEO 获客的企业，纯关键词流量逻辑会持续被 AI 对话入口稀释，内容要开始为"被 AI 引用"优化。</div>
-  </div>
-
-  <div class="cat">🔐 安全 &amp; 合规</div>
-
-  <div class="card">
-    <h2>Signal 默认屏蔽截屏：防止手机内置 AI 智能体读取私密聊天</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 20 日宣布，随版本落地（iOS Signal 8.37 / Android 8.35.1+），11 月 22–23 日持续发酵</li>
-      <li><strong>人物/机构：</strong>Signal（非营利 Signal 基金会旗下加密通讯应用）</li>
-      <li><strong>事件：</strong>默认限制截屏与录屏，防止手机系统内置 AI 助手（如 Siri AI）读取私密聊天内容；iOS 端默认启用"阻止 Siri AI"，用户可选择临时关闭 10 分钟或永久禁用；Android 端检测到 AI 助手试图截屏读取消息时自动启用"屏幕安全"策略。此前 Signal 曾警告：端到端加密只保护传输过程，防不了拿到屏幕权限的 AI Agent</li>
-      <li><strong>数据：</strong>iOS 8.37 / Android 8.35.1 起生效；临时关闭时长 10 分钟</li>
-      <li><strong>关键名词：</strong>端到端加密、屏幕安全、AI Agent 权限、截屏限制、隐私边界</li>
-    </ul>
-    <div class="point">💡 看点：Agent 普及后，"屏幕"成了新的攻击面——Signal 率先把"AI 读屏"当默认威胁来防御。企业 IM、CRM、ERP 客户端同样会面对这类问题，"Agent 权限感知 + 敏感页面自动防护"值得纳入产品设计清单。</div>
-  </div>
-
-  <div class="cat">🏭 产业 &amp; 应用</div>
-
-  <div class="card">
-    <h2>Meta 温室气体排放激增 45%：AI 数据中心建设冲击 2030 净零目标</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 23 日 AI 日报汇总披露（源自 Meta 可持续发展信息更新）</li>
-      <li><strong>人物/机构：</strong>Meta</li>
-      <li><strong>事件：</strong>因大规模新建 AI 数据中心，Meta 温室气体排放同比增加 45%，公司 2030 年净零排放目标正被重新评估；AI 算力扩张的环境成本开始显性化</li>
-      <li><strong>数据：</strong>排放增 45%；净零目标年为 2030 年（重新评估中）</li>
-      <li><strong>关键名词：</strong>数据中心能耗、净零排放、ESG、算力扩张的环境成本</li>
-    </ul>
-    <div class="point">💡 看点：算力扩张的隐形成本开始在 ESG 报表上显形——对上游供应商（电力、冷却、服务器）而言，"碳排放数据"正在成为大客户招标里价格与交期之外的新硬门槛，越早建立碳盘查能力越主动。</div>
   </div>
 
 </section>
