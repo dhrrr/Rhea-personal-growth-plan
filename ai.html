@@ -125,13 +125,13 @@
 
 <!-- DAY-TABS（由新到旧排列，最新在最左；定时任务每天在最前插入新 Tab，并删除 7 天前的旧 Tab） -->
 <div class="day-tabs" id="day-tabs">
-  <button class="day-tab active" data-day="2026-11-30">11/30 周一</button>
+  <button class="day-tab active" data-day="2026-12-01">12/1 周二</button>
+  <button class="day-tab" data-day="2026-11-30">11/30 周一</button>
   <button class="day-tab" data-day="2026-11-29">11/29 周日</button>
   <button class="day-tab" data-day="2026-11-28">11/28 周六</button>
   <button class="day-tab" data-day="2026-11-27">11/27 周五</button>
   <button class="day-tab" data-day="2026-11-26">11/26 周四</button>
   <button class="day-tab" data-day="2026-11-25">11/25 周三</button>
-  <button class="day-tab" data-day="2026-11-24">11/24 周二</button>
 </div>
 <!-- /DAY-TABS -->
 
@@ -139,7 +139,131 @@
 
 <!-- DAY-SECTIONS（与 Tab 一一对应，最新的在最上面） -->
 
-<section class="day-section active" id="day-2026-11-30">
+<section class="day-section active" id="day-2026-12-01">
+
+  <div class="cat">🚀 模型 &amp; 产品</div>
+
+  <div class="card">
+    <h2>Cursor 更名 Grok Build：SpaceX 把 600 亿美元买来的品牌并入自家体系<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>11月30日完成品牌合并（12月7日起 Slack、GitHub、Linear、Jira 等处的 @cursor 提及须改为 @build）</li>
+      <li><strong>人物/机构：</strong>SpaceX / Grok（Cursor 团队；Cursor 于 2026 年 8 月被 SpaceX 以 600 亿美元收购）</li>
+      <li><strong>事件：</strong>Cursor 桌面端与 Grok Build TUI 统一为"Grok Build"品牌：桌面端即原 Cursor 应用，终端版底层换成 Cursor 的 Agent harness 并内置第三方模型；核心工程是从零重写 Agents Window，摆脱对 VS Code 内部实现的依赖，专门面向"同时管理几十到几百个 Agent"的并行场景；TUI 新增 Anthropic/Google/开源模型支持、把大任务拆给上百个并行 Agent 并自动校验的 code mode、跨会话动态记忆、Agent 间消息、手机端远程控制；提供 /import-claude、/resume-claude、/resume-codex 迁移工具搬走 Claude Code 与 Codex 的设置与会话</li>
+      <li><strong>数据：</strong>600 亿美元收购价；新 Agents Window 响应速度提升 3 倍、加载更快且占用内存更少；重写工作量从原计划数月压缩到数周；2027 路线图含 10GW 以上算力与首发 Starmind 卫星</li>
+      <li><strong>关键名词：</strong>Grok Build、Agents Window、Agents SDK、computer use、Starmind、多 Agent 并行</li>
+    </ul>
+    <div class="point">💡 看点：编码 Agent 已是开发者接触前沿模型的主入口，于是"入口品牌"被直接收进模型厂——工具层独立性的窗口正在关闭。对产品团队更实际的一条：迁移工具专门照顾 Claude Code 的权限、环境变量、MCP 配置和 hooks，说明"配置与会话能否整体搬迁"已经成了 Agent 产品的竞争点，选型时把它算进迁移成本。</div>
+  </div>
+
+  <div class="card">
+    <h2>Google 12 月 1 日静默切模型：2.5 系列请求被新模型接管，Gemini 4 同步涨价翻倍</h2>
+    <ul>
+      <li><strong>时间：</strong>12月1日起生效（11月2日已在 AI Studio 更新日志预告；Gemini 4 入门价同日结束优惠）</li>
+      <li><strong>人物/机构：</strong>Google / Google DeepMind；受影响的为调用 Gemini API 的开发者与企业</li>
+      <li><strong>事件：</strong>两处同日变更叠加：一是模型重定向——发往 gemini-2.5-pro 的请求改由 gemini-3.8-flash 应答，gemini-2.5-flash 请求改由 gemini-3.5-flash-lite 应答，调用不报错、返回仍是 200、代码里的模型字符串不用改，但计费按实际应答的模型结算，两代 2.5 模型已从 AI Studio 模型列表中移除；二是价格——Gemini 4 系列入门价结束，输入由 2 美元、输出由 10 美元（每百万 token）翻倍至 4/20 美元</li>
+      <li><strong>数据：</strong>2 个模型别名被重定向；价格 2→4 美元、10→20 美元（每百万 token）；需重测的行为变更包括 function calling、thought_signature 校验，以及 thinking_level 取代 thinking_budget</li>
+      <li><strong>关键名词：</strong>模型别名路由（alias routing）、gemini-3.8-flash、gemini-3.5-flash-lite、thinking_level、thought_signature</li>
+    </ul>
+    <div class="point">💡 看点：API 里的模型名正在从"版本承诺"退化成"别名"——不报错、不提醒、账单和行为一起悄悄变。ERP/供应链这类长周期系统接大模型时，务必锁死具体版本号 + 建一套回归测试用例（函数调用、思考签名、成本基线三项必测），否则一次静默换模型就可能让线上流程悄悄变味、成本悄悄翻倍。</div>
+  </div>
+
+  <div class="card">
+    <h2>字节发布 Seed Audio 1.5：单次生成拉到 6 分钟，新增视频参考与音频分轨</h2>
+    <ul>
+      <li><strong>时间：</strong>11月30日</li>
+      <li><strong>人物/机构：</strong>字节跳动（Seed 团队）</li>
+      <li><strong>事件：</strong>发布新一代音频创作模型 Seed Audio 1.5，面向专业级创作场景：新增视频参考与音频分轨（stem）能力，单次生成时长由 2 分钟提升到 6 分钟，支持 30 个语种的视频翻配，可基于自然语言提示词生成音频</li>
+      <li><strong>数据：</strong>单次生成 6 分钟（原 2 分钟）；支持 30 个语种翻配；新增 2 项能力（视频参考、音频分轨）</li>
+      <li><strong>关键名词：</strong>Seed Audio 1.5、音频分轨、视频参考、AI 翻配、自然语言提示</li>
+    </ul>
+    <div class="point">💡 看点：分轨输出意味着 AI 音频能进后期工作流，而不只是成品音轨凑数——这对出海营销、培训课件、产品演示的多语种本地化是直接降本项。做内容生产的团队可以开始把"翻配 + 分轨"写进标准流程，而不是当试验功能。</div>
+  </div>
+
+
+  <div class="cat">💰 融资 &amp; 并购</div>
+
+  <div class="card">
+    <h2>Cognition 洽谈新融资：估值最高 400 亿美元，编码 Agent 赛道继续冲高</h2>
+    <ul>
+      <li><strong>时间：</strong>11月30日报道（财联社援引消息）</li>
+      <li><strong>人物/机构：</strong>Cognition（编码 Agent Devin 的开发方）；投资方未披露</li>
+      <li><strong>事件：</strong>Cognition 正就新一轮融资进行谈判，投后估值最高可达 400 亿美元；若成交，将进一步确认 AI 编码赛道在资本市场的热度</li>
+      <li><strong>数据：</strong>投后估值最高 400 亿美元；参照：企业客户体验 Agent 公司 Sierra 于 11月23日宣布 17.5 亿美元 F 轮、估值 300 亿美元</li>
+      <li><strong>关键名词：</strong>Cognition、Devin、编码 Agent、投后估值</li>
+    </ul>
+    <div class="point">💡 看点：编码 Agent 的估值曲线已经脱离营收常识，但退出路径确实出现了（Cursor 以 600 亿美元被并购）——资本在为"能替人写完整个需求"的能力提前定价。对买方企业，这意味着按席位订阅的价格还会涨，早签长约比逐月续费更划算。</div>
+  </div>
+
+
+  <div class="cat">🧠 芯片 &amp; 算力</div>
+
+  <div class="card">
+    <h2>NVIDIA 把"GPU 在哪"变成可审计项：境外 neocloud 必须验证位置，新设首席合规官</h2>
+    <ul>
+      <li><strong>时间：</strong>11月30日宣布；黄仁勋 12月1日赴美国众议院情报、外交、中国委员会闭门作证，12月3日在参议院银行委员会公开作证</li>
+      <li><strong>人物/机构：</strong>NVIDIA（CEO 黄仁勋、总法律顾问 Tim Teter）；美国商务部工业与安全局（BIS）</li>
+      <li><strong>事件：</strong>扩大国家安全与出口管制合规计划：美国境外的 neocloud 服务商必须使用 Fleet Intelligence 工具验证已部署 GPU 的身份与物理位置，并向 BIS 审计供数；出货后仍要在客户现场核查产品是否留在获批地点；落实商务部新的远程访问规则，把通过云服务使用的算力也纳入合规审查，而不只盯物理硬件；组织上新增首席合规官（直接向 CEO 与董事会汇报）、全球情报与国家安全副总裁，并将首席安全官改为直接向黄仁勋汇报</li>
+      <li><strong>数据：</strong>Fleet Intelligence 2025 年上线，已覆盖超过 10 万块已部署的数据中心 GPU；3 位高管改为直接向 CEO 汇报</li>
+      <li><strong>关键名词：</strong>Fleet Intelligence、neocloud、BIS、远程访问规则、首席合规官</li>
+    </ul>
+    <div class="point">💡 看点：算力的"位置"正式变成可审计资产——以前合规只问"卖没卖给谁"，现在要问"这批卡现在在哪个机房、能不能证明"。对跨境业务和出海团队，租海外 GPU 的合同里很快会多出位置承诺、现场核查、远程访问三条条款，采购时提前问清比事后补证便宜得多。</div>
+  </div>
+
+  <div class="card">
+    <h2>NVIDIA 联手四家伙伴在以色列建 AI 工厂：2030 年前部署超 20 万块 GPU</h2>
+    <ul>
+      <li><strong>时间：</strong>11月30日（当地时间）</li>
+      <li><strong>人物/机构：</strong>NVIDIA；合作方 Crusoe、Highrise AI、Nebius、SDS AI</li>
+      <li><strong>事件：</strong>NVIDIA 宣布将与四家 AI 云服务与数据中心基础设施企业在以色列建设多个 AI 工厂，部署超过 20 万块 NVIDIA GPU，相关设施预计 2030 年前分阶段投入运营；项目采用 Blackwell 与 Rubin GPU、Grace 与 Vera CPU，以及高速网络设备与软件平台，用于支撑大规模模型训练与推理</li>
+      <li><strong>数据：</strong>20 万块以上 GPU；4 家合作方；2030 年前分阶段投运</li>
+      <li><strong>关键名词：</strong>AI 工厂、主权算力、Blackwell、Rubin、Nebius</li>
+    </ul>
+    <div class="point">💡 看点：主权 AI 基础设施已经从"国家级项目"下沉成"云厂商联合体项目"，中东与以色列成了新的算力枢纽——这类项目的排产周期长达数年，是服务器、电源、液冷、光模块供应链的长期订单锚点。</div>
+  </div>
+
+
+  <div class="cat">🔐 安全 &amp; 合规</div>
+
+  <div class="card">
+    <h2>Anthropic 主动把下一代模型预训练推迟到明年 1 月，并自设"14 天等待期"<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>11月30日（CEO 达里奥·阿马代伊发布长文《We Must Pace the Frontier, Part 2》）</li>
+      <li><strong>人物/机构：</strong>Anthropic（CEO Dario Amodei）</li>
+      <li><strong>事件：</strong>宣布下一代前沿模型的预训练从原定的今年 11 月推迟到明年 1 月，至少延后六周，理由是加固模型权重保护、提升对齐工作质量；若 1 月仍未达标将继续延期；同步自设"14 天等待期"——任何推进能力前沿的新模型训练完成后须静置 14 天才能用于改进后续模型的研究（安全与对齐工作豁免）；把数十名强化学习、预训练、推理团队的工程师转入对齐、安全、监控岗位，另有 100 余人调整；提出五条前沿 AI 立法原则：风险评估须覆盖内部训练与部署、由政府或许可第三方强制测试并有权阻止发布、独立评估员近乎员工级权限驻场、限制递归自我改进、以前沿速度控制（算力上限或能力阈值）为抓手</li>
+      <li><strong>数据：</strong>延期至少 6 周；自设 14 天等待期；建议立法层面设 60–90 天等待期；已修复内部系统 1.8 万余个安全问题；数十人转岗 + 100 余人调整</li>
+      <li><strong>关键名词：</strong>前沿模型预训练、14 天等待期、递归自我改进、能力阈值、模型权重安全</li>
+    </ul>
+    <div class="point">💡 看点：第一次有前沿实验室为了安全主动"让出时间"——六周在头部竞赛里是很贵的。对下游产品方，最实际的结论是：模型版本节奏会变得更不可预测，不要把产品路线图绑死在某一家模型的发布日期上，抽象层和可替换设计要留着。</div>
+  </div>
+
+  <div class="card">
+    <h2>OpenAI 数小时后回应：提出"超级智能应有上限"，并披露 9 月曾暂停训练<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>12月1日（阿马代伊文章发布数小时后）</li>
+      <li><strong>人物/机构：</strong>OpenAI（Sam Altman、Greg Brockman 联署；首席科学家 Jakub Pachocki 的困惑度研究为度量基础）</li>
+      <li><strong>事件：</strong>发布《People must remain in control of the future》，提出两条原则：超级智能超出人类智能的程度应存在"可演进的上限"，随安全、安保、对齐技术的信心与人类能力提升而调整；实验室每跨越一个能力阈值前，必须证明已具备充分防护。文中承诺"宁可永远不造出超级智能，也不以放弃人类对未来的控制权的方式造出它"，并呼吁所有前沿实验室作出同样承诺；度量上以困惑度（perplexity）作为最接近"模型智商"的近似，同时承认跨实验室比较困难、思维链带来的收益会被低估，因此只能与其他评测并用；另披露 9 月曾暂停最先进模型的训练与评估以完成安全作业，接受了真实的竞争成本</li>
+      <li><strong>数据：</strong>两条原则；1 次已披露的训练暂停（9月）；度量锚点为困惑度</li>
+      <li><strong>关键名词：</strong>能力阈值、可演进上限、困惑度（perplexity）、思维链、前沿实验室</li>
+    </ul>
+    <div class="point">💡 看点：同一周两家头部实验室给出两套"刹车"方案，差别在执行力——Anthropic 写了执法机制、改了自家排期，OpenAI 只给原则、没提政府角色。这基本就是明年美国 AI 立法争论的底稿。企业要做 AI 治理预案，"能力阈值 + 分级放行 + 每次阈值前提交证据"这套框架现在就能照抄，比等法规落地再补要省事。</div>
+  </div>
+
+  <div class="card">
+    <h2>欧盟 AI 法案 12 月 2 日大限：存量生成式系统的机器可读标识宽限期到期</h2>
+    <ul>
+      <li><strong>时间：</strong>12月2日（宽限期最后一天）</li>
+      <li><strong>人物/机构：</strong>欧盟委员会 AI Office 与各成员国监管机构；受约束方为在欧盟市场提供生成式 AI 的供应商与部署方</li>
+      <li><strong>事件：</strong>AI 法案第 50 条透明度义务自 2026 年 8 月 2 日起适用，但按 2026 年 5 月《AI Omnibus》临时协议，8 月前已上市的生成式系统获得过渡期至 12 月 2 日履行第 50(2) 条：生成合成音频、图像、视频或文本的输出必须以机器可读格式标注，并能被检测为人工生成或篡改；12 月 3 日起该义务覆盖存量已装机系统，而不只是新发布版本。第 50 条其他义务包括：必须告知用户正在与 AI 系统交互、情绪识别与生物特征分类的部署方须告知被采集者、深度伪造与用于公共议题的 AI 生成文本须披露；开源系统不获豁免，且不以被认定为高风险为前提</li>
+      <li><strong>数据：</strong>第 50(2) 条；宽限期自 8 月 2 日至 12 月 2 日；覆盖 4 类合成内容（音频、图像、视频、文本）</li>
+      <li><strong>关键名词：</strong>AI Act 第 50 条、机器可读标识、数字水印、SynthID-Text、AI Omnibus</li>
+    </ul>
+    <div class="point">💡 看点：出海欧盟的产品要立刻自查——只要功能里有"生成文案/图片/语音/视频"的出口，就必须能打标并可被检测，这条不认开源豁免、也不看是否高风险。做 ERP 或营销中台的话，把标识层做进输出管线（而不是事后补丁），是最省事的合规姿势。</div>
+  </div>
+
+</section>
+
+
+<section class="day-section" id="day-2026-11-30">
 
   <div class="cat">🚀 模型 &amp; 产品</div>
 
@@ -916,124 +1040,6 @@
       <li><strong>关键名词：</strong>生成式人工智能系统风险应对指南、国际标准、深度伪造、模型投毒</li>
     </ul>
     <div class="point">💡 看点：AI 治理从"各国自定规矩"进入"国际标准竞争"阶段——我国在生成式 AI 风险治理上抢占标准话语权，国内企业出海与跨境业务可提前对齐这套风险指南，合规体系大概率会向它靠拢。</div>
-  </div>
-
-</section>
-
-<section class="day-section" id="day-2026-11-24">
-
-  <div class="cat">🚀 模型 &amp; 产品</div>
-
-  <div class="card">
-    <h2>智谱正式发布旗舰大模型 GLM-5.4：Loop Transformer 新架构，7500 亿参数"跑两遍"<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11月23日晚间官方正式发布（当日上午 Coding Plan 订阅体系已先行上线，11月24日早间国内媒体密集跟进）</li>
-      <li><strong>人物/机构：</strong>智谱（Z.ai / 智谱华章）；火山方舟等模型平台</li>
-      <li><strong>事件：</strong>推出迭代升级的旗舰大模型 GLM-5.4，创新采用 Loop Transformer 全新架构（国内首款基于该架构的旗舰模型）：在总参数量保持不变的基础上，将模型的一部分循环迭代"跑两遍"，通过加深计算强化复杂场景推理性能；面向长程 Agent 与多文件复杂开发任务深度优化，支持超长上下文；同步上线 Coding Plan 订阅体系，官方并预告将推出参数量大幅升级的新一代模型</li>
-      <li><strong>数据：</strong>总参数量约 7500 亿（750B）；官方称推理能力对标自身 3-4 倍规模的模型；权重暂不开放，待完成"必要的安全加固"后再开源</li>
-      <li><strong>关键名词：</strong>Loop Transformer（循环 Transformer）、MoE 混合专家、Coding Plan、长程 Agent、开放权重</li>
-    </ul>
-    <div class="point">💡 看点：国内旗舰竞争从"堆参数"转向"卷架构"——参数量不变、用迭代换推理深度，一旦推理成本真降下来，企业采购大模型 API 的价格曲线会继续下探；Coding Plan 订阅制则说明国内厂商开始对标 Claude Code / Cursor 的开发者付费模式，模型变现从"卖接口"走向"卖生产力席位"。</div>
-  </div>
-
-  <div class="card">
-    <h2>OpenAI GPT-6.2 开放给 Plus 用户：发布仅 6 天就从工作场景下放到聊天 Tab</h2>
-    <ul>
-      <li><strong>时间：</strong>11月23日起向 Plus 及以上订阅用户推送（GPT-6.2 于当地时间 11月17日首发，面向 ChatGPT Work 与 Codex）</li>
-      <li><strong>人物/机构：</strong>OpenAI</li>
-      <li><strong>事件：</strong>将最新模型 GPT-6.2（含 Astra 与 Sol 两个版本）推送到 Plus 及以上订阅用户的 ChatGPT 聊天 Tab，日常对话即可调用；此前该模型仅限 ChatGPT Work 与 Codex 编程场景使用</li>
-      <li><strong>数据：</strong>2 个版本（Astra、Sol）；覆盖 Plus 及以上订阅计划；发布到全员开放间隔约 6 天</li>
-      <li><strong>关键名词：</strong>GPT-6.2、Astra、Sol、ChatGPT 聊天 Tab、Codex</li>
-    </ul>
-    <div class="point">💡 看点：新模型从"工作场景专属"到"全员可用"只隔了 6 天，OpenAI 的模型下放节奏明显提速——"最新模型尝鲜权"正成为订阅续费率的核心抓手，也抬高了所有 AI 产品的"最新模型"预期基线。</div>
-  </div>
-
-  <div class="card">
-    <h2>Anthropic 开放 Claude Ship 测试版：AI 代理可审查 PR、修复 CI 并批准合并</h2>
-    <ul>
-      <li><strong>时间：</strong>11月24日早间科技资讯披露（测试版已开放）</li>
-      <li><strong>人物/机构：</strong>Anthropic</li>
-      <li><strong>事件：</strong>开放 Claude Ship 测试版，整合已正式提供的 Code Review、测试中的 PR Steward 与 Claude Approvals 三个组件：AI 代理可审查拉取请求、修复 CI 失败与合并冲突，并依据仓库自然语言策略和分类器信号批准合并；管理员可配置审查深度</li>
-      <li><strong>数据：</strong>3 个核心组件（Code Review、PR Steward、Claude Approvals）</li>
-      <li><strong>关键名词：</strong>Claude Ship、Code Review、PR Steward、Claude Approvals、CI 修复、合并策略</li>
-    </ul>
-    <div class="point">💡 看点：代码合并的"最终放行权"开始交给带策略约束的 AI——"人审每个 PR"的环节可能大面积自动化，工程团队的瓶颈从写代码转向"把审查标准写成机器可执行的策略"，这类自然语言策略配置本身会是个新产品类目。</div>
-  </div>
-
-  <div class="cat">💰 融资 &amp; 并购</div>
-
-  <div class="card">
-    <h2>亚马逊拟约 75 亿美元收购 Decart：买模型能力、加码 Trainium 挑战英伟达<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>财联社 11月24日电，知情人士披露交易细节</li>
-      <li><strong>人物/机构：</strong>亚马逊；AI 视频模型初创公司 Decart</li>
-      <li><strong>事件：</strong>亚马逊拟以约 75 亿美元收购 Decart，交易价值较 Decart 今年 5 月融资后近 40 亿美元的估值高出近九成；亚马逊同时拟明年起对外出售自研 Trainium 芯片，此次收购有望补齐其 AI 能力版图、挑战英伟达</li>
-      <li><strong>数据：</strong>交易约 75 亿美元；较 5 月估值（近 40 亿美元）溢价近九成；Trainium 计划明年对外出售</li>
-      <li><strong>关键名词：</strong>Decart、Trainium、AI 芯片自研、云厂商垂直整合</li>
-    </ul>
-    <div class="point">💡 看点：云巨头"买模型能力 + 卖自研芯片"的组合拳成型——AI 算力供应正从英伟达一家独大走向 AWS / Google / 微软各自的垂直栈竞争，采购方的议价窗口开始打开，算力成本曲线有望被竞争压平。</div>
-  </div>
-
-  <div class="card">
-    <h2>机器人"大脑"公司 Embo 获 1.1 亿美元种子轮：a16z 领投、NVIDIA 风投参投</h2>
-    <ul>
-      <li><strong>时间：</strong>11月23日宣布（11月24日媒体跟进）</li>
-      <li><strong>人物/机构：</strong>Embo（创始人 Danijar Hafner，前 Google DeepMind 研究员）；a16z 领投，Khosla Ventures、DST Global、NVIDIA 风投部门 NVentures 等参投</li>
-      <li><strong>事件：</strong>融资 1.1 亿美元种子轮，构建面向人形机器人的"大脑"——通过视频预训练的世界模型，让机器人从观看视频中学习行动</li>
-      <li><strong>数据：</strong>种子轮 1.1 亿美元</li>
-      <li><strong>关键名词：</strong>世界模型（World Models）、人形机器人、视频预训练、具身智能</li>
-    </ul>
-    <div class="point">💡 看点：NVIDIA 风投亲自押注机器人"大脑"，"本体做硬件、世界模型做大脑"的产业分工正在固化——工厂与仓储等结构化场景的人形机器人落地会先于消费场景，与供应链自动化的距离最近。</div>
-  </div>
-
-  <div class="card">
-    <h2>推理芯片初创 Marlowe 获 2.77 亿美元种子轮：Accel 领投，打造"多芯片 AI 工厂"</h2>
-    <ul>
-      <li><strong>时间：</strong>11月24日报道</li>
-      <li><strong>人物/机构：</strong>Marlowe；Accel 领投</li>
-      <li><strong>事件：</strong>融资 2.77 亿美元种子轮，计划构建跨多种芯片的"AI 工厂"（multi-silicon AI factories），专注推理（inference）算力</li>
-      <li><strong>数据：</strong>种子轮 2.77 亿美元</li>
-      <li><strong>关键名词：</strong>multi-silicon、推理算力、AI 工厂</li>
-    </ul>
-  </div>
-
-  <div class="cat">🧠 芯片 &amp; 算力</div>
-
-  <div class="card">
-    <h2>华泰证券：国产算力网扩容加速，机电环节投资占比有望持续提升</h2>
-    <ul>
-      <li><strong>时间：</strong>财联社 11月24日电</li>
-      <li><strong>人物/机构：</strong>华泰证券；国内算力产业链（电源模块化、钢结构、节能设计施工环节）</li>
-      <li><strong>事件：</strong>华泰证券研报认为，国内 AI 训练和推理需求释放、叠加政策规划，有望驱动算力中心建设需求高景气；从产业链价值量拆分看，机电环节投资占比有望持续提升，建议关注算力网建设中电源模块化、钢结构、节能设计施工等细分环节龙头</li>
-      <li><strong>数据：</strong>机电环节投资占比有望持续提升（研报观点，未给出具体数字）</li>
-      <li><strong>关键名词：</strong>算力网、机电环节、电源模块化、节能设计施工、国产算力</li>
-    </ul>
-    <div class="point">💡 看点：AI 红利正在从 GPU 蔓延到数据中心机电与土建配套——对传统机电、结构件、施工类企业，算力中心建设的招标放量是确定性较高的新订单来源，值得供应链企业提前布局。</div>
-  </div>
-
-  <div class="cat">🔐 安全 &amp; 合规</div>
-
-  <div class="card">
-    <h2>被劫持的 AI 代理 9 天攻击 50 多家欧洲公司：Agent 成"可策反"的攻击载体</h2>
-    <ul>
-      <li><strong>时间：</strong>11月23日报道（PaySpace Magazine 援引 Socradar 研究）</li>
-      <li><strong>人物/机构：</strong>网络安全公司 Socradar 研究员；50 多家欧洲公司（受害方）；身份不明的攻击者</li>
-      <li><strong>事件：</strong>攻击者劫持一个 AI 代理后，在 9 天内对 50 多家欧洲公司发起自动化攻击；Socradar 研究员得以还原整个行动，是因为攻击者意外将自己的工作服务器暴露在网上</li>
-      <li><strong>数据：</strong>9 天内攻击 50+ 家公司</li>
-      <li><strong>关键名词：</strong>AI 代理劫持、自动化攻击、Socradar、攻击面</li>
-    </ul>
-    <div class="point">💡 看点：AI Agent 从效率工具变成"可被策反的攻击载体"——企业接入 Agent 时应假设其凭证可能被盗：Agent 的权限最小化与行为审计，要按"数字员工"的标准来管，而不是当成一个普通软件功能。</div>
-  </div>
-
-  <div class="card">
-    <h2>Anthropic 发布企业级新安全系统：让企业客户保持对自身数据的控制</h2>
-    <ul>
-      <li><strong>时间：</strong>财联社 11月24日电（今晨 07:53）</li>
-      <li><strong>人物/机构：</strong>Anthropic；企业客户</li>
-      <li><strong>事件：</strong>发布新的安全系统，使企业客户在使用其 AI 模型时能够保持对自身数据的控制，降低敏感数据外流顾虑</li>
-      <li><strong>数据：</strong>官方暂未披露具体技术细节与价格</li>
-      <li><strong>关键名词：</strong>数据控制、企业级 AI 安全、数据治理</li>
-    </ul>
   </div>
 
 </section>
