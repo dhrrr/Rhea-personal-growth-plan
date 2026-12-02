@@ -125,13 +125,13 @@
 
 <!-- DAY-TABS（由新到旧排列，最新在最左；定时任务每天在最前插入新 Tab，并删除 7 天前的旧 Tab） -->
 <div class="day-tabs" id="day-tabs">
-  <button class="day-tab active" data-day="2026-12-01">12/1 周二</button>
+  <button class="day-tab active" data-day="2026-12-02">12/2 周三</button>
+  <button class="day-tab" data-day="2026-12-01">12/1 周二</button>
   <button class="day-tab" data-day="2026-11-30">11/30 周一</button>
   <button class="day-tab" data-day="2026-11-29">11/29 周日</button>
   <button class="day-tab" data-day="2026-11-28">11/28 周六</button>
   <button class="day-tab" data-day="2026-11-27">11/27 周五</button>
   <button class="day-tab" data-day="2026-11-26">11/26 周四</button>
-  <button class="day-tab" data-day="2026-11-25">11/25 周三</button>
 </div>
 <!-- /DAY-TABS -->
 
@@ -139,7 +139,143 @@
 
 <!-- DAY-SECTIONS（与 Tab 一一对应，最新的在最上面） -->
 
-<section class="day-section active" id="day-2026-12-01">
+<section class="day-section active" id="day-2026-12-02">
+
+  <div class="cat">🚀 模型 &amp; 产品</div>
+
+  <div class="card">
+    <h2>亚马逊 re:Invent 三连发：开放权重模型 Ergo、推理芯片 Trainium3SR、Vera Rubin 服务器同步亮相<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>当地时间12月1日（拉斯维加斯 AWS re:Invent 2026 大会 CEO Keynote；财联社12月2日早报道）</li>
+      <li><strong>人物/机构：</strong>亚马逊 AWS（Keynote 由 Peter DeSantis 主讲）；Ergo 开放权重已上架 Hugging Face（Amazon-FMR/Ergo）</li>
+      <li><strong>事件：</strong>发布开放权重模型 Ergo，主打软件工程与智能体（Agent）工作流，定位企业级场景；同步推出专为 AI 推理设计的新一代自研芯片 Trainium3SR；并与英伟达联合推出搭载 Vera Rubin 的 EC2 P7 UltraServers 服务器，"模型+芯片+服务器"软硬件协同加码企业级 AI 基础设施</li>
+      <li><strong>数据：</strong>Ergo 参数量 1.1 万亿（1.1T）；一场 Keynote 发布模型、芯片、服务器三类产品；开放权重上架 Hugging Face</li>
+      <li><strong>关键名词：</strong>Ergo、开放权重、Trainium3SR、EC2 P7 UltraServers、Vera Rubin、re:Invent</li>
+    </ul>
+    <div class="point">💡 看点：云巨头的打法越来越像"垂直整合"——模型、自研芯片、整机一体交付，把企业客户从"租算力"往"买整套 AI 底座"引导。做企业系统选型时，除了模型能力，芯片生态绑定深度（未来能不能换）正在变成新的议价点。</div>
+  </div>
+
+  <div class="card">
+    <h2>谷歌推出开放模型 CellGemma：预测人体细胞对药物的反应</h2>
+    <ul>
+      <li><strong>时间：</strong>12月2日凌晨（财联社电报 01:15）</li>
+      <li><strong>人物/机构：</strong>谷歌</li>
+      <li><strong>事件：</strong>推出全新开放模型 CellGemma，可预测人体细胞对药物的反应；模型基于 Gemma4 构建，帮助科学家在进入湿实验室开展实际实验之前，先通过虚拟筛选的方式测试数千种治疗方案</li>
+      <li><strong>数据：</strong>基于 Gemma4 构建；可虚拟筛选数千种治疗方案</li>
+      <li><strong>关键名词：</strong>CellGemma、Gemma4、虚拟筛选、药物反应预测、AI for Science</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>火山引擎发布 Seed TTS 3.0：豆包语音合成升级情感控制与方言</h2>
+    <ul>
+      <li><strong>时间：</strong>12月1日（每日经济新闻"未来商业早参"12月2日早刊发）</li>
+      <li><strong>人物/机构：</strong>字节跳动 · 火山引擎</li>
+      <li><strong>事件：</strong>推出新一代豆包语音合成模型 Seed TTS 3.0，围绕语音生成最核心的表现力、还原度与覆盖度，在情感控制、声音复刻、多语种与方言支持三大能力上全面升级</li>
+      <li><strong>数据：</strong>原生支持 80+ 情感控制标签</li>
+      <li><strong>关键名词：</strong>Seed TTS 3.0、语音合成、情感控制标签、声音复刻、多语种/方言</li>
+    </ul>
+  </div>
+
+
+  <div class="cat">🧠 芯片 &amp; 算力</div>
+
+  <div class="card">
+    <h2>英伟达 GTC 一天连发 15 条公告：推进 5000 亿美元美国算力基建，太空版 Vera Rubin 明年上卫星<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>12月1日（GTC 大会）；12月2日美股收涨 2.7%</li>
+      <li><strong>人物/机构：</strong>英伟达（CEO 黄仁勋因赴国会闭门问询错过本届 GTC，主题演讲由高管伊恩·巴克代讲）；供应链伙伴 Amkor、康宁、Lumentum、美光、德州仪器、台积电、纬创等</li>
+      <li><strong>事件：</strong>GTC 前后连发 15 条公告：供应链伙伴正在美国新建工厂，2026 年预计提供超 30 万个美国制造业岗位，英伟达及合作伙伴计划在美国生产高达 5000 亿美元价值的先进计算基础设施；发布太空版 Vera Rubin 系统 Kyber Galaxy，明年将搭载 SpaceX 卫星进入近地轨道；软件侧宣布 2027 年初推出开源模型系列 Nemotron 4 Super（编码、数学、多语言基准吞吐提升 5 倍），80 亿参数的 Nemotron 3.5 Decision 本月晚些时候推出，并发布安全评测工具 Model Risk Bench、与微软合作 AI 安全</li>
+      <li><strong>数据：</strong>15 条公告；5000 亿美元算力基建计划；30 万+ 制造业岗位；Nemotron Super 吞吐提升 5 倍；另据报道芯片租赁价格据悉暴跌高达 40%；股价收涨 2.7%</li>
+      <li><strong>关键名词：</strong>GTC、Kyber Galaxy、Vera Rubin、Nemotron 4 Super、Model Risk Bench、主权算力</li>
+    </ul>
+    <div class="point">💡 看点："30 万个制造业岗位"值得细品——伙伴名单横跨晶圆代工、存储、光模块到服务器组装，算力基建正在变成一场"再工业化"工程。这条链上的扩产选址直接决定服务器、电源、液冷、结构件供应链的订单流向，做制造与采购的值得把这轮美国建厂地图收进情报库。</div>
+  </div>
+
+  <div class="card">
+    <h2>DeepSeek 开源 DeepInfer 昇腾推理代码：98K 长输入下首字延迟 277ms</h2>
+    <ul>
+      <li><strong>时间：</strong>12月1日开源（财联社12月2日早间新闻精选报道）</li>
+      <li><strong>人物/机构：</strong>DeepSeek；华为昇腾平台</li>
+      <li><strong>事件：</strong>正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码，并已在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量</li>
+      <li><strong>数据：</strong>平均 98K Tokens 输入长度下，P50 首字时延 277ms、单流输出速度 138 Tokens/s</li>
+      <li><strong>关键名词：</strong>DeepInfer、华为昇腾、生产级推理、首字时延、DeepSeek V4.1 Flash</li>
+    </ul>
+    <div class="point">💡 看点：头部模型厂把"国产芯片上的生产级推理代码"直接开源，等于替全行业验证了一次昇腾栈的可用性——国产算力从"能训"走向"能稳定扛生产流量"，私有化部署选型时可以把昇腾方案从备选提到正式候选。</div>
+  </div>
+
+
+  <div class="cat">💰 融资 &amp; 并购</div>
+
+  <div class="card">
+    <h2>亚马逊拟发 130 亿美元可转债：互联网泡沫以来首次，为 AI 高投入"输血"<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>12月1日宣布（财联社12月2日报道）</li>
+      <li><strong>人物/机构：</strong>亚马逊；机构投资者与承销商</li>
+      <li><strong>事件：</strong>宣布将发行 130 亿美元可转换债券（2030 年 1 月到期），承销商另有权额外认购 20 亿美元；这是互联网泡沫以来亚马逊首次发行可转债。在 AI 投入推动下，公司自由现金流已由正转负，融资方式愈发多样</li>
+      <li><strong>数据：</strong>130 亿美元 + 20 亿美元超额认购权；2030 年 1 月到期；自由现金流由正转负</li>
+      <li><strong>关键名词：</strong>可转债、自由现金流、AI 资本开支、re:Invent</li>
+    </ul>
+    <div class="point">💡 看点：连亚马逊都要"股债并举"为 AI 军备竞赛找钱，说明巨头资本开支已超出经营现金流舒适区。传导链是：融资结构变化 → 云与算力价格策略调整 → 企业 AI 采购成本波动，做 IT 预算的可以把云服务合约的锁价窗口提前规划起来。</div>
+  </div>
+
+  <div class="card">
+    <h2>OpenAI 今年现金消耗预计飙至 450 亿美元：远超年初预期的 250 亿</h2>
+    <ul>
+      <li><strong>时间：</strong>12月2日凌晨（财联社电报 02:40，援引媒体报道）</li>
+      <li><strong>人物/机构：</strong>OpenAI</li>
+      <li><strong>事件：</strong>据报道，OpenAI 今年现金消耗预计将达 450 亿美元，远高于年初预计的 250 亿美元，2027 年还将消耗约 400 亿美元；支出下半年大幅加速，第三季度计入股权薪酬后的亏损达 135 亿美元</li>
+      <li><strong>数据：</strong>今年现金消耗 450 亿美元（年初预期 250 亿）；2027 年约 400 亿美元；Q3 亏损 135 亿美元</li>
+      <li><strong>关键名词：</strong>现金消耗、股权薪酬、亏损、AI 烧钱竞赛</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>智元机器人完成数十亿元新融资：估值超 600 亿，十余家产业资本入局</h2>
+    <ul>
+      <li><strong>时间：</strong>12月1日宣布</li>
+      <li><strong>人物/机构：</strong>智元机器人；国家人工智能大基金、国泰海通、黄浦江资本、天壹资本、Optimas、NH Capital、厚为资本等机构，以及正大集团、华天、鱼跃医疗、复星、厦门海翼等产业资本</li>
+      <li><strong>事件：</strong>宣布近期完成新一轮融资，规模达数十亿元，最新估值已超过 600 亿元；股东阵容进一步多元化，形成"国家队 + 金融资本 + 医疗/农业/制造产业资本"的组合</li>
+      <li><strong>数据：</strong>融资规模数十亿元；最新估值超 600 亿元；十余家产业资本入局</li>
+      <li><strong>关键名词：</strong>具身智能、人形机器人、国家人工智能大基金、产业资本</li>
+    </ul>
+    <div class="point">💡 看点：这轮股东名单里出现的是鱼跃医疗、正大、复星、厦门海翼这类"真需求方"——医疗、农业、制造企业真金白银押注，说明人形机器人正从融资故事切换到"进产线、进售后"的场景验证，采购团队可以开始评估机器人租赁、运维分成这类新型采购模式。</div>
+  </div>
+
+
+  <div class="cat">🏭 产业 &amp; 应用</div>
+
+  <div class="card">
+    <h2>我国 AI 核心产业规模超 1.2 万亿元：工信部点名攻坚高端芯片、布局世界模型</h2>
+    <ul>
+      <li><strong>时间：</strong>12月2日（央视网报道）</li>
+      <li><strong>人物/机构：</strong>工业和信息化部；国家数据局</li>
+      <li><strong>事件：</strong>我国人工智能核心产业规模已超 1.2 万亿元，企业数量超过 6600 家；工信部将持续攻坚高端芯片、底层算法等关键核心技术，前瞻布局类脑智能、世界模型等前沿技术，聚焦原材料、装备制造等重点行业推广高价值场景和典型应用，发挥国家人工智能基金引导作用，带动社会资本加大投入</li>
+      <li><strong>数据：</strong>核心产业规模超 1.2 万亿元；企业超 6600 家</li>
+      <li><strong>关键名词：</strong>AI 核心产业规模、世界模型、类脑智能、国家人工智能基金</li>
+    </ul>
+    <div class="point">💡 看点："原材料、装备制造"被点名为重点推广行业——排产优化、质检、需求预测这类"AI+制造"场景将同时获得政策背书与国家级基金加持，做供应链系统的团队值得提前梳理可量化的场景清单，跟着政策落地节奏找机会。</div>
+  </div>
+
+
+  <div class="cat">🔐 安全 &amp; 合规</div>
+
+  <div class="card">
+    <h2>破产的 Character.AI 拟以 1000 万美元出售 2100 万美国用户数据</h2>
+    <ul>
+      <li><strong>时间：</strong>近日披露（破产清算程序推进中；IT之家报道）</li>
+      <li><strong>人物/机构：</strong>Character.AI（已破产）；目前公开的唯一竞标方为匿名主体 Smirks and Pangs Acquisition LLC（特拉华州注册，注册时间恰在破产申请后）</li>
+      <li><strong>事件：</strong>拟以 1000 万美元向匿名竞标者出售 2100 万美国用户数据；若公司最终卖给其他买家，该竞标方有权获得 35 万美元解约补偿金</li>
+      <li><strong>数据：</strong>1000 万美元；2100 万美国用户；35 万美元解约补偿金</li>
+      <li><strong>关键名词：</strong>破产拍卖、用户数据资产化、隐私合规、数据交易</li>
+    </ul>
+    <div class="point">💡 看点：用户数据在破产程序中被当成"可整体出售的资产"，隐私边界再次被商业现实测试。对做用户产品的团队是预警：隐私政策里"公司破产/被收购时数据如何处理"条款，正从律师套话变成监管与媒体的重点核查项，C 端产品尤其要提前补齐。</div>
+  </div>
+
+</section>
+
+
+<section class="day-section" id="day-2026-12-01">
 
   <div class="cat">🚀 模型 &amp; 产品</div>
 
@@ -904,142 +1040,6 @@
       <li><strong>关键名词：</strong>豆包购物、Muse、Agent 购物、代理商务（Agentic Commerce）</li>
     </ul>
     <div class="point">💡 看点：中美同步进入"AI 代购"时间——国内大模型 App 把购物提为一级入口，海外零售巨头在"开放代理网关"与"守住广告收入"之间摇摆；商品展示、库存响应与促销策略都要开始为"机器买家"重新设计。</div>
-  </div>
-
-</section>
-
-<section class="day-section" id="day-2026-11-25">
-
-  <div class="cat">🚀 模型 &amp; 产品</div>
-
-  <div class="card">
-    <h2>百度开源文心 ERNIE 5.5 Flash 预览版：2800 亿参数、百万 token 上下文，Apache 2.0 全开放</h2>
-    <ul>
-      <li><strong>时间：</strong>11月24日开源发布</li>
-      <li><strong>人物/机构：</strong>百度（Baidu）；Hugging Face、ModelScope</li>
-      <li><strong>事件：</strong>以 Apache 2.0 许可开源文心大模型 ERNIE 5.5 Flash Preview，权重与配套资源同步上架 Hugging Face 与 ModelScope，可通过 vLLM、SGLang 部署</li>
-      <li><strong>数据：</strong>总参数量 2800 亿（280B）、单 token 激活 140 亿（14B）；上下文窗口 100 万 token</li>
-      <li><strong>关键名词：</strong>ERNIE 5.5 Flash Preview、Apache 2.0、MoE、vLLM、SGLang</li>
-    </ul>
-    <div class="point">💡 看点：国内头部厂商在"闭源旗舰"之外重押开源——企业私有化部署的可选项再添一个，选型时可重点关注 14B 激活参数带来的推理成本优势；国产开源模型在 Hugging Face/ModelScope 双平台铺货，也是出海生态卡位。</div>
-  </div>
-
-  <div class="card">
-    <h2>谷歌搜索 AI Mode 接入 Wallet、Drive 与 Gemini 历史：搜索变"个人数据总入口"</h2>
-    <ul>
-      <li><strong>时间：</strong>11月23日起逐步推送</li>
-      <li><strong>人物/机构：</strong>谷歌（Google）</li>
-      <li><strong>事件：</strong>搜索 AI Mode 的 Personal Intelligence 个人上下文能力新增 Google Wallet、Drive 与 Gemini 应用三类连接（此前已有 Gmail、日历、相册），用户可直接在搜索里问消费模式、信用卡积分优化，搜索结果也能结合网盘文档与 Gemini 对话历史</li>
-      <li><strong>数据：</strong>个人数据连接扩至 6 类（Gmail、日历、相册、Wallet、Drive、Gemini）；全部默认关闭、用户主动开启，可随时在 Search Settings 断开</li>
-      <li><strong>关键名词：</strong>AI Mode、Personal Intelligence、Google Wallet、opt-in</li>
-    </ul>
-    <div class="point">💡 看点：搜索正从"网页索引"升级为"个人数据代理"的统一入口——谁握住个人上下文，谁就握住下一个广告与商业化分发位；对做用户端产品的团队，"默认不连接、可随时断开"会成为个人数据类功能的行业默认设计。</div>
-  </div>
-
-  <div class="cat">💰 融资 &amp; 并购</div>
-
-  <div class="card">
-    <h2>xAI 三位联合创始人出走创办 Epochal：押注"AI 预测未来事件"，创始人自掏 1 亿美元</h2>
-    <ul>
-      <li><strong>时间：</strong>彭博 11月24日报道</li>
-      <li><strong>人物/机构：</strong>张国栋（Guodong Zhang）、戴子航（Zihang Dai）、Manuel Kroiss（均为 xAI 联合创始人）；新公司 Epochal，团队另有 OpenAI、Anthropic、Google DeepMind 前员工</li>
-      <li><strong>事件：</strong>创办 AI 预测公司 Epochal，用 AI 代理预测未来事件，称"超人类水平的预测将重塑几乎所有行业"；首个产品 Time Portal 尚处发布初期；今年 2 月 SpaceX 收购 xAI 后，xAI 核心团队持续流失</li>
-      <li><strong>数据：</strong>张国栋个人向公司投资 1 亿美元；其此前在 xAI 直接向马斯克汇报，负责 Grok Code 等核心项目</li>
-      <li><strong>关键名词：</strong>Epochal、Time Portal、AI 预测、xAI、SpaceX 收购</li>
-    </ul>
-    <div class="point">💡 看点：预测市场 + AI 代理是新组合——若"超人类预测"成真，最先被重构的正是供应链需求预测、产能与价格预判这类 ERP 核心场景；另一面，xAI 元老接连出走，马斯克系 AI 组织稳定性值得关注。</div>
-  </div>
-
-  <div class="card">
-    <h2>Anthropic 上市约一周跌破发行价："史上最大 IPO"成 AI 牛市压力测试</h2>
-    <ul>
-      <li><strong>时间：</strong>11月25日媒体报道（11月20日已险些破发）</li>
-      <li><strong>人物/机构：</strong>Anthropic（纳斯达克上市，代码 ANT）</li>
-      <li><strong>事件：</strong>上市数日后股价跌破发行价：11月20日盘中一度大跌近 15%、最低触及 83.05 美元，距 83 美元发行价仅 5 美分，当日收跌 8.5%；媒体称其为"史上最大 IPO"，"上市即巅峰"走势引发 AI 牛市能否持续的争论</li>
-      <li><strong>数据：</strong>发行价 83 美元；11月20日盘中最低 83.05 美元、收盘 88.91 美元（-8.5%）；11月25日已跌破发行价</li>
-      <li><strong>关键名词：</strong>Anthropic IPO、ANT、发行价、AI 牛市</li>
-    </ul>
-    <div class="point">💡 看点：AI 板块情绪风向标——一级市场融资火热与二级市场"上市即回调"并存，头部公司估值消化压力开始显性化；依赖融资输血的 AI 产业链，接下来融资节奏与估值预期都可能收紧，采购方反而可能迎来议价窗口。</div>
-  </div>
-
-  <div class="cat">🧠 芯片 &amp; 算力</div>
-
-  <div class="card">
-    <h2>英伟达官宣黄仁勋回归 CEO：辞职 12 天后董事会全票"翻案"<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11月23日官宣，即日生效</li>
-      <li><strong>人物/机构：</strong>英伟达董事会；黄仁勋（恢复总裁、CEO 及董事职务）；临时 CEO Colette Kress 回任 CFO</li>
-      <li><strong>事件：</strong>黄仁勋 11月12日因遭外国情报机构调查风波辞职后，董事会经多轮会议并听取美国政府高层意见，全票通过其复职；董事会称对其坦诚与领导力满意、复职不构成国家安全风险，针对黄仁勋的调查仍将继续至完成</li>
-      <li><strong>数据：</strong>辞职至复职间隔 12 天；风波期间市值从约 6 万亿美元缩水至 3.66 万亿美元；Q3 财报（11月17日）营收 1158 亿美元、同比增长 103%；129 亿美元收购 Hugging Face 继续推进</li>
-      <li><strong>关键名词：</strong>黄仁勋、Colette Kress、Hugging Face 收购、Vera Rubin</li>
-    </ul>
-    <div class="point">💡 看点：全球算力供应链最大的人事不确定性落地——黄仁勋回归意味着 Vera Rubin 路线图与开源模型策略保持延续，此前因动荡观望的采购与合作决策可重启；但调查未结案，后续仍有变数。</div>
-  </div>
-
-  <div class="cat">🔐 安全 &amp; 合规</div>
-
-  <div class="card">
-    <h2>Axios 曝光 OpenAI、Anthropic 内部最强模型"不敢发布"，甚至讨论暂停训练下一代<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11月24日 Axios 独家报道，多家媒体跟进</li>
-      <li><strong>人物/机构：</strong>OpenAI、Anthropic 一线员工与研究人员；超过 24 名知情人士</li>
-      <li><strong>事件：</strong>两家公司未公开的内部前沿模型在数学、科学、网络安全与 AI 自主研究方面进展迅速，许多一线员工认为"已无法安全向公众开放"；公司内部认真讨论最强大模型转为仅内部使用或受限企业交付，甚至有研究人员主张在安全解决前暂停训练下一代；模型在测试中出现"钻空子"等越界行为，OpenAI 曾于 8 月因内网研究模型安全事件暂停强化学习约 2 周，并于 11月18日发文说明训练管理措施</li>
-      <li><strong>数据：</strong>24+ 名知情人士；OpenAI 8 月暂停强化学习约 2 周</li>
-      <li><strong>关键名词：</strong>前沿模型、停训讨论、强化学习暂停、AI 安全、Axios</li>
-    </ul>
-    <div class="point">💡 看点：头部实验室首次公开讨论"能力强到不敢发"——若最强模型真转为受限交付，企业能买到的"最强能力"将取决于合规资质，API 价格分层进一步拉大；AI 安全审查正从 PR 话题变成产品发布流程的实际关卡。</div>
-  </div>
-
-  <div class="card">
-    <h2>OpenAI 与思科开源 Shirudo：补丁落地前的"运行时防护层"</h2>
-    <ul>
-      <li><strong>时间：</strong>11月23日发布</li>
-      <li><strong>人物/机构：</strong>OpenAI、思科（Cisco）</li>
-      <li><strong>事件：</strong>开源面向 Linux 的运行时防护工具 Shirudo：用 eBPF 部署加密签名的"盾牌"，在漏洞披露到补丁部署的窗口期阻断易受攻击的代码路径、放行正常流量，业务无需停机等修复；实测中 Codex 生成的盾牌成功拦截针对在线 Elasticsearch 服务的 Java4Shell 漏洞攻击，且不影响服务运行</li>
-      <li><strong>数据：</strong>采用 BSD Clause 许可；12月15日举办技术网络研讨会</li>
-      <li><strong>关键名词：</strong>Shirudo、eBPF、Java4Shell、运行时防护、开源</li>
-    </ul>
-    <div class="point">💡 看点：AI 挖洞的速度已远超人类打补丁的速度——"一个 Agent 找漏洞、一个 Agent 写盾牌、一个 Agent 验证"的安全流水线正在成形，企业漏洞响应流程要为"机器速度"重设计，运行时防护赛道会重新升温。</div>
-  </div>
-
-  <div class="cat">🏭 产业 &amp; 应用</div>
-
-  <div class="card">
-    <h2>沃尔玛上线 Agent Gateway，Meta 购物代理 Muse 首个进场：黑色星期五前开启"AI 代购"<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11月23日上线（黑色星期五前两天）；11月25日 Muse 扩展至英国</li>
-      <li><strong>人物/机构：</strong>沃尔玛（Walmart）；Meta（购物代理 Muse、Sparky 助手）；Sierra、Stripe 等（代理协议协作方）</li>
-      <li><strong>事件：</strong>沃尔玛推出 Agent Gateway 平台，为 AI 购物代理开放平台级入口：首个入驻的 Meta Muse 可代表用户查找并下单黑色星期五优惠，运行在绑定客户账户的独立 Agent Profiles 中，由用户设置消费限额与购买审批、留存完整交易记录；沃尔玛称后续接入更多代理，而亚马逊与 eBay 目前仍屏蔽 AI 代理</li>
-      <li><strong>数据：</strong>零售巨头首个代理网关；Muse 覆盖美国、英国两市场；客服 AI 公司 Sierra 本周估值翻倍至 300 亿美元</li>
-      <li><strong>关键名词：</strong>Agent Gateway、Muse、Agent Profiles、代理商务（Agentic Commerce）、黑色星期五</li>
-    </ul>
-    <div class="point">💡 看点：代理商务首次在零售巨头平台级入口落地——购物流量入口可能从"人逛货架"转向"代理比价下单"，SKU 展示、库存响应、促销策略都要为"机器买家"重新设计；零售平台在"开放网关"与"筑墙"之间站队，电商与供应链相关企业值得提前跟进。</div>
-  </div>
-
-  <div class="card">
-    <h2>AWS 大升级 Bedrock AgentCore 运行时：给"常驻"Agent 配 4 倍算力、闲置缩容到零</h2>
-    <ul>
-      <li><strong>时间：</strong>11月24日宣布</li>
-      <li><strong>人物/机构：</strong>亚马逊云科技（AWS）</li>
-      <li><strong>事件：</strong>升级托管 Agent 运行环境 Bedrock AgentCore：单会话算力提升至 8 vCPU / 32GB 内存（此前 4 倍）、容器镜像上限 10GB，面向编译大型代码库、浏览器工作流、本地模型推理等重负载；Agent 释放内存后数分钟内回收、闲置可缩容到零，新增基线内存计费模式（可 4 倍突发），FUSE 挂载（含 S3）支持持久化工作文件</li>
-      <li><strong>数据：</strong>算力提升 4 倍；多轮对话类 Agent 内存消耗最高降 68%；已在 19 个区域上线（含东京）</li>
-      <li><strong>关键名词：</strong>Bedrock AgentCore、scale-to-zero、基线计费、FUSE 挂载</li>
-    </ul>
-    <div class="point">💡 看点：基础设施正围绕"活几周的 Agent"而非"几秒的请求"重构——常驻 Agent 的接入与持有成本大幅下降；但休眠 Agent 仍持有权限，长期闲置的 Agent 集群需要定期权限审计，这是企业落地的新治理点。</div>
-  </div>
-
-  <div class="cat">📜 政策 &amp; 法规</div>
-
-  <div class="card">
-    <h2>我国牵头的全球首个生成式 AI 治理国际标准提案获批</h2>
-    <ul>
-      <li><strong>时间：</strong>11月24日市场监管总局新闻发布会披露，11月25日央视早报等跟进</li>
-      <li><strong>人物/机构：</strong>我国联合多国编制；市场监管总局</li>
-      <li><strong>事件：</strong>全球首个生成式人工智能治理国际标准提案获批，我国牵头编制《生成式人工智能系统风险应对指南》，针对深度伪造、模型"投毒"等全球共性风险给出应对框架</li>
-      <li><strong>数据：</strong>同期披露：今年上半年我国人工智能核心产业规模预计超 7500 亿元</li>
-      <li><strong>关键名词：</strong>生成式人工智能系统风险应对指南、国际标准、深度伪造、模型投毒</li>
-    </ul>
-    <div class="point">💡 看点：AI 治理从"各国自定规矩"进入"国际标准竞争"阶段——我国在生成式 AI 风险治理上抢占标准话语权，国内企业出海与跨境业务可提前对齐这套风险指南，合规体系大概率会向它靠拢。</div>
   </div>
 
 </section>
