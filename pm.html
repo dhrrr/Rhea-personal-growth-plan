@@ -125,14 +125,13 @@
 
 <!-- DAY-TABS（由新到旧排列，最新在最左；定时任务每天在最前插入新 Tab，并删除 7 天前的旧 Tab） -->
 <div class="day-tabs" id="day-tabs">
-<button class="day-tab active" data-day="2026-12-03">12/3 周四</button>
+<button class="day-tab active" data-day="2026-12-04">12/4 周五</button>
+<button class="day-tab" data-day="2026-12-03">12/3 周四</button>
 <button class="day-tab" data-day="2026-12-02">12/2 周三</button>
 <button class="day-tab" data-day="2026-12-01">12/1 周二</button>
 <button class="day-tab" data-day="2026-11-30">11/30 周一</button>
 <button class="day-tab" data-day="2026-11-29">11/29 周日</button>
 <button class="day-tab" data-day="2026-11-28">11/28 周六</button>
-<button class="day-tab" data-day="2026-11-27">11/27 周五</button>
-<button class="day-tab" data-day="2026-11-26">11/26 周四</button>
 </div>
 
 <!-- /DAY-TABS -->
@@ -140,7 +139,133 @@
 <div class="container">
 
 <!-- DAY-SECTIONS（与 Tab 一一对应，最新的在最上面） -->
-<section class="day-section active" id="day-2026-12-03">
+<section class="day-section active" id="day-2026-12-04">
+
+  <div class="cat">🏢 ERP 厂商动态</div>
+
+  <div class="card">
+    <h2>Oracle NetSuite 同时入选 2026 年三份 Gartner 云 ERP 魔力象限"领导者"</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 3 日宣布（三份报告分别于 10 月 13 日、11 月 2 日发布）</li>
+      <li><strong>人物/机构：</strong>Oracle NetSuite；Gartner；Evan Goldberg（NetSuite 创始人、执行副总裁）</li>
+      <li><strong>事件：</strong>NetSuite 在面向财务、服务型企业、产品型企业的三份 2026 Gartner 云 ERP 魔力象限中均被评为"领导者"，执行能力与愿景完整性同时获认可；官方强调其"统一业务数据 + 嵌入式 AI + SuiteAgents"路线，目标是把 ERP 从"人来操作"推向"系统主动干活"的自主套件</li>
+      <li><strong>数据：</strong>3 份魔力象限；全球 44,000+ 客户、覆盖 220 个国家和地区；13,000+ 客户已使用 NetSuite AI Connector Service</li>
+      <li><strong>关键名词：</strong>Gartner 魔力象限、云 ERP、SuiteAgents、AI Connector Service、自主套件（autonomous suite）</li>
+    </ul>
+    <div class="point">💡 看点：评测口径已经从"功能清单"转向"AI 是否真正嵌进流程"，但 NetSuite 的获奖叙事仍把"统一数据底座"放在 AI 前面。做 ERP 产品的启示很直接：主数据、库存、财务口径没打通之前，Agent 只会把脏数据放大；先补底座，再谈智能</div>
+  </div>
+
+  <div class="cat">🏭 供应链科技</div>
+
+  <div class="card">
+    <h2>AIMMS 发布三款 AI 决策产品：一句话建场景、跑优化、做敏感性分析</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 3 日（荷兰哈勒姆发布）</li>
+      <li><strong>人物/机构：</strong>AIMMS（供应链网络设计与决策智能厂商）；Jonathan Wood（CEO）</li>
+      <li><strong>事件：</strong>发布三款 AI 决策产品，核心是升级版 SENSAI Pro：用户用自然语言描述需求，即可修改输入数据、新增仓库/供应商/工厂、运行优化、对比多个方案并做敏感性分析；AI 会报告每一步改动，且任何输入修改都可撤销</li>
+      <li><strong>数据：</strong>3 款新产品；官方称多家 Fortune 500 企业已用其做高难度决策；定价未披露</li>
+      <li><strong>关键名词：</strong>决策智能、SC Navigator、SENSAI Pro、情景建模、敏感性分析</li>
+    </ul>
+    <div class="point">💡 看点：供应链网络规划的交互正从"点菜单"变成"对话式建模"。产品关键不在聊天框，而在让 AI 的每一步改动可解释、可回滚、可对比——规划类决策的信任成本极高，"可审计"比"炫技"更能换来续费</div>
+  </div>
+
+  <div class="cat">🛒 采购与供应管理</div>
+
+  <div class="card">
+    <h2>Precoro 推出采购订单 AI Agent：一句聊天生成合规 PO，自动合并同供应商订单<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 3 日（纽约，PR Newswire）</li>
+      <li><strong>人物/机构：</strong>Precoro（agentic 采购与 AP 集中化平台）；Andrew Zhyvolovych（CEO）</li>
+      <li><strong>事件：</strong>发布 Purchasing Agent，可从聊天、RFP 或已审批请购单生成标准 PO、服务订单或一揽子订单；只从已批准供应商中选择，自动匹配最低价的有效合同，并把同一供应商的多个请购合并成一张订单；采购员确认后才生成，数据缺失或不合规则存为草稿并留言给责任人，权限沿用发起员工的权限</li>
+      <li><strong>数据：</strong>覆盖 Intake、Purchasing、AP Automation、Supplier Management、Spend Intelligence 五个阶段；1,000+ 组织、80+ 国家使用；上线即用，无需数周配置</li>
+      <li><strong>关键名词：</strong>Purchasing Agent、合规 PO、合同价匹配、订单合并、intake-to-pay</li>
+    </ul>
+    <div class="point">💡 看点：这是采购 AI 最现实的落地形态——不替代决策，先把"请购转单、比价、合并"这些高频低价值动作做掉。对国内采购 SaaS 的启示：Agent 必须长在审批流、供应商主数据和合同价上，脱离权限与合规体系的"聊天下单"很难过审计</div>
+  </div>
+
+  <div class="card">
+    <h2>中物联公共采购分会委员会在深圳成立，2026 公共采购行业年会聚焦"破壁·融通·智享"</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 2 日成立大会；12 月 2-4 日举办年会，12 月 3 日主题发言</li>
+      <li><strong>人物/机构：</strong>中国物流与采购联合会；胡大剑（党委常委、副会长）；彭新良（副秘书长、采购与供应链事业部主任）；340+ 参会单位</li>
+      <li><strong>事件：</strong>中物联公共采购分会委员会在深圳成立，同期举行 2026 公共采购行业年会暨第十二届公共资源交易论坛；胡大剑提出"破壁、融通、智享"，呼吁打破区域与系统壁垒、推动公共采购数据互联和智能化，共建公共采购新生态</li>
+      <li><strong>数据：</strong>340+ 参会单位；年会 12 月 2-4 日；公共资源交易论坛已办十二届</li>
+      <li><strong>关键名词：</strong>公共采购、公共资源交易、数据互联、团体标准、采购与供应链分会</li>
+    </ul>
+    <div class="point">💡 看点：公共采购是 ERP 采购模块最容易被低估的场景——规则多、合规重、区域系统割裂。分会成立通常意味着评价指南、团体标准和数据接口口径要落地，提前跟进标准草案，比等招标文件出来再改产品划算得多</div>
+  </div>
+
+  <div class="cat">🚛 物流科技与运力</div>
+
+  <div class="card">
+    <h2>Drewry 全球运价指数单周涨 7% 至 4,308 美元/FEU，上海-热那亚航线暴涨 16%<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 3 日发布（Drewry 世界集装箱运价指数周度评估）</li>
+      <li><strong>人物/机构：</strong>Drewry（航运咨询机构）；亚欧与跨太平洋航线船公司</li>
+      <li><strong>事件：</strong>全球集装箱运价在连续回落后明显反弹，亚欧线领涨；上海至热那亚、上海至鹿特丹涨幅均达两位数，跨太平洋航线涨跌分化，洛杉矶方向上涨</li>
+      <li><strong>数据：</strong>WCI 4,308 美元/FEU（+7%）；上海-热那亚 5,577 美元（+16%）；上海-鹿特丹 3,994 美元（+15%）</li>
+      <li><strong>关键名词：</strong>World Container Index、FEU、亚欧航线、运价传导、长约与现货</li>
+    </ul>
+    <div class="point">💡 看点：运价又进入"周度两位数波动"区间，采购与履约系统应把运价指数接进成本模型：报价有效期、运费联动条款、分批出货阈值由指数触发，而不是等财务月底发现毛利被运费吃掉。对做跨境 ERP/TMS 的产品，这是现成的差异化功能点</div>
+  </div>
+
+  <div class="card">
+    <h2>马士基 AE2 今日起分阶段回归苏伊士，AE3、AE1 分别在 12/20、2027/1/14 跟进</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 4 日（AE2 首个装货港离港）；12 月 20 日 AE3；2027 年 1 月 14 日 AE1</li>
+      <li><strong>人物/机构：</strong>马士基（Maersk）；Gemini 联盟</li>
+      <li><strong>事件：</strong>马士基宣布 AE2、AE3、AE1 三条亚欧航线分阶段改回苏伊士航线，首航船分别为 Mary Maersk（650W）、Alette Maersk（652W）、Damietta Express（702W）；公司提示过渡期航线仍可能调整，走苏伊士与走好望角的服务运输时间不同，客户需逐票确认实际路线</li>
+      <li><strong>数据：</strong>3 条航线；3 个切换节点（2026/12/4、2026/12/20、2027/1/14）</li>
+      <li><strong>关键名词：</strong>Gemini、AE1/AE2/AE3、苏伊士航线、好望角绕行、船期过渡</li>
+    </ul>
+    <div class="point">💡 看点：航线回归不等于运价立刻下降：苏伊士与好望角并存期间，同一目的港的时效和截关日会分裂成两套。履约系统要能按"实际路由"而非"标准船期"计算承诺到货日，否则销售承诺、客服解释和库存补货都会被 ETA 偏差拖累</div>
+  </div>
+
+  <div class="cat">🛍️ 跨境出海</div>
+
+  <div class="card">
+    <h2>京东物流"黑五网一"全球订单同比增 56%，欧洲出库单量暴增 146%<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 3 日披露</li>
+      <li><strong>人物/机构：</strong>京东物流（02618.HK）</li>
+      <li><strong>事件：</strong>黑五及网一大促期间，京东物流全球订单量同比增长 56%，全球仓网出库及时率超过 99.5%，海外消费者可享当日/次日达；欧洲市场出库单量同比大增 146%，已在欧洲运营数十个海外仓与快递站点、搭建自营配送车队，并在德国、英国、荷兰落地高度自动化仓库</li>
+      <li><strong>数据：</strong>全球订单 +56%；欧洲出库单量 +146%；出库及时率 &gt;99.5%；全球 26 个国家和地区、200+ 海外仓/保税仓/直邮仓</li>
+      <li><strong>关键名词：</strong>海外仓、黑五网一、出库及时率、跨境履约、自动化仓</li>
+    </ul>
+    <div class="point">💡 看点：跨境履约的竞争点已从"有没有海外仓"变成"仓网密度 + 时效承诺"。做跨境电商 ERP/OMS 时，库存分配要能按国家、仓库、时效产品分层，不能再用一个总库存池；欧洲 +146% 这种脉冲，只有分仓可视、可调拨才接得住</div>
+  </div>
+
+  <div class="cat">🤖 仓储自动化</div>
+
+  <div class="card">
+    <h2>波士顿动力 Stretch 累计自主卸货 5,000 万箱，全球车队每周处理约 80 万箱</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 2 日宣布</li>
+      <li><strong>人物/机构：</strong>Boston Dynamics；DHL、Gap、Otto Group、NFI 等客户</li>
+      <li><strong>事件：</strong>Stretch 箱式搬运机器人累计自主卸货超过 5,000 万箱，部署在北美和欧洲的物流与零售客户现场，主要承担集装箱/月台卸货；官方称该里程碑验证了移动卸货自动化的规模化落地</li>
+      <li><strong>数据：</strong>累计 5,000 万箱；约 80 万箱/周；累计约 48.5 万吨（相当于 10 万头大象或 5 亿双鞋）</li>
+      <li><strong>关键名词：</strong>箱式搬运、自主卸货、月台自动化、机器换人、仓储 ROI</li>
+    </ul>
+    <div class="point">💡 看点：卸货是仓储里最苦、最缺人的环节，机器人先从这里突破，说明自动化投资正按"招工难度"排序。WMS 要预留设备编排接口（任务下发、异常回传、产能看板），否则上了机器人也只是多一套数据孤岛</div>
+  </div>
+
+  <div class="cat">🏥 垂直行业供应链</div>
+
+  <div class="card">
+    <h2>Resolvd 获 700 万美元种子轮，用 AI 员工追医院供应链的返利与合同价差</h2>
+    <ul>
+      <li><strong>时间：</strong>2026 年 12 月 3 日宣布</li>
+      <li><strong>人物/机构：</strong>Resolvd（纽约，医院供应链 AI 平台）；Flare Capital Partners 领投；Morningside Ventures 参投</li>
+      <li><strong>事件：</strong>融资用于扩展"AI 员工"，自动跨单据、供应商和 ERP 系统追查医院应得但未收回的返利、合同价差等财务更正，把原本长期挂起的人工对账项目变成可持续执行的自动化流程</li>
+      <li><strong>数据：</strong>700 万美元种子轮；Flare Capital Partners 领投；公司位于纽约</li>
+      <li><strong>关键名词：</strong>医院供应链、返利回收（rebate recovery）、合同价差、AI workforce、对账自动化</li>
+    </ul>
+    <div class="point">💡 看点：医疗供应链的返利对账是典型的高价值脏活——规则复杂、金额分散、全靠人追。国内医药流通和大型制造也有类似场景：把"应得未得"做成可追踪的差异池，比再做一个报表看板更能证明 AI 的 ROI</div>
+  </div>
+
+</section>
+
+<section class="day-section" id="day-2026-12-03">
 
   <div class="cat">🌐 政策与出海</div>
 
@@ -840,116 +965,6 @@
       <li><strong>关键名词：</strong>可量化 ROI、试点（pilot）、流程嵌入、运价周期、投资收紧</li>
     </ul>
     <div class="point">💡 看点：这个结论与近期 MIT CTL、Sparq 的调研指向同一件事——2026 年是"买 AI"，2027 年是"验收 AI"。产品侧现在就该做三件事：给每个 AI 功能定义基线指标；把"节省"拆成可审计口径（人时、例外率、库存天数）；在实施包里预置 30/60/90 天验收模板。等客户开始砍预算再补，就直接变成投标减分项</div>
-  </div>
-
-</section>
-
-<section class="day-section" id="day-2026-11-27">
-
-  <div class="cat">🏢 ERP 厂商动态</div>
-
-  <div class="card">
-    <h2>SAP 拟裁至少 1 万个岗位（占全球约 9%），产品工程与销售模式推倒重来<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 26 日（彭博社援引知情人士，路透、财联社等转载；SAP 未确认）</li>
-      <li><strong>人物/机构：</strong>SAP（CEO Christian Klein、CFO Dominik Asam）；彭博社；德国工会与职工委员会</li>
-      <li><strong>事件：</strong>SAP 正在筹备一轮至少 1 万个岗位的重组，把软件业务整体转向 AI 时代：所有部门都被要求梳理可裁撤空间，产品与工程部门、销售部门是重点；领导层将继续重新设计产品开发模式与销售模式。SAP 对外仅表示"持续评估组织结构以匹配战略与客户需求"，未确认裁员规模与时间表。这是 2024 年以来第二轮大规模重组，德国母公司层面的就业保障协议到 2028 年底，要求为受影响员工提供转岗与再培训</li>
-      <li><strong>数据：</strong>至少 1 万岗位，约占全球员工 9%（截至 9 月 30 日 113,076 名全职，按此计算约 8.8%）；2024 年一轮最终裁 9,000-10,000 人、成本约 30 亿欧元；两轮合计约 1.9 万；当前云 backlog 241 亿欧元、按恒定汇率同比 +26%；CEO 称财务、HR、采购等中枢职能已实现 20% 生产率提升</li>
-      <li><strong>关键名词：</strong>AI 优先重组、产品与工程、销售模式重构、云 backlog、中枢职能自动化、转岗再培训</li>
-    </ul>
-    <div class="point">💡 看点：SAP 一边云业务增长 26%，一边砍掉 9% 的人，且明确说"财务、HR、采购等中枢职能已有 20% 生产率提升"——这是在用自己的产品证明"流程执行型岗位"正在被 AI 压缩。做采购/供应链产品要顺势调整价值主张：功能重心从"帮人录单、催单、对账"迁移到"帮人决策 + 异常兜底"，否则模块会跟着岗位一起被预算砍掉</div>
-  </div>
-
-  <div class="card">
-    <h2>用友 BIP 发布 20 个企业 AI 高价值场景：供应链试点供货效率 +68%、库存周转 +73%</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 23 日发布（人民网、中国经济网 11 月 24 日报道）</li>
-      <li><strong>人物/机构：</strong>用友网络（用友 BIP 6）；立高食品、海天味业、佰工钢铁、复星集团等标杆客户</li>
-      <li><strong>事件：</strong>用友从客户实践中遴选 20 个"可验证、可量化"的 AI 业务场景，覆盖决策、财务、供应链、制造、研发、人力、资产七大类，全部以"智能体 + Skills"嵌入业务流程。供应链侧：立高食品打通全渠道数据、连接 3,000 余家渠道商，落地智能动态销售预测、多工厂协同评估与多级仓网补货调度；采购侧单列"市场行情驱动的采购策略优化"场景，把外部行情、研报、资讯与企业采购、支出、库存数据打通，由采购智能体做行情分析、降本机会识别与品类策略跟踪</li>
-      <li><strong>数据：</strong>供货效率 +68%、物料一次齐套率 +81%、经销商要货满足率 ×2、临期库存率 -50%、库存周转率 +73%；海天味业建 13 个品类智能助手、覆盖 7 类采购技能，数据处理与应用效率 +300%、2026 年预计降本约采购额 3%；佰工钢铁吨钢成本 -82 元、人效 +7%；用友自身费控单据自动生单率 55.6%、核算人员缩减 40%</li>
-      <li><strong>关键名词：</strong>AI+X、智能体与 Skills、多级仓网补货、行情驱动采购、品类策略、齐套率</li>
-    </ul>
-    <div class="point">💡 看点：这份清单本身是国内 ERP 卖 AI 的标准话术模板——"场景 + 客户名 + 可量化收益"三件套。更值得注意的是它的采购场景入口是"外部行情数据"而非流程审批：国内 SRM 产品普遍缺的不是审批流，而是价格指数、研报、现货行情这类外部数据的结构化接入。谁能把行情数据变成采购策略的输入，谁就能跳出"流程同质化"的价格战</div>
-  </div>
-
-  <div class="cat">🛒 采购与供应管理</div>
-
-  <div class="card">
-    <h2>存储芯片荒逼出"采购作战室"：采购团队上 eBay 扫货、5-12 颗小批量也抢<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 26 日（《华尔街日报》报道，Tom's Hardware 等跟进）</li>
-      <li><strong>人物/机构：</strong>《华尔街日报》；Apacer 宇瞻（董事长 Gibson Chen）；Micron、Samsung、SK hynix；Amazon、Apple、Microsoft 等大厂</li>
-      <li><strong>事件：</strong>AI 数据中心把 HBM 产能吃干，三大存储厂把产能向高毛利 HBM 倾斜，通用 DRAM 供给被抽空。中小电子厂商成立专职"作战室"找料：采购团队翻 eBay、逐个打给数百家经纪人、连 5-12 颗的小批量都收（以往这种量级连电话都不值得打）；Apacer 甚至借款备现金，只为"有货就能立刻买"。部分买家转向灰市，出现旧芯片混充新品交付的风险。大厂则用长协锁量：HP、Dell 已把供应协议延至 2031 年，Google 在谈 2035 年的长约</li>
-      <li><strong>数据：</strong>Tom's Hardware 称部分存储品类价格涨幅达 500%；TrendForce 预计四季度常规 DRAM 合约价再涨 10%-15%、PC 用 DRAM 涨 13%-18%；SK hynix 称 2027 年是短缺"最差的一年"，三大厂新产能最早 2028 年出货；Micron 已预售 1,500 亿美元以上多年期合同</li>
-      <li><strong>关键名词：</strong>HBM 挤占产能、长协锁量（LTA）、灰市与翻新料、配额分配（allocation）、替代料认证、来料验证</li>
-    </ul>
-    <div class="point">💡 看点：这是"供应风险"最生动的一课——市场从买方转向卖方时，采购系统的核心能力要从"比价降本"切到"保供"：长协与配额管理、替代料与 AVL 快速认证、现货市场比价、供应商风险画像、灰市来料质检（批次追溯 + 到货性能验证）。能把这五件事在 ERP/SRM 里做成闭环的产品，才有资格吃这轮缺货周期的预算；只做"询比价 + 审批"的模块会被绕过，因为采购已经在用 Excel 和电话抢料了</div>
-  </div>
-
-  <div class="card">
-    <h2>京东工业 Q3 收入 80.3 亿元增 36.2%：60 个 AI 智能体把 AI 交易占比推到 12.5%</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 17 日发布三季报（21 世纪经济报道、证券时报 11 月中旬解读）</li>
-      <li><strong>人物/机构：</strong>京东工业（07618.HK）；CEO 王培暖；JoyIndustrial 京东工业大模型 2.0</li>
-      <li><strong>事件：</strong>在商品标准化、寻源、议价、履约、结算等供应链核心环节新增部署 60 个 AI 智能体，带动 AI 增量商品交易额（GMV）占重点企业客户 GMV 的 12.5%，较上半年提升 6.0 个百分点；同期发布机器人零部件一站式采购平台并牵头成立机器人零部件产业发展联盟，切入具身智能供应链生态</li>
-      <li><strong>数据：</strong>收入 80.3 亿元（+36.2%）；经调整经营利润 4.4 亿元（+93.9%）；AI GMV 占比 12.5%（+6.0pct）；核心岗位人效 +33.8%；机器人零部件销售额同比 +200%，500 余家机器人公司在其平台采购，核心零部件销售占比超 50%</li>
-      <li><strong>关键名词：</strong>工业品 MRO、AI 智能体矩阵、商品标准化（类目与参数）、寻源议价、AI GMV 归因、具身智能供应链</li>
-    </ul>
-    <div class="point">💡 看点：两个信号值得记下来。一是"AI GMV 占比"这个口径——它把 AI 从概念做成了可审计的收入归因，国内采购平台里极少见，以后同行大概率会抄这个指标；二是 60 个智能体里排第一的是"商品标准化"，说明工业品数字化的地基仍然是类目、参数与编码治理，MRO/间接采购产品千万别跳过主数据这一步去谈智能体</div>
-  </div>
-
-  <div class="cat">🌐 政策与出海</div>
-
-  <div class="card">
-    <h2>欧盟与 CPTPP 在河内启动"供应链早期预警网络"，2027 年初开首次会议</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 26 日（欧盟委员会贸易与经济安全总司公告，第二届 EU-CPTPP 贸易与投资对话，河内）</li>
-      <li><strong>人物/机构：</strong>欧盟委员会（贸易与经济安全委员 Maroš Šefčovič）；CPTPP 成员（日本、澳大利亚、加拿大、墨西哥、越南、新加坡、马来西亚等）</li>
-      <li><strong>事件：</strong>双方在河内正式启动 EU-CPTPP 供应链早期预警网络，目标是更早识别供应链风险、更快交换信息、协同应对中断：由官员层面对潜在中断风险与已发生中断的连锁影响做评估，并就具体供应链风险的应对交流最佳实践。对话同期还推进数字贸易合作、贸易相关环境措施的信息共享，并责成官员起草"供应链与物流服务"参考文件</li>
-      <li><strong>数据：</strong>首次会议定于 2027 年初；覆盖欧盟 27 国 + CPTPP 成员；欧盟方由 DG Trade 与 Economic Security 牵头</li>
-      <li><strong>关键名词：</strong>供应链早期预警、经济安全（economic security）、去风险（de-risking）、数字贸易、物流服务参考文件</li>
-    </ul>
-    <div class="point">💡 看点：政府间"预警网络"落地后，企业大概率会被要求提交可核验的供应链数据（关键供应商、产地、单点依赖、产能集中度）。也就是说"供应链映射"正从内部管理工具升级为跨境合规申报能力——做跨境 ERP/供应链产品，提前把 n 级供应商、原产地与产能集中度做成可导出报表，未来会直接变成投标门槛而不是加分项</div>
-  </div>
-
-  <div class="cat">🏭 仓储与物流科技</div>
-
-  <div class="card">
-    <h2>AS Watson：荷兰 Ede 仓吞吐翻倍不增人，门店调拨计划从 6 小时压到 15 分钟</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 23 日企业公告（11 月 26 日行业媒体解读）</li>
-      <li><strong>人物/机构：</strong>AS Watson 集团（屈臣氏集团，旗下 Superdrug、Savers、屈臣氏）；荷兰 Ede 配送中心</li>
-      <li><strong>事件：</strong>集团把机器人、自动拣选与 AI 计划能力推广到全球 55 个以上配送中心：Ede 仓在员工人数不变的前提下吞吐翻倍；AI 辅助的门店间库存调拨计划编制时间从 6 小时降到 15 分钟；AGV 与 AMR 承担仓内搬运与补货，自动拣选处理小件美妆个护，AI 同时参与库存计划</li>
-      <li><strong>数据：</strong>55+ 配送中心；2025 年处理 37 亿件商品；Ede 吞吐 ×2（人数不变）；调拨计划 6 小时 → 15 分钟；中国区拣选岗位女性占比由 50% 升至 70%</li>
-      <li><strong>关键名词：</strong>AMR/AGV、自动拣选、AI 库存计划、门店间调拨（stock transfer）、多规格 SKU 识别</li>
-    </ul>
-    <div class="point">💡 看点：真正被量化的不是"拣货速度"而是"计划编制时延"——6 小时变 15 分钟，意味着补货与调拨可以贴着销售变化做，而不是按天批量跑批。做 WMS/补货产品时把"计划生成时延"设为核心指标去优化，比堆硬件更容易讲清 ROI，也更符合客户对"库存周转"的考核口径</div>
-  </div>
-
-  <div class="card">
-    <h2>Spacefill 推出 Supply Chain Action Tower：AI 智能体跨系统直接处置异常，92% 例外无需人工</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 26 日（巴黎发布）</li>
-      <li><strong>人物/机构：</strong>Spacefill（法国 OMS 厂商，2018 年成立，CEO Maxime Huzar）；服务 500 余家企业、含 150 余家 3PL</li>
-      <li><strong>事件：</strong>在 Control Tower"看得见"的基础上补上"能处置"：连接企业及合作伙伴的 ERP、WMS、TMS、销售渠道与客服工具（伙伴继续用自己的系统），把销售、库存、交付、退货、成本汇到一处，AI 智能体发现账实差异后自动定位受影响订单、拦截无法履约的订单、催办服务商或改派到可发货仓。规则用自然语言编写、无需 IT 项目，每条可单独设置自主级别（仅告警 / 建议待确认 / 直接执行），上线前可模拟、所有动作留痕</li>
-      <li><strong>数据：</strong>生产环境中 92% 的异常无需人工介入；某香精香料头部企业上线 18 个月回收 2% 毛利；首个场景 1-4 周上线；已连 50 余种 WMS/TMS/ERP、累计处理 1 亿+ 订单</li>
-      <li><strong>关键名词：</strong>Action Tower、异常闭环、自主级别（autonomy level）、自然语言规则、ERP-WMS-TMS 编排、可追溯审计</li>
-    </ul>
-    <div class="point">💡 看点：Control Tower 类产品正被"最后一公里动作"重新定价——客户不再为看板付费，只为"异常被解决"付费。对 TMS/OMS 的直接启示：每个告警都配一个可执行动作 + 权限分级 + 全量留痕，就是 AI 时代异常管理模块的最小可用形态；先做"建议 + 一键执行"，再逐步放开自治，比一上来就全自动更容易过合规评审</div>
-  </div>
-
-  <div class="cat">📊 行业报告与数据</div>
-
-  <div class="card">
-    <h2>MIT CTL×Mecalux：57% 企业预计 2028 年 AI 自主决策超四分之一仓储运营决策</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 17 日发布全球报告（11 月下旬行业媒体持续解读）</li>
-      <li><strong>人物/机构：</strong>MIT 运输与物流中心（CTL）智能物流系统实验室；Mecalux（西班牙仓储自动化厂商）</li>
-      <li><strong>事件：</strong>报告《生成式与代理式 AI 在仓储运营中的现状》面向全球仓储运营管理者调研：超过一半的受访组织预计到 2028 年 AI 将自主做出或执行 25% 以上的仓储运营决策，九成计划在未来 2-3 年增加 AI 投入；报告同时指出企业"宣称的改善"与"可量化的收益"之间仍存在明显落差，是当前 AI 仓储落地的主要障碍</li>
-      <li><strong>数据：</strong>57% 预期 AI 自主决策占比 &gt;25%（到 2028 年）；90% 计划未来 2-3 年增投；发布方为 MIT CTL 与 Mecalux 联合全球调研</li>
-      <li><strong>关键名词：</strong>Agentic AI、自主决策比例、仓储运营决策、投资意愿与收益量化落差</li>
-    </ul>
-    <div class="point">💡 看点：这份报告最值钱的一句话是"感知到的改善与量化收益存在差距"——它解释了为什么 90% 的企业要增投、但项目验收却越来越难。做 WMS/TMS 的 AI 功能，第一天就要埋好基线指标（决策时延、例外率、单位人效、库存周转），否则两年后又是一轮"AI 没用"的复盘，而这轮预算周期不会等人</div>
   </div>
 
 </section>
