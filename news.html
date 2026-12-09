@@ -1,8 +1,256 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<m
-<section class="day-section active" id="day-2026-12-04">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>10分钟新闻早餐 · 每日精选</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f6f5fb;
+    color: #2d2b3d;
+    line-height: 1.7;
+    padding-bottom: 60px;
+  }
+  .header {
+    background: linear-gradient(135deg, #7c6cf0, #a58cff);
+    color: #fff;
+    padding: 22px 18px 16px;
+    box-shadow: 0 2px 12px rgba(124,108,240,.25);
+  }
+  .header h1 { font-size: 20px; font-weight: 700; }
+  .header .sub { font-size: 13px; opacity: .9; margin-top: 4px; }
+  .back-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #fff;
+    background: rgba(255,255,255,.22);
+    padding: 5px 12px;
+    border-radius: 999px;
+    text-decoration: none;
+  }
+  .page-nav { display: flex; gap: 8px; margin-top: 12px; }
+  .page-nav a {
+    flex: 1;
+    text-align: center;
+    font-size: 13px;
+    color: #fff;
+    background: rgba(255,255,255,.18);
+    padding: 6px 4px;
+    border-radius: 999px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .page-nav a.current { background: #fff; color: #7c6cf0; font-weight: 600; }
+  .day-tabs {
+    position: sticky;
+    top: 0;
+    z-index: 9;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 10px 14px;
+    background: #f6f5fb;
+    scrollbar-width: none;
+  }
+  .day-tabs::-webkit-scrollbar { display: none; }
+  .day-tab {
+    flex-shrink: 0;
+    border: 1.5px solid #dcd8f5;
+    background: #fff;
+    color: #6d6a8a;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .day-tab.active {
+    background: #7c6cf0;
+    border-color: #7c6cf0;
+    color: #fff;
+    font-weight: 600;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 4px 14px 0; }
+  .day-section { display: none; }
+  .day-section.active { display: block; }
+  .cat { margin: 16px 0 10px; font-size: 15px; font-weight: 700; color: #7c6cf0; }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 15px 16px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 4px rgba(45,43,61,.06);
+  }
+  .card h2 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+  .card h2 .hot {
+    font-size: 11px;
+    color: #fff;
+    background: #ff6b6b;
+    padding: 2px 7px;
+    border-radius: 999px;
+    vertical-align: 2px;
+    margin-left: 6px;
+    font-weight: 500;
+  }
+  .card ul { padding-left: 18px; }
+  .card li { font-size: 14px; margin-bottom: 5px; color: #44415c; }
+  .card .point {
+    margin-top: 8px;
+    font-size: 13px;
+    background: #f0edfd;
+    color: #5a4dbb;
+    padding: 8px 10px;
+    border-radius: 8px;
+  }
+  .topic { background: linear-gradient(135deg, #fff8ec, #fff); border: 1px solid #ffe0a8; }
+  .topic p { font-size: 14px; color: #6b5a2e; }
+  .footer { text-align: center; font-size: 12px; color: #a29fc0; margin-top: 26px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>📰 10分钟新闻早餐</h1>
+  <div class="sub">来源：喜马拉雅「10分钟新闻早餐」· 每天上午 11 点更新 · 保留最近 7 天</div>
+  <div class="page-nav">
+    <a href="news.html" data-page="news" class="current">📰 前沿新闻</a>
+    <a href="ai.html" data-page="ai">🤖 AI 动态</a>
+    <a href="pm.html" data-page="pm">📦 产品与供应链</a>
+  </div>
+  <a class="back-link" href="rhea-personal-growth-plan.html">← 返回计划表</a>
+</div>
+
+<!-- DAY-TABS（由新到旧排列，最新在最左；定时任务每天在最前插入新 Tab，并删除 7 天前的旧 Tab） -->
+<div class="day-tabs" id="day-tabs">
+<button class="day-tab active" data-day="2026-12-09">12/09 周三</button>
+  <button class="day-tab" data-day="2026-12-04">12/04 周五</button>
+  <button class="day-tab" data-day="2026-12-03">12/03 周四</button>
+</div>
+<!-- /DAY-TABS -->
+
+<div class="container">
+
+<!-- DAY-SECTIONS（与 Tab 一一对应，最新的在最上面） -->
+<section class="day-section active" id="day-2026-12-09">
+
+  <div class="cat">🚗 汽车</div>
+
+  <div class="card">
+    <h2>11月燃油车零售同比大降48%，新能源渗透率持续突破新高<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026年12月8日，乘联分会公众号发布11月乘用车市场数据</li>
+      <li><strong>关键数据：</strong>11月全国乘用车零售171.7万辆，同比下降22.9%、环比增长4.2%；1-11月累计零售1670万辆，同比下降22.4%</li>
+      <li><strong>事件：</strong>11月燃油车零售同比下降48%，其中纯燃油车同比下降55%，普通混合动力车同比增长36%；自主、主流合资、豪华燃油车同比分别下降47%、49%、46%</li>
+      <li><strong>关键词：</strong>"燃油加速萎缩、新能源韧性领跑"成市场主线；出口超越内需成绝对核心，部分车企出口占比超50%；车辆大型化趋势延续</li>
+    </ul>
+    <div class="point">💡 看点：燃油车全线无差别暴跌，高油价是主因；普混成燃油阵营里唯一抗跌的"避风港"，新能源与出口正成为车市增长的双引擎。</div>
+  </div>
+
+  <div class="cat">💰 财经 &amp; 商业</div>
+
+  <div class="card">
+    <h2>六大国有行拟中期分红2210亿创新高，一周内四家大行派现超1200亿<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026年12月7日晚建行披露公告；12月11日—14日集中派息</li>
+      <li><strong>机构：</strong>建设银行、中国银行、交通银行、邮储银行等国有大行，据财联社、Wind数据</li>
+      <li><strong>事件：</strong>共计27家上市银行披露近3000亿元中期分红计划；建行拟12月14日派现525.8亿元，中行、交行、邮储12月11日合计派息约691.6亿元</li>
+      <li><strong>关键数据：</strong>四家国有大行一周内合计派现1217.4亿元；叠加紫金银行、张家港行，12月集中派发约1221.5亿元</li>
+    </ul>
+    <div class="point">💡 看点：银行中期分红规模显著扩容并向中小银行扩展，背后是盈利回暖与政策鼓励稳定分红；但高股息不等于无风险，行业内部分化仍在。</div>
+  </div>
+
+  <div class="card">
+    <h2>2027年消费品以旧换新国补多地启动调研，具体品类与细则尚未明确</h2>
+    <ul>
+      <li><strong>时间：</strong>2026年12月8日，记者从多地家电行业协会及企业了解</li>
+      <li><strong>机构：</strong>有关部门组织各地调研；重庆市家电联合会等</li>
+      <li><strong>人物：</strong>重庆市家电联合会秘书长 胡杨继</li>
+      <li><strong>事件：</strong>2026年消费品以旧换新政策进入收官阶段，有关部门正组织各地开展调研、听取行业意见，研究明年具体安排；预计明年活动还会开展，但补贴品类、实施细则、启动时间均待调研结束后制定</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>五部门部署乳业提质升级，2030年奶类人均年消费量目标47公斤以上</h2>
+    <ul>
+      <li><strong>机构：</strong>工信部等五部门，近日印发《乳制品产业提质升级指导意见》</li>
+      <li><strong>事件：</strong>部署6方面20项重点任务及6个专栏任务，目标到2030年我国乳业全面提质升级、核心竞争力进入世界先进行列</li>
+      <li><strong>关键数据：</strong>规模以上企业稳定奶源比例达90%以上；关键功能基料自给率提升至50%左右；年营收超百亿元、超千亿元企业分别达10家、2—3家；奶类人均年消费量达47公斤以上</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>英伟达股东起诉黄仁勋，指控复职违反受托责任，股价较高点回落超40%</h2>
+    <ul>
+      <li><strong>时间：</strong>诉讼于2026年12月4日提交至美国特拉华州衡平法院；12月7日股价收报130.87美元</li>
+      <li><strong>人物：</strong>英伟达CEO 黄仁勋；一名英伟达股东（原告）</li>
+      <li><strong>事件：</strong>股东指控董事会在针对黄仁勋的独立调查尚未结束时便将其复职，违反董事受托责任；要求董事及黄仁勋赔偿损失，称去年2900亿美元股票回购计划中黄仁勋隐瞒相关关系推高股价</li>
+      <li><strong>关键数据：</strong>自10月风波发酵以来英伟达股价较此前高点累计回落超40%；7日收于130.87美元，当日下跌5.72%</li>
+    </ul>
+  </div>
+
+  <div class="cat">🌍 国际</div>
+
+  <div class="card">
+    <h2>特斯拉与SpaceX终止合并谈判，3.3万亿美元超级合并案告吹<span class="hot">重点</span></h2>
+    <ul>
+      <li><strong>时间：</strong>2026年12月7日，两家公司分别发布公告</li>
+      <li><strong>人物/机构：</strong>马斯克旗下特斯拉与太空探索技术公司（SpaceX）</li>
+      <li><strong>事件：</strong>近两个月两家特别委员会就潜在业务合并条款谈判，未能达成一致，宣布终止谈判并解散特别委员会</li>
+      <li><strong>关键数据：</strong>特斯拉市值约1.6万亿美元、SpaceX约1.7万亿美元，合并后新公司约3.3万亿美元，原本将成仅次于苹果、谷歌的美国第三大上市公司及史上最大企业合并案</li>
+    </ul>
+    <div class="point">💡 看点：估值、换股比例与特斯拉股东支持度是三大障碍；一旦合并本可重塑马斯克商业版图，谈判破裂也给资本市场留下巨大悬念。</div>
+  </div>
+
+  <div class="card">
+    <h2>纽约地铁中国公民梁杰财遇害案：大陪审团起诉17岁嫌疑人，升级为谋杀指控</h2>
+    <ul>
+      <li><strong>时间：</strong>2026年12月7日，美国纽约市布鲁克林地区检察官通报</li>
+      <li><strong>人物：</strong>遇害者 梁杰财（中国公民）；布鲁克林地区检察官 埃里克·冈萨雷斯；嫌疑人包括17岁、15岁及本月3日满13岁的未成年人</li>
+      <li><strong>事件：</strong>大陪审团决定起诉17岁嫌疑人，罪名包括谋杀、过失杀人和袭击等；在认定梁杰财死于他杀后升级指控，检方正寻求以成人身份起诉，嫌疑人预计14日出庭</li>
+      <li><strong>关键词：</strong>林书豪、吴彦祖、刘亦菲、王嘉尔等公众人物发声；捐款名单疑似出现比尔·艾克曼、AMD CEO苏姿丰；欧阳靖发布说唱《今晚只想回家》悼念</li>
+    </ul>
+  </div>
+
+  <div class="cat">🤖 AI &amp; 科技</div>
+
+  <div class="card">
+    <h2>美国国安局预警：AI研究对广泛使用的加密技术构成"重大威胁"</h2>
+    <ul>
+      <li><strong>机构：</strong>美国国家安全局（NSA）；多家AI企业</li>
+      <li><strong>事件：</strong>NSA警告多家AI企业的研究结果可能对部分广泛使用的加密技术构成重大威胁，需紧急升级加密系统；美国各大企业正评估网络安全短板</li>
+      <li><strong>影响：</strong>银行、券商、区块链企业、律所等纷纷咨询排查；银行业预计全面升级网络安全系统可能耗资数十亿美元，部分企业考虑提前数年采购</li>
+      <li><strong>风险提示：</strong>专家提示仓促升级可能导致未经充分测试的补丁上线反而引入新风险，近期多起网络服务中断即源于仓促发布的漏洞修复补丁</li>
+    </ul>
+  </div>
+
+  <div class="cat">🏆 体育</div>
+
+  <div class="card">
+    <h2>英超公布曼城财务违规案958页完整报告，专家证人证词可信度受质疑</h2>
+    <ul>
+      <li><strong>机构：</strong>英超联赛；曼城俱乐部</li>
+      <li><strong>事件：</strong>英超公布针对曼城财务违规案的完整调查报告，全文共958页，披露赞助协议估值、专家证人证词、联赛官员内部通信及文件遗失等细节</li>
+      <li><strong>关键内容：</strong>曼城聘请评估赞助协议公平市值的专家证人安德鲁·沃尔什，其证词可靠性被独立调查委员会质疑，认为在估值方法、数据来源及材料核实上存在明显不足，"未达到对独立专家应有的标准"</li>
+    </ul>
+  </div>
+
+  <div class="cat">💬 互动话题</div>
+
+  <div class="card">
+    <h2>你手机里存着哪年的雪？评论区晒出最有故事感的那张</h2>
+    <ul>
+      <li><strong>背景：</strong>岁向深冬，北方已银装素裹，南方还在等一场雪</li>
+      <li><strong>话题：</strong>有人爱大雪纷飞的热闹，有人偏爱雪后安静的清冷，也有人觉得雪天最舒服的是窝在家里听风声看雪落</li>
+      <li><strong>互动：</strong>你手机里存着哪年的雪？是冰天雪地的大场景，还是落在树枝、车窗、肩膀上的小细节？评论区晒出来，看看谁拍的雪最有故事感</li>
+    </ul>
+  </div>
+
+</section>
+
+<section class="day-section" id="day-2026-12-04">
 
   <div class="cat">🚗 汽车</div>
 
@@ -138,144 +386,6 @@
 
 </section>
 
-eta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>10分钟新闻早餐 · 每日精选</title>
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
-    background: #f6f5fb;
-    color: #2d2b3d;
-    line-height: 1.7;
-    padding-bottom: 60px;
-  }
-  .header {
-    background: linear-gradient(135deg, #7c6cf0, #a58cff);
-    color: #fff;
-    padding: 22px 18px 16px;
-    box-shadow: 0 2px 12px rgba(124,108,240,.25);
-  }
-  .header h1 { font-size: 20px; font-weight: 700; }
-  .header .sub { font-size: 13px; opacity: .9; margin-top: 4px; }
-  .back-link {
-    display: inline-block;
-    margin-top: 10px;
-    font-size: 13px;
-    color: #fff;
-    background: rgba(255,255,255,.22);
-    padding: 5px 12px;
-    border-radius: 999px;
-    text-decoration: none;
-  }
-  .page-nav { display: flex; gap: 8px; margin-top: 12px; }
-  .page-nav a {
-    flex: 1;
-    text-align: center;
-    font-size: 13px;
-    color: #fff;
-    background: rgba(255,255,255,.18);
-    padding: 6px 4px;
-    border-radius: 999px;
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .page-nav a.current { background: #fff; color: #7c6cf0; font-weight: 600; }
-  .day-tabs {
-    position: sticky;
-    top: 0;
-    z-index: 9;
-    display: flex;
-    gap: 8px;
-    overflow-x: auto;
-    padding: 10px 14px;
-    background: #f6f5fb;
-    scrollbar-width: none;
-  }
-  .day-tabs::-webkit-scrollbar { display: none; }
-  .day-tab {
-    flex-shrink: 0;
-    border: 1.5px solid #dcd8f5;
-    background: #fff;
-    color: #6d6a8a;
-    font-size: 13px;
-    padding: 6px 14px;
-    border-radius: 999px;
-    cursor: pointer;
-    white-space: nowrap;
-  }
-  .day-tab.active {
-    background: #7c6cf0;
-    border-color: #7c6cf0;
-    color: #fff;
-    font-weight: 600;
-  }
-  .container { max-width: 720px; margin: 0 auto; padding: 4px 14px 0; }
-  .day-section { display: none; }
-  .day-section.active { display: block; }
-  .cat { margin: 16px 0 10px; font-size: 15px; font-weight: 700; color: #7c6cf0; }
-  .card {
-    background: #fff;
-    border-radius: 14px;
-    padding: 15px 16px;
-    margin-bottom: 10px;
-    box-shadow: 0 1px 4px rgba(45,43,61,.06);
-  }
-  .card h2 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
-  .card h2 .hot {
-    font-size: 11px;
-    color: #fff;
-    background: #ff6b6b;
-    padding: 2px 7px;
-    border-radius: 999px;
-    vertical-align: 2px;
-    margin-left: 6px;
-    font-weight: 500;
-  }
-  .card ul { padding-left: 18px; }
-  .card li { font-size: 14px; margin-bottom: 5px; color: #44415c; }
-  .card .point {
-    margin-top: 8px;
-    font-size: 13px;
-    background: #f0edfd;
-    color: #5a4dbb;
-    padding: 8px 10px;
-    border-radius: 8px;
-  }
-  .topic { background: linear-gradient(135deg, #fff8ec, #fff); border: 1px solid #ffe0a8; }
-  .topic p { font-size: 14px; color: #6b5a2e; }
-  .footer { text-align: center; font-size: 12px; color: #a29fc0; margin-top: 26px; }
-</style>
-</head>
-<body>
-
-<div class="header">
-  <h1>📰 10分钟新闻早餐</h1>
-  <div class="sub">来源：喜马拉雅「10分钟新闻早餐」· 每天上午 11 点更新 · 保留最近 7 天</div>
-  <div class="page-nav">
-    <a href="news.html" data-page="news" class="current">📰 前沿新闻</a>
-    <a href="ai.html" data-page="ai">🤖 AI 动态</a>
-    <a href="pm.html" data-page="pm">📦 产品与供应链</a>
-  </div>
-  <a class="back-link" href="rhea-personal-growth-plan.html">← 返回计划表</a>
-</div>
-
-<!-- DAY-TABS（由新到旧排列，最新在最左；定时任务每天在最前插入新 Tab，并删除 7 天前的旧 Tab） -->
-<div class="day-tabs" id="day-tabs">
-  <button class="day-tab active" data-day="2026-12-04">12/04 鍛ㄤ簲</button>
-  <button class="day-tab" data-day="2026-12-03">12/03 周四</button>
-  <button class="day-tab" data-day="2026-12-02">12/02 周三</button>
-  <button class="day-tab" data-day="2026-12-01">12/01 周二</button>
-  <button class="day-tab" data-day="2026-11-30">11/30 周一</button>
-  <button class="day-tab" data-day="2026-11-29">11/29 周日</button>
-  <button class="day-tab" data-day="2026-11-28">11/28 周六</button>
-</div>
-<!-- /DAY-TABS -->
-
-<div class="container">
-
-<!-- DAY-SECTIONS（与 Tab 一一对应，最新的在最上面） -->
-
 <section class="day-section" id="day-2026-12-03">
 
   <div class="cat">⚠️ 民生 &amp; 安全</div>
@@ -408,822 +518,6 @@ eta charset="UTF-8">
   <p style="font-size:12.5px;color:#8a8f98;margin:10px 2px 4px;">📌 今日新闻来源：喜马拉雅「10分钟新闻早餐」12月3日期（06:30）原文整理。</p>
 
 </section>
-
-<section class="day-section" id="day-2026-12-02">
-
-  <div class="cat">🏆 文化 &amp; 社会</div>
-
-  <div class="card">
-    <h2>中餐申遗成功！列入联合国人类非物质文化遗产代表作名录<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日</li>
-      <li><strong>事件：</strong>中国申报的"中餐——中国人关于食物烹饪及享用的知识和实践"在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上通过评审</li>
-      <li><strong>结果：</strong>正式列入联合国教科文组织人类非物质文化遗产代表作名录</li>
-      <li><strong>意义：</strong>中餐饮食文化得到国际认可，成为继中医、篆刻等之后又一项入选的中国非遗项目</li>
-    </ul>
-  </div>
-
-  <div class="cat">⚠️ 民生 &amp; 安全</div>
-
-  <div class="card">
-    <h2>医院专家号被黄牛毫秒级抢空，央视曝光抢号产业链<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>近日，上海检察机关公布一起案件</li>
-      <li><strong>人物：</strong>犯罪嫌疑人郑某伟</li>
-      <li><strong>事件：</strong>郑某伟利用软件脚本入侵官方预约平台，批量运行抢号窗口，刷新速度极快，普通患者几乎无法拼手速抢到号源</li>
-      <li><strong>牟利方式：</strong>直接向患者收几百元代抢费，同时向下游黄牛批量倒卖热门专家号，形成分工明确的非法产业链</li>
-      <li><strong>法律定性：</strong>涉嫌非法获取计算机信息系统数据罪</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>"狗试穿婴儿衣服后退货"引热议，商家回应售后标准</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日，话题登上热搜</li>
-      <li><strong>背景：</strong>不少视频平台账号发布"经验分享"，引导网友利用七天无理由退货规则退货，引发公众对婴儿贴身衣物卫生安全的担忧</li>
-      <li><strong>商家回应：</strong>童装热卖榜第一的店铺表示，已拆封试穿、穿过洗过的商品不符合二次销售条件，不会再当新品卖</li>
-      <li><strong>粉丝超千万网店：</strong>退回商品有单独售后仓，但对在售商品是否全新未作正面回应</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>加油站作弊设备多计数少给油，违法所得超110万，罚款仅1900元</h2>
-    <ul>
-      <li><strong>时间：</strong>近日江西省市场监管局公布</li>
-      <li><strong>地点：</strong>江西修水县辉孚石化杭口加油站</li>
-      <li><strong>事件：</strong>2021年8月起购入作弊设备，站内16杆加油枪在软件控制下持续"多计数、少给油"</li>
-      <li><strong>处罚：</strong>没收违法所得110.68万元，罚款1900元；没收16块加油机计控主板、2台通讯控制器、1台电脑主机</li>
-      <li><strong>数据：</strong>执法人员现场调试确认最大允许误差超过国家标准</li>
-    </ul>
-  </div>
-
-  <div class="cat">🤖 AI &amp; 科技</div>
-
-  <div class="card">
-    <h2>AI办公应用规模三个月暴涨84.4%，月活达1.93亿<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日，QuestMobile发布报告</li>
-      <li><strong>数据：</strong>AI办公赛道2026年10月合计月活用户规模达1.93亿，较7月增长84.4%</li>
-      <li><strong>TOP3：</strong>千问办公多端合计月活4670.9万排第一，WorkBuddy、豆包工作分列第二第三</li>
-      <li><strong>趋势：</strong>AI办公市场进入规模化爆发阶段</li>
-    </ul>
-  </div>
-
-  <div class="cat">💰 财经 &amp; 商业</div>
-
-  <div class="card">
-    <h2>西安秦王二桥耗资4.8亿建成10年至今未通车，两头铁皮围挡</h2>
-    <ul>
-      <li><strong>时间：</strong>近日有市民反映</li>
-      <li><strong>工程概况：</strong>横跨渭河，全长约1.42公里，双向八车道城市主干道，总投资4.8亿元，2016年11月建成</li>
-      <li><strong>现状：</strong>桥南市政道路至今未修，南侧仍是断头路，大桥两头设置铁皮围挡禁止通行；北侧道路已通车</li>
-      <li><strong>原因：</strong>与渭河南岸河堤连接方式变更、骊渭路压占基本农田等</li>
-      <li><strong>官方回应：</strong>临潼区委区政府已召开专题会议研究整改部署</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>3700吨智利车厘子抵达广州，价格有望进一步下探</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日晚</li>
-      <li><strong>事件：</strong>"托伦斯号"货轮靠泊广州南沙港，载约3700吨智利车厘子，2日凌晨卸载完毕发往全国</li>
-      <li><strong>品种：</strong>来自智利中部兰卡瓜、库里科核心产区，主要品种为桑提娜、皇家黎明，果实大甜度适中</li>
-      <li><strong>航速：</strong>海运直航横渡太平洋仅需22天</li>
-      <li><strong>趋势：</strong>2026-2027产季全国首船海运直航进口车厘子，正式拉开大批量进口序幕，随更多到港价格有望下探</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>美油布油均涨超2%，国际油价直线拉升</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日</li>
-      <li><strong>数据：</strong>WTI原油期货涨2.03%报84.07美元/桶；布伦特原油期货涨2.05%报92.29美元/桶</li>
-      <li><strong>消息面：</strong>沙特主导的多国联军拦截并摧毁也门胡塞武装向利雅得发射的两枚巡航导弹，另在东部省摧毁6架无人机</li>
-      <li><strong>表态：</strong>多国联军发言人图尔基·马利基称针对平民和民用目标的企图将遭坚决回击</li>
-    </ul>
-  </div>
-
-  <div class="cat">🌍 国际</div>
-
-  <div class="card">
-    <h2>联合国认定以色列对黎巴嫩军事行动犯战争罪及危害人类罪</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日，联合国人权事务高级专员办事处发布报告</li>
-      <li><strong>认定：</strong>"有合理理由认为，以色列自今年3月以来针对黎巴嫩的军事行动犯下战争罪，部分行为可能构成危害人类罪"</li>
-      <li><strong>具体指控：</strong>蓄意袭击平民、救援人员、医务人员和记者，实施无差别攻击、强制迁移、摧毁村庄及袭击文化遗产</li>
-      <li><strong>以方回应：</strong>以色列外交部拒绝接受，指责报告"存在偏见"且结论失实，称对黎巴嫩真主党"网开一面"</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>俄军40枚导弹近百架无人机空袭乌克兰，基辅5人死亡数十人受伤</h2>
-    <ul>
-      <li><strong>时间：</strong>当地时间2026年12月1日上午</li>
-      <li><strong>规模：</strong>俄军发射4枚弹道导弹、36枚巡航导弹以及近百架无人机</li>
-      <li><strong>袭击地点：</strong>乌克兰首都基辅接连响起强烈爆炸声</li>
-      <li><strong>伤亡：</strong>基辅市长克利奇科称已造成5人死亡、数十人受伤</li>
-      <li><strong>乌方表态：</strong>泽连斯基证实本轮袭击规模</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>马克龙公开警告特朗普不应干涉法国选举</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日，马克龙接受美国媒体采访</li>
-      <li><strong>表态：</strong>"我从未干涉过美国政治，我认为最好不要干涉他国的选举"</li>
-      <li><strong>背景：</strong>法国定于2027年4月举行总统选举，民调显示极右翼国民联盟候选人玛丽娜·勒庞支持率暂时领先</li>
-      <li><strong>过往：</strong>特朗普自2025年就职以来已多次公开表态支持勒庞等欧洲极右翼人士</li>
-      <li><strong>勒庞经历：</strong>2017年和2022年两次参选均进入第二轮，都败给马克龙</li>
-    </ul>
-  </div>
-
-  <div class="cat">💬 今日互动话题</div>
-
-  <div class="card topic">
-    <p>多家航司发布通知，12月5日零点起出票的国内机票燃油附加费迎来调整：800公里及以下航段维持80元不变，800公里以上航段上调10元涨到150元。婴儿免收，儿童、伤残军人等群体减半。这次涨价以出票时间为准，不少计划元旦出行的朋友已经在留意购票节奏。年末探亲出游需求增多，小幅加价也会直接影响出行成本。年末你有没有坐飞机出行的打算？这次燃油附加费上调会不会影响你出行的选择？</p>
-  </div>
-
-</section>
-
-<section class="day-section" id="day-2026-12-01">
-
-  <div class="cat">🚗 汽车</div>
-
-  <div class="card">
-    <h2>11月车企销量放榜：小鹏首次单月破6万台，小米交付突破5万台<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日，各家车企陆续公布11月交付数据</li>
-      <li><strong>人物/机构：</strong>小鹏集团、小米汽车（雷军）、乘联会统计口径各新势力</li>
-      <li><strong>事件：</strong>小鹏集团11月交付新车60041台，单月首次突破6万台，连续2个月刷新历史纪录；小米汽车11月交付量突破5万台，雷军发文致谢用户</li>
-      <li><strong>关键数据：</strong>小鹏同比+63%、环比+20%，连续4个月环比正增长，截至11月30日累计交付超140万台</li>
-    </ul>
-    <div class="point">💡 看点：小鹏靠MONA系列与新车型共振完成"6万级"跨越，小米跨过5万关口后规模效应开始显现。年底冲量叠加购置税政策窗口，12月新势力排名还有变数。</div>
-  </div>
-
-  <div class="card">
-    <h2>上汽MG 11月全球新能源销量破8.4万辆，深蓝连续三月月销超3万</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日</li>
-      <li><strong>人物/机构：</strong>上汽MG（名爵）、深蓝汽车</li>
-      <li><strong>事件：</strong>上汽MG官微披露11月全球新能源销量突破84000辆，其中国内新能源销量31000+辆；深蓝汽车11月全球销量30088辆，连续三个月月销超3万辆</li>
-      <li><strong>关键数据：</strong>MG全球84000+辆、国内31000+辆；深蓝30088辆</li>
-    </ul>
-    <div class="point">💡 看点：MG的增量主要来自海外，出口已成自主品牌第二增长曲线；深蓝站稳3万台阶，说明15万级增程/纯电双动力路线仍然有效。</div>
-  </div>
-
-  <div class="cat">🤖 AI &amp; 科技</div>
-
-  <div class="card">
-    <h2>教育部官宣：AI素养正式纳入中小学生综合素质评价<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日前后，教育部印发《中小学生人工智能素养框架（2026年版）》</li>
-      <li><strong>人物/机构：</strong>教育部、《南方都市报》报道</li>
-      <li><strong>事件：</strong>文件明确将人工智能素养纳入教育质量评估以及学生综合素质评价，按学段分层：小学侧重感知体验、初中侧重理解应用与人机协同实践、高中侧重综合创新</li>
-      <li><strong>关键名词：</strong>AI素养四维度——价值观念、基础知识、实操技能、批判性思维；重点引导学生辨别AI生成内容真伪、明晰技术边界、重视隐私保护与知识产权</li>
-    </ul>
-    <div class="point">💡 看点：AI教育从"兴趣课"变成"评价项"，意味着教材、师资、测评工具都会形成新市场；对家长而言，"会不会用AI"将和音体美一样进入成长档案。</div>
-  </div>
-
-  <div class="card">
-    <h2>特朗普透露英伟达将推两款新芯片，性能大幅领先Blackwell<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>当地时间2026年11月29日</li>
-      <li><strong>人物/机构：</strong>美国总统特朗普、英伟达CEO黄仁勋</li>
-      <li><strong>事件：</strong>特朗普再次公开力挺黄仁勋，称英伟达即将推出两款全新芯片，性能将大幅领先当前量产的Blackwell架构，并称全球没有其他厂商能造出同规格产品</li>
-      <li><strong>关键名词：</strong>Blackwell架构（2024年3月发布）；英伟达GTC开发者大会于当地时间11月30日至12月3日在华盛顿举行，黄仁勋本人可能缺席</li>
-    </ul>
-    <div class="point">💡 看点：总统替企业"预热"新品极为罕见。若新架构真如所说，AI算力竞赛的迭代节奏会再次被压缩，国产算力链的追赶窗口更紧。</div>
-  </div>
-
-  <div class="card">
-    <h2>商务部、海关总署：对部分腿式机器人相关物项实施出口管制</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日发布公告，12月29日起正式实施</li>
-      <li><strong>人物/机构：</strong>商务部、海关总署</li>
-      <li><strong>事件：</strong>两部门联合发布公告，对部分腿式机器人相关物项实施出口管制，商务部同步回应称此举为维护国家安全与利益、履行防扩散等国际义务</li>
-      <li><strong>关键名词：</strong>腿式机器人（足式/人形机器人）、出口管制清单</li>
-    </ul>
-    <div class="point">💡 看点：人形机器人被视作下一个"卡脖子"高地，出口管制实质是把产业链话语权前置。国内本体厂商短期或面临海外订单合规成本，长期利好核心零部件自主化。</div>
-  </div>
-
-  <div class="card">
-    <h2>两项独立研究：量子效应或让引力变成"斥力"，爱因斯坦相对论面临挑战</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日前后由科普媒体披露</li>
-      <li><strong>人物/机构：</strong>两个独立科学家团队、智慧科技迷报道</li>
-      <li><strong>事件：</strong>团队通过数学推演发现，量子效应可能让引力表现为斥力而非吸引，与广义相对论中"引力始终为吸引"的结论相矛盾，研究者称有望很快在实验室验证</li>
-      <li><strong>关键名词：</strong>广义相对论、量子引力、斥力型引力</li>
-    </ul>
-    <div class="point">💡 看点：目前仅是数学推演，离实验证据还有距离，但"引力可能是斥力"若被验证，将是继牛顿、爱因斯坦之后的第三次引力范式更替。</div>
-  </div>
-
-  <div class="cat">💰 财经 &amp; 商业</div>
-
-  <div class="card">
-    <h2>"2026中国企业500强"发布：营收超千亿企业增至275家</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日发布</li>
-      <li><strong>人物/机构：</strong>中国企业联合会、中国企业家协会</li>
-      <li><strong>事件：</strong>"2026中国企业500强"榜单出炉，营业收入超千亿元的企业达275家，较上年增加8家，头部企业规模继续扩张</li>
-      <li><strong>关键数据：</strong>千亿级企业275家，同比+8家</li>
-    </ul>
-    <div class="point">💡 看点：千亿俱乐部扩容8家，说明规模集中度仍在提升；对供应链从业者，头部客户的准入与账期管理会成为更关键的议价变量。</div>
-  </div>
-
-  <div class="card">
-    <h2>377万粉丝的耐克天猫奥莱店将于12月28日闭店</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月28日为最后销售日，12月29日零点起停止销售、不再接受新订单</li>
-      <li><strong>人物/机构：</strong>耐克（Nike）、天猫NIKE官方outlets店</li>
-      <li><strong>事件：</strong>耐克方面称闭店是"基于公司在中国市场的正常运营及渠道策略安排"；该店年销量超40万件，近一个月销量仍在1万件以上</li>
-      <li><strong>关键数据：</strong>377万粉丝、年销超40万件</li>
-    </ul>
-    <div class="point">💡 看点：耐克正在收缩折扣渠道、回收价格体系，与其全球"减少促销依赖"的策略一致。对品牌方是保毛利，对消费者意味着"蹲奥莱"的低价窗口关闭。</div>
-  </div>
-
-  <div class="cat">⚠️ 民生 &amp; 出行</div>
-
-  <div class="card">
-    <h2>国内航线燃油附加费12月5日起上调：800公里以上涨至150元</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月5日（以出票日期为准）起执行</li>
-      <li><strong>人物/机构：</strong>国内多家航空公司、航班管家DAST</li>
-      <li><strong>事件：</strong>800公里（含）以下航段每位成人旅客收取80元，与上次持平；800公里以上航段收取150元，较上一次再涨10元</li>
-      <li><strong>关键数据：</strong>80元 / 150元（+10元）；800公里以上航线上调已连续三个月</li>
-    </ul>
-    <div class="point">💡 看点：短途机票成本不变、长途变贵，800公里成为明显的分水岭，年底出行可优先考虑高铁替换。</div>
-  </div>
-
-  <div class="cat">🏆 体育</div>
-
-  <div class="card">
-    <h2>2027中缅跨国半程马拉松开启报名：766米赛段在缅甸，全员须戴GPS</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月底开启报名，赛事为2027中缅瑞丽—木姐跨国半程马拉松</li>
-      <li><strong>人物/机构：</strong>赛事承办单位、云南德宏州（"德宏政务"）</li>
-      <li><strong>事件：</strong>赛事部分赛程位于缅甸境内引发关注，官方回应安全有保障；所有参赛选手需办理出入境证件并佩戴GPS定位器，为该赛事首次</li>
-      <li><strong>关键数据：</strong>境外赛道766米；赛事首创于2016年，是国内唯一由中外边境城市联合主办的跨国马拉松IP</li>
-    </ul>
-    <div class="point">💡 看点："跨境跑"听上去很酷，但办证、定位、通关都是硬门槛，参赛前务必确认证件与集合时间。</div>
-  </div>
-
-  <div class="cat">🌍 国际</div>
-
-  <div class="card">
-    <h2>韩国江原道江陵市凌晨发生山林火灾，下达"国家消防动员令"</h2>
-    <ul>
-      <li><strong>时间：</strong>当地时间2026年12月1日凌晨3时9分左右</li>
-      <li><strong>人物/机构：</strong>韩国消防部门、韩国总统李在明</li>
-      <li><strong>事件：</strong>江原道江陵市发生山林火灾，消防部门下达"国家消防动员令"全力灭火，李在明指示投入一切可用力量</li>
-      <li><strong>关键名词：</strong>国家消防动员令（韩国最高级别消防动员机制）</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>韩国高考作弊激增近70%：智能设备作弊翻2.6倍</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月27日韩国教育部向国会教育委员会提交工作报告，数据截至11月25日</li>
-      <li><strong>人物/机构：</strong>韩国教育部、国会教育委员会</li>
-      <li><strong>事件：</strong>2027学年度韩国高考（修学能力考试）违纪作弊达474起，同比增长69.9%；教育部已于23日检举6名利用智能设备严重作弊的考生</li>
-      <li><strong>关键数据：</strong>智能设备作弊112起（去年31起）；拟在考场入口增设探测仪；TOPIK作弊禁考期由2年延长至10年</li>
-    </ul>
-    <div class="point">💡 看点：AI眼镜、微型耳机等新硬件让考场防作弊压力陡增，"人防+技防"的安检设备采购会是一波新需求。</div>
-  </div>
-
-  <div class="cat">💬 今日互动话题</div>
-
-  <div class="card topic">
-    <p>今天最值得关注的两件事：一是教育部把AI素养写进中小学生综合素质评价，"会不会用AI"从此要进成长档案，你支持从小学就开始教吗？二是11月销量出炉，小鹏首破6万、小米破5万，你觉得年底冲量谁还能再上一个台阶？另外，800公里以上航线燃油附加费涨到150元，你出行会改坐高铁吗？欢迎留言聊聊。</p>
-  </div>
-
-  <p style="font-size:12.5px;color:#8a8f98;margin:10px 2px 4px;">📌 今日新闻来源：喜马拉雅「10分钟新闻早餐」12月1日期（10:02）原文，辅以北京日报客户端、央视新闻、腾讯新闻、新浪汽车等公开报道整理。</p>
-
-</section>
-
-<section class="day-section" id="day-2026-11-30">
-
-  <div class="cat">🚗 汽车（广州车展进行中）</div>
-
-  <div class="card">
-    <h2>新世代宝马i3正式上市：24.99万起，800V高压架构+CLTC续航最高1028km<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月27日广州国际车展上市，2027年1月陆续交付</li>
-      <li><strong>人物/机构：</strong>宝马集团、华晨宝马</li>
-      <li><strong>事件：</strong>新世代宝马i3全国统一价24.99万元起，共3款车型，为长轴纯电轿车，搭载全域800V高压架构、Momentum R7世界模型智驾系统，40项配置全系标配</li>
-      <li><strong>关键数据：</strong>CLTC续航708km—1028km，0-100km/h加速4.4秒</li>
-    </ul>
-    <div class="point">💡 看点：宝马新世代平台首款中型纯电轿车，800V高压+长续航直接对标特斯拉Model 3、小鹏P7i，价格优势明显。</div>
-  </div>
-
-  <div class="card">
-    <h2>奕境X9纯电版上市：东风与华为乾崑联手布局千伏纯电市场</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月27日广州车展上市</li>
-      <li><strong>人物/机构：</strong>东风汽车、华为乾崑智能</li>
-      <li><strong>事件：</strong>共推出纯电后驱Max+和纯电四驱Ultra+两款车型，限时优惠价分别为27.98万元和31.98万元，搭载华为乾崑智驾解决方案</li>
-      <li><strong>关键名词：</strong>千伏级高压平台、乾崑智驾</li>
-    </ul>
-    <div class="point">💡 看点：继问界之后，华为与东风深度合作的又一力作，奕境X9纯电版搭载华为全栈方案，定位中大型纯电SUV。</div>
-  </div>
-
-  <div class="card">
-    <h2>吉利星越L PLUS预售15.77万起，12月6日正式上市</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日预售开启，12月6日上市</li>
-      <li><strong>人物/机构：</strong>吉利汽车</li>
-      <li><strong>事件：</strong>全新中大型SUV，共推出5款配置，预售价格区间15.77万元起，定位高于星越L</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>雷克萨斯TZ中国首秀：纯电三排座SUV，2027年Q1上市</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年广州车展首秀，2027年一季度中国上市</li>
-      <li><strong>人物/机构：</strong>丰田雷克萨斯</li>
-      <li><strong>事件：</strong>TZ是雷克萨斯首款纯电三排座SUV，今年5月已完成全球首发，预计以进口身份引入中国市场</li>
-    </ul>
-    <div class="point">💡 看点：日系豪华品牌在中国电动车市场姗姗来迟，雷克萨斯TZ要与奔驰EQB、宝马iX1等豪华纯电SUV竞争，定价和续航是关键。</div>
-  </div>
-
-  <div class="card">
-    <h2>零跑Lafa5焕新上市：10.28-12.88万，40余项升级</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月27日广州车展上市</li>
-      <li><strong>人物/机构：</strong>零跑汽车</li>
-      <li><strong>事件：</strong>面向年轻人的纯电小车，涵盖颜值、智能、续航、驾控、舒适与安全六类升级，整车价值提升超1.8万元</li>
-    </ul>
-  </div>
-
-  <div class="cat">🚀 航天 · 科技</div>
-
-  <div class="card">
-    <h2>神舟二十三号返回舱成功着陆！首次中外航天员联合飞行圆满成功<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日5时21分返回舱着陆，6时13分航天员安全出舱</li>
-      <li><strong>人物/机构：</strong>中国载人航天工程办公室、东风着陆场搜救队</li>
-      <li><strong>事件：</strong>神舟二十三号载人飞船在东风着陆场成功着陆，现场确认3名航天员张志远（中国）、黎家盈（中国）、穆罕默德·齐尚·阿里（巴基斯坦）身体状态良好，这是中国航天史上首次中外航天员联合飞行任务</li>
-      <li><strong>关键名词：</strong>载人飞行任务、东风着陆场、中外航天员联合飞行</li>
-    </ul>
-    <div class="point">💡 看点：巴基斯坦航天员穆罕默德·齐尚·阿里随神舟二十三号出征，是中国载人航天国际化的重要一步，未来会有更多友好国家航天员参与中国空间站任务。</div>
-  </div>
-
-  <div class="card">
-    <h2>Google扩大租用SpaceX算力，国产算力链走强：润和软件涨超17%</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月29日路透社报道</li>
-      <li><strong>人物/机构：</strong>谷歌、SpaceX、润和软件、拓维信息</li>
-      <li><strong>事件：</strong>SpaceX算力的单张GPU平均租赁价格持续上升，AWS re:Invent 2026大会本周开幕（11/30-12/4，拉斯维加斯），聚焦云和AI领域；A股国产算力链受利好刺激</li>
-      <li><strong>关键数据：</strong>润和软件涨超17%，拓维信息涨停，云计算ETF涨超1%</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>OpenAI高管：网络安全市场超3000亿美元，成比AI编程更具潜力的新引擎</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月29日华尔街见闻早餐报道</li>
-      <li><strong>人物/机构：</strong>OpenAI、英国政府、美国财政部</li>
-      <li><strong>事件：</strong>英国政府周五被迫将大部分社会福利系统下线，此前一周美国财政部、CIA、FIFA等机构接连遭遇网络入侵与服务中断；OpenAI高管直言网络安全已成为重塑科技巨头商业版图的新引擎</li>
-      <li><strong>关键数据：</strong>全球网络安全市场规模远超3000亿美元</li>
-    </ul>
-  </div>
-
-  <div class="cat">💰 财经 · 商业</div>
-
-  <div class="card">
-    <h2>A股融资保证金比例下调：从100%降至80%，今日起实施，释放近4000亿增量资金<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日（今日）起正式实施</li>
-      <li><strong>人物/机构：</strong>中国证监会、沪深北交易所</li>
-      <li><strong>事件：</strong>为加强融资融券逆周期调节，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%</li>
-      <li><strong>关键数据：</strong>理论上可带来增量资金近4000亿元</li>
-    </ul>
-    <div class="point">💡 看点：A股融资融券业务重大放松，相当于放大投资者杠杆能力，有望撬动约3万亿A股市场融资规模。叠加周末外围利好，今日A股有望开门红。</div>
-  </div>
-
-  <div class="card">
-    <h2>央行今日开展10835亿元隔夜逆回购操作，利率维持1.25%</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日</li>
-      <li><strong>人物/机构：</strong>中国人民银行</li>
-      <li><strong>事件：</strong>以固定利率、数量招标方式开展隔夜逆回购操作，全额满足一级交易商需求，操作利率为1.25%，与此前持平</li>
-      <li><strong>关键数据：</strong>10835亿元，利率1.25%</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>国家统计局：11月制造业PMI为49.4%</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日上午发布</li>
-      <li><strong>人物/机构：</strong>国家统计局</li>
-      <li><strong>事件：</strong>11月制造业PMI为49.4%，低于荣枯线50%，表明制造业景气度仍在收缩区间，但降幅收窄</li>
-      <li><strong>关键名词：</strong>PMI、荣枯线</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>中国—东盟自贸区3.0版升级议定书将于12月1日正式生效</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年12月1日</li>
-      <li><strong>人物/机构：</strong>中国与东盟十国</li>
-      <li><strong>事件：</strong>从关税减让、扩大市场开放到深化规则标准合作，中国—东盟自贸区不断迭代升级，3.0版将进一步推动双边贸易便利化</li>
-    </ul>
-  </div>
-
-  <div class="cat">⚠️ 民生 · 社会</div>
-
-  <div class="card">
-    <h2>2027年度国考今日开考，270.4万人参加</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日笔试</li>
-      <li><strong>人物/机构：</strong>国家公务员局</li>
-      <li><strong>事件：</strong>2027年度国家公务员考试公共科目笔试今日举行，全国270.4万名考生竞争约2.5万个招录名额</li>
-      <li><strong>关键数据：</strong>报录比约108:1</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>联合国教科文组织第21届非遗大会今日在厦门开幕</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日开幕</li>
-      <li><strong>人物/机构：</strong>联合国教科文组织、中国文旅部、厦门市</li>
-      <li><strong>事件：</strong>本届大会将审议新一批人类非物质文化遗产代表作名录候选项目，多国代表团参会</li>
-    </ul>
-  </div>
-
-  <div class="cat">🏆 体育</div>
-
-  <div class="card">
-    <h2>国际乒联混团世界杯成都开赛：中国队两连胜，今日对阵中国香港</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月29日开赛，12月6日闭幕</li>
-      <li><strong>人物/机构：</strong>国际乒联、中国队（王楚钦、孙颖莎、王曼昱、林诗栋）</li>
-      <li><strong>事件：</strong>首个比赛日中国队8-1胜巴西、8-1胜印度取得两连胜；今日迎来第三个对手中国香港，日本队对阵德国和埃及</li>
-      <li><strong>关键数据：</strong>本届赛事参赛队伍20支，是创办以来规模最大</li>
-    </ul>
-  </div>
-
-  <div class="cat">🌍 国际</div>
-
-  <div class="card">
-    <h2>朝鲜劳动党总书记金正恩将访华</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日新华社报道</li>
-      <li><strong>人物/机构：</strong>朝鲜劳动党、中国政府</li>
-      <li><strong>事件：</strong>朝中双方已确认金正恩即将访华的消息，这将是他年内第二次访华</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>西班牙议会选举：首相桑切斯承认败选，右翼人民党优势明显</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月30日</li>
-      <li><strong>人物/机构：</strong>西班牙首相桑切斯、人民党（右翼）</li>
-      <li><strong>事件：</strong>西班牙议会选举初步计票结果出炉，右翼政党人民党优势明显，现任首相桑切斯承认败选，表示将领导反对派</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>SpaceX否认伊朗曾用星链辅助打击美军</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月29日</li>
-      <li><strong>人物/机构：</strong>SpaceX、马斯克、伊朗、美国国防部</li>
-      <li><strong>事件：</strong>美国《华盛顿邮报》援引SpaceX内部人士称伊朗曾使用星链辅助对美军打击，马斯克怒不可遏；SpaceX官方随后否认该报道，称服务遭到两起未经授权使用</li>
-      <li><strong>关键名词：</strong>星链（Starlink）</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>日本政府"再军事化"遭民众反对，高市内阁不支持率创新高</h2>
-    <ul>
-      <li><strong>时间：</strong>2026年11月29日</li>
-      <li><strong>人物/机构：</strong>日本高市早苗政府、日本民众</li>
-      <li><strong>事件：</strong>日本政府谋求修改和平宪法、调整核政策等扩军动向持续引发社会担忧，日本民众在横滨集会游行抗议；最新民调显示高市内阁不支持率创新高</li>
-    </ul>
-  </div>
-
-  <div class="cat">💬 今日互动话题</div>
-
-  <div class="card topic">
-    <p>今天最大的新闻是神舟二十三号成功返回——首次中外航天员联合飞行，意义非凡。你怎么看中国载人航天的国际化进程？另外，广州车展上宝马i3（24.99万起）和东风奕境X9纯电版（27.98万起）都是800V高压平台，你更看好哪台？还有A股融资保证金比例下调释放4000亿，你觉得能带动大盘反弹吗？</p>
-  </div>
-
-  <p style="font-size:12.5px;color:#8a8f98;margin:10px 2px 4px;">📌 今日新闻来源：喜马拉雅「10分钟新闻早餐」（今日未更新，已用公开新闻兜底）、央广网、新华网、央视新闻、财联社、澎湃新闻、汽车之家、36氪等公开报道整理。</p>
-
-</section>
-
-<section class="day-section" id="day-2026-11-29">
-
-  <div class="cat">🚗 汽车</div>
-
-  <div class="card">
-    <h2>新一代小米SU7 Ultra完成工信部申报：三电机1138kW、极速318km/h<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 25 日工信部第 414 批《道路机动车辆生产企业及产品公告》新产品公示，11 月 29 日车媒集中曝光申报细节</li>
-      <li><strong>人物/机构：</strong>小米汽车、工信部、宁德时代、汇川联合动力</li>
-      <li><strong>事件：</strong>新一代小米 SU7 Ultra 完成申报，仍为高性能纯电轿车，造型与空气动力学组件做了多处调整升级，可选装电动尾翼、不同样式翼子板、轮眉及前后保险杠</li>
-      <li><strong>关键数据：</strong>三电机峰值功率合计 1138kW（前电机 288kW、两台后电机各 425kW），最高车速 318km/h，配宁德时代三元锂电池；前电机由汇川联合动力生产，后电机由小米自产；车长区间 5086—5315mm，车宽 1970mm 或 2014mm</li>
-    </ul>
-    <div class="point">💡 看点：功率与现款持平，变化全在空气动力学和选装件上——说明小米对这套三电机平台已经比较有底，开始抠"高速稳定性、下压力、可玩性"这些性能车老本行。1138kW 约合 1548 马力，318km/h 极速，这个组合在 50 万级纯电里几乎没有对手；真正值得盯的是选装清单会不会把赛道套件、碳陶刹车开放给普通用户。</div>
-  </div>
-
-  <div class="card">
-    <h2>汽车改装新规征求意见：首批43项清单、"一车一档"，年审难题有望破解</h2>
-    <ul>
-      <li><strong>时间：</strong>本月工信部等多部门就《汽车改装管理办法（征求意见稿）》公开征求意见；11 月 27 日第 24 届广州车展开幕，原厂改装成为展台卖点</li>
-      <li><strong>人物/机构：</strong>工业和信息化部等多部门；广汽传祺负责人李勇、吉利汽车集团银河销售公司常务副总经理关久旸</li>
-      <li><strong>事件：</strong>这是国家层面第一个系统性的汽车改装管理文件，建立改装项目清单和"一车一档"制度，一次性回答"什么能改、谁来改、改完算不算数"；车企把个性化拓展前置到研发生产环节，出厂预留原厂改装接口</li>
-      <li><strong>关键数据：</strong>首批清单共 43 项，其中一类改装 29 项、二类改装 14 项；广汽传祺新车型原厂预留 37 个接口，可做原厂选装（车顶帐篷、磁吸接口等）；改色、车衣、窗膜"三膜"成门店刚需，80 后、90 后、00 后是改装消费主力</li>
-    </ul>
-    <div class="point">💡 看点：改装长期困在"灰色地带"，痛点不是想改，而是改完年审过不了、恢复原厂又要再花一笔。"一车一档"如果落地，等于给改装件上了"合法身份证"，把一次性的买车消费拉长成"买车—用车—改车"的全生命周期生意。对车企是新利润池，对车主是成本直降。</div>
-  </div>
-
-  <div class="cat">🤖 AI &amp; 科技</div>
-
-  <div class="card">
-    <h2>小鹏发布图灵架构VLA 3.0与WorldGPT：12个公开榜单全部第一，登顶Waymo端到端挑战赛<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026 小鹏科技日发布，11 月 29 日媒体披露技术细节</li>
-      <li><strong>人物/机构：</strong>小鹏汽车、小鹏图灵具身智能架构、Waymo Open Dataset、Meta-World</li>
-      <li><strong>事件：</strong>发布图灵具身智能架构 VLA 3.0，用 System 2（长时记忆与任务规划）、System 1（快速决策执行）、System 0（身体控制）三层贯通，一套架构同时服务智能汽车、人形机器人和无人机；底座是跨本体世界动作模型 WorldGPT，采用"云端教师模型 + 端侧蒸馏"路线，机器人 IRON 现场用中英文演讲并实时答问</li>
-      <li><strong>关键数据：</strong>WorldGPT 在驾驶、机器人操作、视觉理解、视频生成四大领域 12 个公开榜单全部第一；Waymo Open Dataset 端到端驾驶挑战赛以 RFS 8.3132 排名第一，该数据集含 4021 段发生频率低于 0.003% 的长尾场景；Meta-World MT50 平均成功率 95.2%；VBench 2.0 总分第一</li>
-    </ul>
-    <div class="point">💡 看点：行业过去是"一机一栈"——汽车、机械臂、无人机各搭一套，数据不复用。WorldGPT 的思路是把视觉当共同语言，让不同本体的动作数据一起训练，共享同一套物理常识。对车企的意义是研发边际成本大降：新增一种载体只需少量特化数据和一次蒸馏。12 个榜单同时第一，至少说明跨本体训练没有把单项能力练废。</div>
-  </div>
-
-  <div class="card">
-    <h2>洛杉矶学区悄悄关掉谷歌搜索"AI概览"：50万学生受影响，谷歌曾称无法拆分</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 29 日外媒 Engadget 报道；改动源于 11 月 13 日学区 AI 专题委员会会议</li>
-      <li><strong>人物/机构：</strong>美国洛杉矶联合学区（LAUSD）、谷歌、当地公益组织 "Schools Beyond Screens LA"</li>
-      <li><strong>事件：</strong>学区在未获谷歌支持的情况下，通过第三方工具在配发给学生的设备上关闭谷歌搜索的 AI 概览功能；未发布官方公告，由学生和家长最先发现搜索结果不再出现 AI 摘要，公益组织向学区求证后确认</li>
-      <li><strong>关键细节：</strong>谷歌此前多次向教育机构表态，搜索与 AI 已深度绑定、无法拆分，屏蔽 AI 模块学生将直接无法使用谷歌搜索；学区最终用第三方工具绕过了这一限制</li>
-    </ul>
-    <div class="point">💡 看点：这是一场"产品默认值"和"教育场景监管"的正面冲突。谷歌把 AI 概览焊进搜索，学校想只要"链接"不要"答案"，只能靠外挂工具破解。对做产品的启发是：把新能力做成不可关闭的默认项，短期拉高了使用率，长期会把有合规诉求的机构客户推向替代方案。</div>
-  </div>
-
-  <div class="cat">🚀 航天</div>
-
-  <div class="card">
-    <h2>中国空间站完成第九次在轨交接，首名外籍航天员将乘神舟二十三返回<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>北京时间 11 月 28 日下午</li>
-      <li><strong>人物/机构：</strong>中国载人航天工程办公室；神舟二十三乘组张志远、黎家盈、穆罕默德·齐尚·阿里，神舟二十四乘组汤洪波（指令长）、武毅、朱杨柱</li>
-      <li><strong>事件：</strong>两个乘组在中国空间站举行交接仪式，移交中国空间站钥匙，这是中国空间站第九次在轨交接；巴基斯坦航天员阿里将乘神舟二十三号飞船返回，成为首名进入中国空间站的外籍航天员；朱杨柱留轨完成一年期在轨驻留试验；张志远担任神舟二十三号返回任务指令长</li>
-      <li><strong>关键背景：</strong>本次交接不只是常规轮换，还叠加了外籍航天员首次进驻、一年期长期驻留试验两项全新内容；11 月 28 日巴基斯坦总理夏巴兹与阿里进行了天地通话</li>
-    </ul>
-    <div class="point">💡 看点：一年期驻留是中国载人航天从"半年轮换"向"长期驻留"迈进的关键一步，直接服务于未来的载人登月和深空任务——长期失重对人体各系统的影响，只能靠真人长时间在轨去试。外籍航天员上天，则意味着中国空间站开始真正承担国际合作的平台角色。</div>
-  </div>
-
-  <div class="cat">💰 财经 &amp; 商业</div>
-
-  <div class="card">
-    <h2>A股融资保证金比例降至80%，明起实施，理论增量资金近4000亿<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 22 日发布，2026 年 11 月 30 日起正式实施</li>
-      <li><strong>人物/机构：</strong>中国证监会批准，沪深北三家交易所联合发布</li>
-      <li><strong>事件：</strong>沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从 100% 下调至 80%，目的是加强融资融券逆周期调节、降低新增资金开仓成本、盘活融资合约存量资金</li>
-      <li><strong>关键数据：</strong>此次下调理论上可带来增量资金近 4000 亿元；融资保证金比例此前已形成动态调整轨迹，2015 年 11 月沪深交易所曾将最低比例由 50% 提高至 100%</li>
-    </ul>
-    <div class="point">💡 看点：同样 100 万本金，保证金比例从 100% 降到 80%，可融资买入的规模从 100 万变成 125 万——杠杆放大约 25%。这是典型的"逆周期"工具：市场冷的时候松一点，热的时候紧一点。对普通投资者，真正的提醒是杠杆是双向的，比例下调不等于风险下调。</div>
-  </div>
-
-  <div class="card">
-    <h2>白银较年内高点暴跌近70%，瑞银称2027年反弹或超黄金；金价回调反而带火购金</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日收盘数据，11 月 29 日媒体集中报道</li>
-      <li><strong>人物/机构：</strong>瑞银、纽商所（COMEX）、深圳水贝黄金市场</li>
-      <li><strong>事件：</strong>本周国际贵金属价格大幅震荡，黄金、白银期货主力合约均从年内高点显著回调；瑞银在报告中指出白银已过度下跌，2027 年反弹幅度可能超过黄金；金价回调未抑制消费，反而出现"越跌越买"</li>
-      <li><strong>关键数据：</strong>11 月 27 日收盘，明年 2 月交割黄金期货报 3668.50 美元/盎司、涨 2.91%，明年 3 月交割白银期货报 43.702 美元/盎司、涨 7.81%；白银较今年高点暴跌近 70%，金银比一度升至 88、按 27 日收盘仍达 84；11 月 25 日现货黄金一度跌破 3500 美元/盎司，创 2025 年 9 月以来新低，较年初 5596.33 美元的高点跌超 30%；深圳水贝有金店销量增长 50%</li>
-    </ul>
-    <div class="point">💡 看点：金银比是这轮行情最值得看的指标——88 意味着 1 盎司黄金能换 88 盎司白银，远高于历史均值，说明白银被相对低估得更狠。瑞银看多 2027 年白银，逻辑是工业需求（光伏、电子）叠加补涨。但白银波动率是黄金的两倍多，追反弹前先想清楚能不能扛住回撤。</div>
-  </div>
-
-  <div class="cat">⚠️ 民生 &amp; 安全</div>
-
-  <div class="card">
-    <h2>广东湛江徐闻海域发生3.6级地震，震源深度7公里</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 29 日 7 时 53 分</li>
-      <li><strong>人物/机构：</strong>湛江市地震台网中心正式测定</li>
-      <li><strong>事件：</strong>徐闻海域发生 3.6 级地震，震中位于北纬 20.41 度、东经 110.66 度，震源深度 7 公里</li>
-      <li><strong>关键数据：</strong>震中距徐闻县前山镇人民政府 22 公里、距徐闻县城区 52 公里、距湛江市城区 101 公里；目前相关情况正在进一步核实</li>
-    </ul>
-    <div class="point">💡 看点：3.6 级属于小震，但震源只有 7 公里、偏浅，近震中区域会有明显震感。雷州半岛—琼州海峡一带本身处于断裂带附近，这类小震更多是能量释放，不必恐慌，但家里该固定的高柜、该备的应急包还是值得检查一遍。</div>
-  </div>
-
-  <div class="card">
-    <h2>2027国考公共科目笔试今日开考：招录3.57万人，345万人过审，报录比约97:1<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 29 日，公共科目笔试当天举行</li>
-      <li><strong>人物/机构：</strong>中央机关及其直属机构、国家公务员局</li>
-      <li><strong>事件：</strong>2027 年度考试录用公务员公共科目笔试今日开考，报名阶段共有 345 万人通过用人单位资格审查</li>
-      <li><strong>关键数据：</strong>本次国考共计划招录 3.57 万人；通过资格审查人数与录用计划数之比约为 97:1</li>
-    </ul>
-    <div class="point">💡 看点：97:1 意味着平均每个岗位接近百人竞争，而热门岗位的实际竞争比还要高出一个量级。"考公热"背后是就业市场对确定性的溢价——但这个比例也提醒人：把国考当唯一出路的机会成本，正在变得越来越高。</div>
-  </div>
-
-  <div class="cat">🏆 体育</div>
-
-  <div class="card">
-    <h2>成都混团世界杯今日揭幕：扩军至20队，国乒一日双赛先打巴西再战印度</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年 11 月 29 日至 12 月 6 日；首日 11:00 中国队 vs 巴西队，19:30 中国队 vs 印度队</li>
-      <li><strong>人物/机构：</strong>国际乒联（ITTF）、成都高新体育中心；中国队王楚钦、孙颖莎、林诗栋、蒯曼等</li>
-      <li><strong>事件：</strong>2026 国际乒联混合团体世界杯开赛，首日共 16 场对决；国乒迎来一日双赛；巴西队雨果、布鲁娜双双缺席，日本队同日 13:00 对俄罗斯、19:30 对罗马尼亚</li>
-      <li><strong>关键数据：</strong>参赛队伍由上届 16 支扩军至 20 支；赛制不再沿用四组模式，改为分两大组，小组赛后仅四支队伍继续争冠；赛期 11 月 29 日至 12 月 6 日</li>
-    </ul>
-    <div class="point">💡 看点：扩军 + 改赛制，等于把"容错率"压低了——小组赛阶段就要拼净胜局。国乒首日对手偏弱，真正的考验是晚上对印度这种"怪胶打法"，节奏一旦被带走很容易丢局。混团赛制下，双打那一盘的分量往往比单打更关键。</div>
-  </div>
-
-  <div class="cat">🌍 国际</div>
-
-  <div class="card">
-    <h2>伊朗称一艘油轮在霍尔木兹海峡以东触雷起火，另两艘折返波斯湾<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>当地时间 11 月 28 日 23 时左右；伊朗新闻电视台 11 月 29 日援引伊朗海军声明报道</li>
-      <li><strong>人物/机构：</strong>伊朗海军、伊朗新闻电视台</li>
-      <li><strong>事件：</strong>三艘油轮在关闭定位与导航系统的情况下，试图通过霍尔木兹海峡以东的"禁航区域"；其中一艘触雷起火、丧失航行能力，另两艘随即改变航向，折返驶向波斯湾</li>
-      <li><strong>关键数据：</strong>涉事油轮共 3 艘，1 艘触雷起火；事发位置为霍尔木兹海峡以东的受限水域</li>
-    </ul>
-    <div class="point">💡 看点：霍尔木兹海峡承担全球约五分之一的海运石油，任何"触雷 + 禁航区"的消息都会立刻传导到油价和航运保险费。这次的关键细节是"关闭定位系统闯禁航区"——一旦商船开始用隐身方式穿越高风险水域，误判和连锁事故的概率会明显上升。</div>
-  </div>
-
-  <div class="card">
-    <h2>国际海洋法法庭以18票对3票驳回阿根廷暂停马岛附近石油开发的申请</h2>
-    <ul>
-      <li><strong>时间：</strong>当地时间 11 月 28 日</li>
-      <li><strong>人物/机构：</strong>国际海洋法法庭（ITLOS）、阿根廷政府</li>
-      <li><strong>事件：</strong>法庭驳回阿根廷提出的紧急临时措施申请，该申请要求暂停马尔维纳斯群岛（马岛）附近海域的海上石油开发项目</li>
-      <li><strong>关键数据：</strong>投票结果为 18 票对 3 票</li>
-    </ul>
-    <div class="point">💡 看点：临时措施被否，不等于主权争议有结论，但意味着油气开发在短期内可以继续推进。马岛周边的能源与渔业资源，一直是英阿关系的敏感点，这类裁决往往会转化成外交摩擦，而不是军事风险。</div>
-  </div>
-
-  <div class="cat">💬 今日互动话题</div>
-
-  <div class="card topic">
-    <p>《汽车改装管理办法（征求意见稿）》给出了首批 43 项清单和"一车一档"制度，改色、车衣、外观套件这些过去"年审必踩雷"的项目，有望第一次拿到合法身份；车企也在出厂时就预留原厂改装接口。问题来了：如果改装真正合规化、年审不再是障碍，你会愿意为一辆车多花多少钱去改？你心里最想改的第一项是什么——轮毂、避震、排气，还是车顶帐篷加露营套件？评论区聊聊你的"改装清单"。</p>
-  </div>
-
-  <p style="font-size:12.5px;color:#8a8f98;margin:10px 2px 4px;">📌 今日「10 分钟新闻早餐」专辑周末停更（最近一期为 11 月 27 日），以上内容综合新华社、央视新闻、北京日报、财联社、新浪财经、环球网、中国之声等公开报道整理。</p>
-
-</section>
-
-<section class="day-section" id="day-2026-11-28">
-
-  <div class="cat">🚗 汽车</div>
-
-  <div class="card">
-    <h2>上汽MG官宣：2027年1月1日起中国大陆停产在售纯燃油车<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日，@上汽MG 官方微博发布公告</li>
-      <li><strong>人物/机构：</strong>上海汽车集团股份有限公司乘用车分公司、MG 品牌</li>
-      <li><strong>事件：</strong>宣布 "ALL IN 新能源"，自 2027 年 1 月 1 日起面向中国大陆市场停产在售版本纯燃油车型；既有燃油车用户继续享受维保服务与全周期零部件供给</li>
-      <li><strong>关键细节：</strong>公告强调 MG 是面向全球的中国汽车品牌，将充分尊重各区域市场的能源结构与用户需求，即海外市场燃油车不受此限</li>
-    </ul>
-    <div class="point">💡 看点：国内燃油车盘子萎缩 + 双积分压力，让"停燃"从口号变成排产表。MG 的特殊之处在于它是出口导向品牌——先停国内燃油、保留海外燃油，等于用中国市场的转型速度去换全球市场的利润空间。对老车主来说，"维保 + 零部件全周期供给"这句承诺比停产本身更值得记住，买停产车型前先看这条。</div>
-  </div>
-
-  <div class="card">
-    <h2>东风日产NX7上市：限时11.99万起，全系40.9度电池、纯电320km<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日，2026 广州国际车展，同步开启全国交付</li>
-      <li><strong>人物/机构：</strong>东风日产、宁德时代、Momenta</li>
-      <li><strong>事件：</strong>定位智能零压中型插混 SUV，共 3 款配置，官方指导价 12.99 万 - 14.99 万元，上市限时权益价 11.99 万 - 13.99 万元</li>
-      <li><strong>关键数据：</strong>全系标配宁德时代 40.9 度电池，CLTC 纯电续航 320km、综合续航 1666km；顶配不到 14 万元即配激光雷达 + Momenta R7 高阶智驾方案</li>
-    </ul>
-    <div class="point">💡 看点：合资品牌开始用"中国供应链 + 中国价格"打仗了。40.9 度大电池意味着日常通勤基本可以不烧油，1666km 综合续航又掐掉了长途焦虑；把激光雷达和高阶智驾压到 14 万以内，直接对着国产插混的主销区间开火。这一轮 15 万级插混的配置门槛，被它重新画了一遍。</div>
-  </div>
-
-  <div class="cat">🤖 AI &amp; 科技</div>
-
-  <div class="card">
-    <h2>我国成功发射遥感五十号04星，长征六号改再出手</h2>
-    <ul>
-      <li><strong>时间：</strong>北京时间 11 月 27 日 21 时 05 分</li>
-      <li><strong>人物/机构：</strong>太原卫星发射中心、长征六号改运载火箭</li>
-      <li><strong>事件：</strong>火箭成功将遥感五十号 04 星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功</li>
-      <li><strong>关键细节：</strong>本次为夜间发射，长征六号改继续承担遥感系列组网任务</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>地球大模型引擎SUICE V0.1发布，太空数据中心在轨试验平台同步上线<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日，2026 太空数据中心建设工作推进大会（北京）</li>
-      <li><strong>人物/机构：</strong>太空数据中心创新联合体、"辰光一号"技术试验星</li>
-      <li><strong>事件：</strong>发布地球大模型引擎 SUICE V0.1 版——国内率先研发、可内嵌进各类通用大语言模型的地球大模型引擎；太空数据中心在轨技术试验平台同步上线，"辰光一号"完成既定在轨测试后转入在轨试验服务阶段</li>
-      <li><strong>关键数据：</strong>SUICE V0.1 已通过阶段性测试验证，在多个遥感评测集十余类任务上达到同类方法领先水平；用户用自然语言即可调用卫星观测与分析能力</li>
-    </ul>
-    <div class="point">💡 看点："算力上天"解决的是地面站带宽和时延这两个老瓶颈——卫星拍完不用等过境回传，直接在轨处理。SUICE 把遥感数据接进大模型，等于让"问一句话看地球"成为可能，农业估产、灾害应急、供应链物流监测都是第一批受益场景。当然，目前还在试验服务阶段，离规模化商业闭环还有距离。</div>
-  </div>
-
-  <div class="cat">💰 财经 &amp; 商业</div>
-
-  <div class="card">
-    <h2>央行发布两项利率新规：个人大额存单门槛降至10万元<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日发布，2027 年 3 月 21 日起施行</li>
-      <li><strong>人物/机构：</strong>中国人民银行（2026 年 10 月 30 日第 10 次行务会审议通过）</li>
-      <li><strong>事件：</strong>同步发布《大额存单管理办法》和《人民币存贷款利率管理规定》，整合此前分散在多份文件中的规定；大额存单个人、机构认购起点分别下调至 10 万元和 500 万元，并调整转让渠道</li>
-      <li><strong>关键细节：</strong>贷款罚息改由借贷双方协商确定；对"高息揽储"作出明确界定，以制度形式确认存贷款利率由金融机构自主确定、市场利率定价自律机制发挥作用的格局</li>
-    </ul>
-    <div class="point">💡 看点：门槛从"20 万级"降到 10 万，等于把大额存单从"有钱人的工具"推向普通家庭——同样的利率，门槛砍半，灵活性还比定期好（可转让）。对银行则是负债成本的精细化管理：既能留住存款，又不用普遍抬价。想学理财的话，这条是今年最值得记的规则变化之一。</div>
-  </div>
-
-  <div class="card">
-    <h2>国常会研究资本市场投融资综合改革，释放五大信号，证监会同日部署落实<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日，国务院常务会议；同日证监会党委（扩大）会议</li>
-      <li><strong>人物/机构：</strong>国务院总理李强主持国常会；证监会党委书记、主席吴清主持党委（扩大）会议</li>
-      <li><strong>事件：</strong>国常会研究持续深化资本市场投融资综合改革工作，释放五大鲜明信号；证监会部署落实存量政策、会同有关方面抓紧研究出台增量政策，持续完善资本市场稳市机制</li>
-      <li><strong>关键细节：</strong>央行《中国金融稳定报告（2026）》提出切实增强资本市场内在稳定性、全方位加强监测预警、研究建立在特定情景下向非银机构提供流动性的机制性安排；会议后主要股指应声上涨</li>
-    </ul>
-    <div class="point">💡 看点："投融资综合改革"这个提法把融资端和投资端绑在一起说，意味着不只是发新股，还要管钱能不能留得住。真正的增量信息在两句：一是"向非银机构提供流动性的机制性安排"，等于给券商、基金等留了一条危机时的输血管；二是"壮大中长期投资力量"，保险、年金入市的制度障碍大概率会继续松。</div>
-  </div>
-
-  <div class="cat">⚠️ 民生 &amp; 安全</div>
-
-  <div class="card">
-    <h2>15家电动自行车企业被市场监管总局集中约谈，雅迪、爱玛、九号等在列<span class="hot">重点</span></h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日</li>
-      <li><strong>人物/机构：</strong>市场监管总局；雅迪、台铃、爱玛、新日、小刀、绿源、金箭、九号、小牛、绿佳、绿驹、立马、极跃、赛鸽、极核等 15 家企业</li>
-      <li><strong>事件：</strong>CCC 认证全覆盖飞行检查发现，部分企业质量主体责任落实不到位、质量保证能力欠缺、产品一致性管控不严，存在出厂销售不符合强制性国家标准产品的情况</li>
-      <li><strong>关键要求：</strong>严格执行"一车一池一充一码"标准；缺陷产品立即召回；不得推诿售后、不得误导消费者无牌上路、不得要求折价退车、不得以"证书很快恢复"为由拒绝退车；天津、江苏、浙江、山东、广东、广西、重庆、四川 8 省区市监管部门参会</li>
-    </ul>
-    <div class="point">💡 看点：电动自行车是"民生刚需 + 安全痛点"的典型，改装提速、非标电池是火灾和事故的主要来源。"一车一池一充一码"是追溯体系的地基——电池、充电器、整车一一对应，改装和换非标电池就无处藏身。这次点名 15 家头部品牌，说明监管从查门店转向查工厂。</div>
-  </div>
-
-  <div class="card">
-    <h2>电视"开机广告"禁令落地：两项运营服务规定27日起施行</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日起施行</li>
-      <li><strong>人物/机构：</strong>行业主管部门、有线广播电视及交互式网络电视（IPTV）运营机构</li>
-      <li><strong>事件：</strong>《有线广播电视运营服务管理规定》《交互式网络电视运营服务管理暂行规定》正式施行，明确电视不得播放开机广告</li>
-      <li><strong>关键意义：</strong>开机广告长期因"无法跳过、强制观看"被诟病，此次把禁止性要求写进运营服务规章，从"行业倡议"升级为"监管规定"</li>
-    </ul>
-    <div class="point">💡 看点：开机广告是智能电视厂商"硬件不赚钱、靠广告回血"模式的关键一环，禁令直接影响这条收入线，硬件+内容的商业模式得重算。对用户是实打实的体验改善，但落地还要看地方广电、运营商和厂商怎么执行——毕竟"开机广告"和"开机引导"的边界，很容易被做成擦边球。</div>
-  </div>
-
-  <div class="cat">🏛 时政</div>
-
-  <div class="card">
-    <h2>受贿5.87亿余元，广西壮族自治区政府原主席蓝天立一审被判死缓、终身监禁</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日，湖南省常德市中级人民法院一审公开宣判</li>
-      <li><strong>人物/机构：</strong>广西壮族自治区党委原副书记、自治区政府原主席蓝天立</li>
-      <li><strong>事件：</strong>以受贿罪判处死刑，缓期二年执行，剥夺政治权利终身，并处没收个人全部财产；死刑缓期执行二年期满依法减为无期徒刑后，终身监禁，不得减刑、假释</li>
-      <li><strong>关键数据：</strong>非法收受财物共计 5.87 亿余元；追缴在案的犯罪所得财物及孳息依法上缴国库，不足部分继续追缴</li>
-    </ul>
-    <div class="point">💡 看点："死缓 + 终身监禁、不得减刑假释"是巨贪案件的标配组合，等于把"出来还有机会"这条路彻底堵死。5.87 亿的量级配上省部级正职身份，也再次说明金融、资源类审批环节仍是腐败高发区。</div>
-  </div>
-
-  <div class="cat">🌍 国际</div>
-
-  <div class="card">
-    <h2>普京出席"彼尔姆"号核潜艇入列：首艘正式配备"锆石"高超音速导弹</h2>
-    <ul>
-      <li><strong>时间：</strong>当地时间 11 月 27 日</li>
-      <li><strong>人物/机构：</strong>俄罗斯总统普京、北德文斯克北方机械制造厂、俄海军</li>
-      <li><strong>事件：</strong>普京出席"彼尔姆"号核潜艇入列仪式；该艇为"亚森-M"型第四代多用途核潜艇，将加入太平洋舰队</li>
-      <li><strong>关键细节：</strong>"彼尔姆"号是首艘正式配备"锆石"高超音速巡航导弹的核潜艇</li>
-    </ul>
-    <div class="point">💡 看点："锆石"上艇，等于把高超音速打击能力从水面舰搬到水下隐蔽平台——反应时间更短、拦截窗口更小。配上太平洋舰队方向，对美日的水下反潜体系和区域威慑平衡都是实打实的变量。</div>
-  </div>
-
-  <div class="card">
-    <h2>美军称在阿曼湾击中一艘货船，称其"试图突破封锁"</h2>
-    <ul>
-      <li><strong>时间：</strong>11 月 27 日，美军中央司令部发布消息（打击发生在 26 日）</li>
-      <li><strong>人物/机构：</strong>美军中央司令部、美国海军、涉事散装货船</li>
-      <li><strong>事件：</strong>美军战机在阿曼湾对一艘"试图突破美海军封锁"的散装货船发动打击，随后发射精确制导炸弹击中船尾，致其推进系统瘫痪、丧失航行能力</li>
-      <li><strong>关键细节：</strong>美方称船上船员未受伤害</li>
-    </ul>
-    <div class="point">💡 看点：阿曼湾—霍尔木兹一线是全球能源运输的咽喉，任何"封锁 + 实弹打击"都会立刻反映到油价和航运保险费上。更值得警惕的是规则层面：把商船当作封锁对象并实施打击，等于在航行自由问题上又开了一个危险的先例。</div>
-  </div>
-
-  <div class="cat">🏆 体育</div>
-
-  <div class="card">
-    <h2>乒乓球世青赛U19男双：温瑞博/李和宸3-0横扫韩国组合夺冠</h2>
-    <ul>
-      <li><strong>时间：</strong>2026 年国际乒联世青赛 U19 男双决赛</li>
-      <li><strong>人物/机构：</strong>中国组合温瑞博/李和宸；韩国组合金垈奂/李泫澔</li>
-      <li><strong>事件：</strong>中国组合直落三局夺冠，比分 11-7、11-9、11-4</li>
-      <li><strong>关键细节：</strong>温瑞博本届世青赛已收获 U19 男团、混双冠军，男双再添一冠</li>
-    </ul>
-    <div class="point">💡 看点：三局只让对手拿到 20 分，说明这对组合的接发球和前三板压制力完全在线。温瑞博多线作战还能保持强度，是这一批国乒小将里最值得盯的名字——世青赛多冠，往往就是下一周期主力层的入场券。</div>
-  </div>
-
-  <div class="cat">💬 今日互动话题</div>
-
-  <div class="card topic">
-    <p>央行把个人大额存单的认购起点降到 10 万元、机构降到 500 万元，2027 年 3 月 21 日起施行，而且大额存单可以转让。问题来了：10 万起的大额存单，会比货币基金、国债更香吗？如果你手上正好有一笔闲钱，你会先留足 3-6 个月的应急金，还是直接锁一个更长期限去换更高利率？评论区聊聊你的"存款分层"方案。</p>
-  </div>
-
-</section>
-
 <!-- /DAY-SECTIONS -->
 
   <div class="footer">内容由小秘根据「10分钟新闻早餐」文稿精炼 · 保留最近 7 天</div>
